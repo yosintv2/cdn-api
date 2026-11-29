@@ -59,7 +59,8 @@
           "home": "LWWWL",
           "away": "LLWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Sassuolo",
@@ -120,7 +121,8 @@
           "home": "LLLLL",
           "away": "LLDWD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Brighton",
@@ -181,7 +183,8 @@
           "home": "WWWLW",
           "away": "WLLDD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Deportivo A Coruña",
@@ -242,7 +245,8 @@
           "home": "LWWDL",
           "away": "WWWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Arsenal",
@@ -303,7 +307,8 @@
           "home": "WWWDD",
           "away": "LWLDD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Roma",
@@ -364,7 +369,8 @@
           "home": "WLWWD",
           "away": "LLLLW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Dortmund",
@@ -425,7 +431,8 @@
           "home": "DWWWD",
           "away": "LLWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Vitória",
@@ -486,7 +493,8 @@
           "home": "DLLWW",
           "away": "DDLWL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Como",
@@ -547,68 +555,8 @@
           "home": "WWLWW",
           "away": "WWDWW"
         }
-      }
-    },
-    {
-      "team1": "FC Porto",
-      "team1_logo": "https://img.singhs.com.np/team/9773.png",
-      "team2": "Sporting CP",
-      "team2_logo": "https://img.singhs.com.np/team/9768.png",
-      "league_logo": "https://img.singhs.com.np/league/61.png",
-      "league": "Liga Portugal",
-      "start": "2026-11-30T05:30:00+09:00",
-      "league_id": 61,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=fcporto",
-      "streaming_url": "https://cdn.singhs.com.np/fcporto.json",
-      "event_id": 5887687,
-      "football_data": {
-        "event": {
-          "match_id": 5887687,
-          "league": "Liga Portugal",
-          "league_id": 61,
-          "round": 12,
-          "tournament": "Liga Portugal",
-          "kick_off_time_utc": "Sun, 29 Nov 2026 20:30:00 GMT",
-          "venue": "Estádio Do Dragão",
-          "venue_city": "Porto",
-          "venue_country": "Portugal",
-          "venue_lat": 41.16179085,
-          "venue_lng": -8.5837394,
-          "stadium_capacity": 50399,
-          "stadium_surface": "grass",
-          "referee": "João Pinheiro",
-          "home_team": {
-            "name": "FC Porto",
-            "id": 9773
-          },
-          "away_team": {
-            "name": "Sporting CP",
-            "id": 9768
-          },
-          "home_manager": "Francesco Farioli",
-          "away_manager": "Paulo Fonseca",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 19,
-          "draws": 18,
-          "awayWins": 10
-        },
-        "lineups": {
-          "home_formation": "4-3-3",
-          "away_formation": "4-3-3",
-          "home_players": ["Diogo Costa", "Alberto Costa", "Jan Bednarek", "Jakub Kiwior", "Zaidu Sanusi", "Victor Froholdt", "Pablo Rosario", "Gabriel Veiga", "Pepê", "André Silva", "Borja Sainz"],
-          "away_players": ["Kaique Pereira", "Iván Fresneda", "Eduardo Quaresma", "Gonçalo Inácio", "Maxi Araújo", "Silas Andersen", "Sergi Altimira", "Issa Doumbia", "Geny Catamo", "Luis Suárez", "Nestory Irankunda"],
-          "home_missing_players": ["Chris Smalling", "Gabriel Mec", "Vasco Sousa"],
-          "away_missing_players": ["Zeno Debast", "Nuno Santos"]
-        },
-        "pregame_form": {
-          "home": "WWWDW",
-          "away": "WWWWD"
-        }
-      }
+      },
+      "pushed": true
     }
   ]
 }
