@@ -6,7 +6,7 @@
       "team1_logo": "https://aimages.willow.tv/teamLogos/newzealand.png",
       "team2_logo": "https://aimages.willow.tv/teamLogos/india.png",
       "league": "India in New Zealand, 2 Test Series, 2026",
-      "start": "2026-11-27T07:00:00+09:00",
+      "start": "2026-11-29T07:00:00+09:00",
       "duration": 10,
       "format": "Test",
       "details_url": "https://home.getemoji.online/?yosintv=newzealand",
@@ -15,17 +15,17 @@
       "cricket_data": null
     },
     {
-      "team1": "Australia",
-      "team2": "England",
-      "team1_logo": "https://aimages.willow.tv/teamLogos/australia.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/england.png",
-      "league": "England in Australia, 5 T20I Series, 2026",
-      "start": "2026-11-27T17:15:00+09:00",
-      "duration": 5,
-      "format": "T20",
-      "details_url": "https://home.getemoji.online/?yosintv=australia",
-      "streaming_url": "https://cdn.singhs.com.np/australia.json",
-      "event_id": "270244",
+      "team1": "South Africa",
+      "team2": "Bangladesh",
+      "team1_logo": "https://aimages.willow.tv/teamLogos/southafrica.png",
+      "team2_logo": "https://aimages.willow.tv/teamLogos/bangladesh.png",
+      "league": "Bangladesh in South Africa, 3 ODI Series, 2026",
+      "start": "2026-12-01T17:00:00+09:00",
+      "duration": 8,
+      "format": "ODI",
+      "details_url": "https://home.getemoji.online/?yosintv=southafrica",
+      "streaming_url": "https://cdn.singhs.com.np/southafrica.json",
+      "event_id": "269799",
       "cricket_data": null
     }
   ]
