@@ -1,616 +1,612 @@
 {
   "matches": [
     {
-      "team1": "Al Hazem",
-      "team1_logo": "https://img.singhs.com.np/team/101911.png",
-      "team2": "Al Nassr FC",
-      "team2_logo": "https://img.singhs.com.np/team/101918.png",
-      "league_logo": "https://img.singhs.com.np/league/1000001787.png",
-      "league": "Saudi Pro League",
-      "start": "2026-11-28T21:15:00+09:00",
-      "league_id": 1000001787,
+      "team1": "Everton",
+      "team1_logo": "https://img.singhs.com.np/team/8668.png",
+      "team2": "Liverpool",
+      "team2_logo": "https://img.singhs.com.np/team/8650.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "start": "2026-11-29T21:00:00+09:00",
+      "league_id": 47,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=alnassrfc",
-      "streaming_url": "https://cdn.singhs.com.np/alnassrfc.json",
-      "event_id": 1000021472,
+      "details_url": "https://home.getemoji.online/?yosintv=liverpool",
+      "streaming_url": "https://cdn.singhs.com.np/liverpool.json",
+      "event_id": 5795528,
       "football_data": {
         "event": {
-          "match_id": 1000021472,
-          "league": "Saudi Pro League",
-          "league_id": 536,
+          "match_id": 5795528,
+          "league": "Premier League",
+          "league_id": 47,
+          "round": 12,
+          "tournament": "Premier League",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 12:00:00 GMT",
+          "venue": "Hill Dickinson Stadium",
+          "venue_city": "Liverpool, Merseyside",
+          "venue_country": "England",
+          "venue_lat": 53.42498148,
+          "venue_lng": -3.002691341,
+          "stadium_capacity": 52769,
+          "stadium_surface": "grass",
+          "referee": "Michael Oliver",
+          "home_team": {
+            "name": "Everton",
+            "id": 8668
+          },
+          "away_team": {
+            "name": "Liverpool",
+            "id": 8650
+          },
+          "home_manager": "David Moyes",
+          "away_manager": "Andoni Iraola",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 3,
+          "draws": 14,
+          "awayWins": 18
+        },
+        "lineups": {
+          "home_formation": "4-2-3-1",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Jordan Pickford", "Jake O'Brien", "Michael Keane", "Jarrad Branthwaite", "Vitaliy Mykolenko", "Harrison Armstrong", "James Garner", "Merlin Röhl", "Kiernan Dewsbury-Hall", "Jack Grealish", "Thierno Barry"],
+          "away_players": ["Alisson Becker", "Ronald Araujo", "Jérémy Jacquet", "Virgil van Dijk", "Miloš Kerkez", "Alexis Mac Allister", "Dominik Szoboszlai", "Bradley Barcola", "Florian Wirtz", "Rio Ngumoha", "Alexander Isak"],
+          "home_missing_players": ["James Tarkowski"],
+          "away_missing_players": ["Conor Bradley", "Giovanni Leoni", "Ryan Gravenberch", "Cody Gakpo", "Hugo Ekitiké", "Víctor Muñoz"]
+        },
+        "pregame_form": {
+          "home": "LWWWL",
+          "away": "LLWWW"
+        }
+      }
+    },
+    {
+      "team1": "Sassuolo",
+      "team1_logo": "https://img.singhs.com.np/team/7943.png",
+      "team2": "Napoli",
+      "team2_logo": "https://img.singhs.com.np/team/9875.png",
+      "league_logo": "https://img.singhs.com.np/league/55.png",
+      "league": "Serie A",
+      "start": "2026-11-29T23:00:00+09:00",
+      "league_id": 55,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=napoli",
+      "streaming_url": "https://cdn.singhs.com.np/napoli.json",
+      "event_id": 5749766,
+      "football_data": {
+        "event": {
+          "match_id": 5749766,
+          "league": "Serie A",
+          "league_id": 55,
           "round": 13,
-          "tournament": "Saudi Pro League",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 12:15:00 GMT",
-          "venue": "King Abdullah Sport City Stadium",
-          "venue_city": "Buraydah",
-          "venue_country": "Saudi Arabia",
-          "venue_lat": 26.378966692,
-          "venue_lng": 43.947844505,
-          "stadium_capacity": 29850,
+          "tournament": "Serie A",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 14:00:00 GMT",
+          "venue": "MAPEI Stadium - Città del Tricolore",
+          "venue_city": "Reggio Emilia",
+          "venue_country": "Italy",
+          "venue_lat": 44.714636965,
+          "venue_lng": 10.649710894,
+          "stadium_capacity": 23717,
           "stadium_surface": "grass",
-          "referee": "Abdullah Al Owaydan",
+          "referee": "Marco Guida",
           "home_team": {
-            "name": "Al Hazem",
-            "id": 101911
+            "name": "Sassuolo",
+            "id": 7943
           },
           "away_team": {
-            "name": "Al Nassr FC",
-            "id": 101918
+            "name": "Napoli",
+            "id": 9875
           },
-          "home_manager": "Jalel Kadri",
-          "away_manager": "Ange Postecoglou",
-          "gender": "male",
-          "coverage_level": "xG"
-        },
-        "h2h": {
-          "homeWins": 1,
-          "draws": 1,
-          "awayWins": 9
-        },
-        "lineups": {
-          "home_formation": "5-4-1",
-          "away_formation": "4-4-1-1",
-          "home_players": ["Jindřich Staněk", "Abdullah Al Shanqiti", "Sultan Tanker", "Abdurahman Al Dakheel", "Saud Al Rashed", "Ahmed Al Nakhli", "Mohammed Al Hamdani", "Aboubacar Bah", "Bonheur Mugisha", "Elton Acolatse", "Afimico Pululu"],
-          "away_players": ["Bento", "Nawaf Bu Washl", "Abdulelah Al Amri", "Iñigo Martínez", "Awad Aman", "Ângelo", "Rakan Al Ghamdi", "Samú", "Sadio Mané", "João Félix", "Cristiano Ronaldo"],
-          "home_missing_players": [],
-          "away_missing_players": ["Sultan Al Ghannam"]
-        },
-        "pregame_form": {
-          "home": "DLLDL",
-          "away": "WWWLW"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Lincoln",
-      "team1_logo": "https://img.singhs.com.np/team/8430.png",
-      "team2": "Wolves",
-      "team2_logo": "https://img.singhs.com.np/team/8602.png",
-      "league_logo": "https://img.singhs.com.np/league/1000001801.png",
-      "league": "Championship",
-      "start": "2026-11-28T21:30:00+09:00",
-      "league_id": 1000001801,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=wolves",
-      "streaming_url": "https://cdn.singhs.com.np/wolves.json",
-      "event_id": 5836961,
-      "football_data": {
-        "event": {
-          "match_id": 5836961,
-          "league": "Championship",
-          "league_id": 48,
-          "round": 18,
-          "tournament": "Championship",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 12:30:00 GMT",
-          "venue": "ProAmpac Stadium",
-          "venue_city": "Lincoln, Lincolnshire",
-          "venue_country": "England",
-          "venue_lat": 53.218342848,
-          "venue_lng": -0.540904999,
-          "stadium_capacity": 10780,
-          "stadium_surface": "grass",
-          "referee": "Farai Hallam",
-          "home_team": {
-            "name": "Lincoln City",
-            "id": 8430
-          },
-          "away_team": {
-            "name": "Wolverhampton Wanderers",
-            "id": 8602
-          },
-          "home_manager": "Shaun Pearson",
-          "away_manager": "César Peixoto",
-          "gender": "male",
-          "coverage_level": "xG"
-        },
-        "h2h": {
-          "homeWins": 0,
-          "draws": 0,
-          "awayWins": 0
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["George Wickens", "Andrei Coubiș", "Deji Elerewe", "Sonny Bradley", "Adam Reach", "Yunus Emre Konak", "Ivan Varfolomeev", "Reeco Hackett", "Ben House", "Chiedozie Ogbene", "Mikkel Ladefoged"],
-          "away_players": ["José Sá", "Kieran Trippier", "Nasser Djiga", "Ladislav Krejcí", "Toti Gomes", "André", "Marshall Munetsi", "Mateus Mané", "Fer López", "Rodrigo Gomes", "Adam Armstrong"],
-          "home_missing_players": ["Conor McGrandles", "Tendayi Darikwa"],
-          "away_missing_players": ["Jean-Ricner Bellegarde", "Raúl Jiménez"]
-        },
-        "pregame_form": {
-          "home": "LLLLL",
-          "away": "WWDWW"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Real Betis",
-      "team1_logo": "https://img.singhs.com.np/team/8603.png",
-      "team2": "Rayo Vallecano",
-      "team2_logo": "https://img.singhs.com.np/team/8370.png",
-      "league_logo": "https://img.singhs.com.np/league/87.png",
-      "league": "LaLiga",
-      "start": "2026-11-28T22:00:00+09:00",
-      "league_id": 87,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=realbetis",
-      "streaming_url": "https://cdn.singhs.com.np/realbetis.json",
-      "event_id": 5868141,
-      "football_data": {
-        "event": {
-          "match_id": 5868141,
-          "league": "LaLiga",
-          "league_id": 87,
-          "round": 14,
-          "tournament": "LaLiga",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 13:00:00 GMT",
-          "venue": "Estadio La Cartuja de Sevilla",
-          "venue_city": "Sevilla",
-          "venue_country": "Spain",
-          "venue_lat": 37.417208903,
-          "venue_lng": -6.004661322,
-          "stadium_capacity": 72000,
-          "stadium_surface": "grass",
-          "referee": null,
-          "home_team": {
-            "name": "Real Betis",
-            "id": 8603
-          },
-          "away_team": {
-            "name": "Rayo Vallecano",
-            "id": 8370
-          },
-          "home_manager": "Manuel Pellegrini",
-          "away_manager": "Beñat San José",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 8,
-          "draws": 10,
-          "awayWins": 7
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Álvaro Vallés", "Héctor Bellerín", "Marc Bartra", "Natan", "Fran García", "Pablo Fornals", "Marc Roca", "Antony", "Isco", "Abdessamad Ezzalzouli", "Juan Hernández"],
-          "away_players": ["Emil Audero", "Andrei Rațiu", "Florian Lejeune", "Mujaid Sadick", "Adrià Pedrosa", "Unai López", "Pathé Ciss", "Jorge de Frutos", "Isi Palazón", "Álvaro García", "Sergio Camello"],
-          "home_missing_players": ["Giovani Lo Celso", "Dani Ceballos"],
-          "away_missing_players": ["Óscar Valentín", "Augusto Batalla", "Luiz Felipe"]
-        },
-        "pregame_form": {
-          "home": "LWWDW",
-          "away": "LWWLL"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Hamburger SV",
-      "team1_logo": "https://img.singhs.com.np/team/9790.png",
-      "team2": "Bayern München",
-      "team2_logo": "https://img.singhs.com.np/team/9823.png",
-      "league_logo": "https://img.singhs.com.np/league/1000005083.png",
-      "league": "Bundesliga",
-      "start": "2026-11-28T23:30:00+09:00",
-      "league_id": 1000005083,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=bayernmunchen",
-      "streaming_url": "https://cdn.singhs.com.np/bayernmunchen.json",
-      "event_id": 5881236,
-      "football_data": {
-        "event": {
-          "match_id": 5881236,
-          "league": "Bundesliga",
-          "league_id": 54,
-          "round": 11,
-          "tournament": "Bundesliga",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 14:30:00 GMT",
-          "venue": "Volksparkstadion",
-          "venue_city": "Hamburg",
-          "venue_country": "Germany",
-          "venue_lat": 53.587134005,
-          "venue_lng": 9.898579717,
-          "stadium_capacity": 57000,
-          "stadium_surface": "grass",
-          "referee": "Bastian Dankert",
-          "home_team": {
-            "name": "Hamburger SV",
-            "id": 9790
-          },
-          "away_team": {
-            "name": "Bayern München",
-            "id": 9823
-          },
-          "home_manager": "Merlin Polzin",
-          "away_manager": "Vincent Kompany",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 0,
-          "draws": 4,
-          "awayWins": 17
-        },
-        "lineups": {
-          "home_formation": "3-4-1-2",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Daniel Heuer Fernandes", "Sebastiaan Bornauw", "Mario Vušković", "Warmed Omari", "Zakaria El Ouahdi", "Nicolás Capaldo", "Martin Adeline", "David Møller Wolfe", "Albert Grønbæk", "Patson Daka", "Alexander Røssing"],
-          "away_players": ["Jonas Urbig", "Konrad Laimer", "Dayot Upamecano", "Min-Jae Kim", "Josip Stanišić", "Joshua Kimmich", "Aleksandar Pavlović", "Tim Binder", "Tom Bischof", "Nathaniel Brown", "Lennart Karl"],
-          "home_missing_players": ["Bilal Nadir", "Nicolai Remberg", "Albert Sambi Lokonga", "Miro Muheim", "Yussuf Poulsen"],
-          "away_missing_players": ["Michael Olise", "Ismael Saibari", "Manuel Neuer", "Alphonso Davies", "Jamal Musiala", "Serge Gnabry", "Harry Kane"]
-        },
-        "pregame_form": {
-          "home": "LLWDL",
-          "away": "DWWDL"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Man United",
-      "team1_logo": "https://img.singhs.com.np/team/10260.png",
-      "team2": "Brentford",
-      "team2_logo": "https://img.singhs.com.np/team/9937.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-11-29T00:00:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=manunited",
-      "streaming_url": "https://cdn.singhs.com.np/manunited.json",
-      "event_id": 5795532,
-      "football_data": {
-        "event": {
-          "match_id": 5795532,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 12,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 15:00:00 GMT",
-          "venue": "Old Trafford",
-          "venue_city": "Manchester",
-          "venue_country": "England",
-          "venue_lat": 53.463094458,
-          "venue_lng": -2.29137361,
-          "stadium_capacity": 74244,
-          "stadium_surface": "grass",
-          "referee": "Robert Jones",
-          "home_team": {
-            "name": "Manchester United",
-            "id": 10260
-          },
-          "away_team": {
-            "name": "Brentford",
-            "id": 9937
-          },
-          "home_manager": "Mauricio Pochettino",
-          "away_manager": "Keith Andrews",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 6,
-          "draws": 2,
-          "awayWins": 3
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Senne Lammens", "Diogo Dalot", "Leny Yoro", "Harry Maguire", "Lisandro Martínez", "Youri Tielemans", "Kobbie Mainoo", "Bryan Mbeumo", "Matheus Cunha", "Patrick Dorgu", "Joshua Zirkzee"],
-          "away_players": ["Caoimhín Kelleher", "Michael Kayode", "Kristoffer Ajer", "Sepp van den Berg", "Keane Lewis-Potter", "Yehor Yarmoliuk", "Vitaly Janelt", "Dango Ouattara", "Mikkel Damsgaard", "Jaidon Anthony", "Callum Wilson"],
-          "home_missing_players": ["Bruno Fernandes", "Amad Diallo", "Carlos Baleba", "Manuel Ugarte", "Benjamin Šeško", "Marcus Rashford"],
-          "away_missing_players": ["Aaron Hickey", "Nathan Collins", "Rico Henry", "Antoni Milambo", "Igor Thiago", "Joshua Dasilva"]
-        },
-        "pregame_form": {
-          "home": "LWDLD",
-          "away": "DLWLW"
-        }
-      }
-    },
-    {
-      "team1": "Ipswich",
-      "team1_logo": "https://img.singhs.com.np/team/9902.png",
-      "team2": "Aston Villa",
-      "team2_logo": "https://img.singhs.com.np/team/10252.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-11-29T02:30:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=astonvilla",
-      "streaming_url": "https://cdn.singhs.com.np/astonvilla.json",
-      "event_id": 5795530,
-      "football_data": {
-        "event": {
-          "match_id": 5795530,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 12,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 17:30:00 GMT",
-          "venue": "Portman Road",
-          "venue_city": "Ipswich, Suffolk",
-          "venue_country": "England",
-          "venue_lat": 52.054949657,
-          "venue_lng": 1.145263016,
-          "stadium_capacity": 30056,
-          "stadium_surface": "grass",
-          "referee": "Michael Salisbury",
-          "home_team": {
-            "name": "Ipswich Town",
-            "id": 9902
-          },
-          "away_team": {
-            "name": "Aston Villa",
-            "id": 10252
-          },
-          "home_manager": "Gary O'Neil",
-          "away_manager": "Unai Emery",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 1,
-          "draws": 4,
-          "awayWins": 4
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Christian Walton", "Abdoul Ouattara", "Issa Diop", "Dara O'Shea", "Leif Davis", "Exequiel Palacios", "Saša Lukić", "Abdul Fatawu", "Julio Enciso", "Daizen Maeda", "Emersonn"],
-          "away_players": ["Zion Suzuki", "Matty Cash", "Victor Nilsson Lindelöf", "Pau Torres", "Ian Maatsen", "Boubacar Kamara", "João Gomes", "John McGinn", "Emiliano Buendía", "Johan Manzambi", "Nicolas Jackson"],
-          "home_missing_players": [],
-          "away_missing_players": ["Matteo Ruggeri", "Amadou Onana"]
-        },
-        "pregame_form": {
-          "home": "LDDLL",
-          "away": "DLDDL"
-        }
-      }
-    },
-    {
-      "team1": "Elche",
-      "team1_logo": "https://img.singhs.com.np/team/10268.png",
-      "team2": "Atlético Madrid",
-      "team2_logo": "https://img.singhs.com.np/team/9906.png",
-      "league_logo": "https://img.singhs.com.np/league/87.png",
-      "league": "LaLiga",
-      "start": "2026-11-29T02:30:00+09:00",
-      "league_id": 87,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=atleticomadrid",
-      "streaming_url": "https://cdn.singhs.com.np/atleticomadrid.json",
-      "event_id": 5868144,
-      "football_data": {
-        "event": {
-          "match_id": 5868144,
-          "league": "LaLiga",
-          "league_id": 87,
-          "round": 14,
-          "tournament": "LaLiga",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 17:30:00 GMT",
-          "venue": "Estadio Manuel Martínez Valero",
-          "venue_city": "Elche",
-          "venue_country": "Spain",
-          "venue_lat": 38.267129205,
-          "venue_lng": -0.663299561,
-          "stadium_capacity": 31388,
-          "stadium_surface": "grass",
-          "referee": "Alejandro Quintero González",
-          "home_team": {
-            "name": "Elche",
-            "id": 10268
-          },
-          "away_team": {
-            "name": "Atlético Madrid",
-            "id": 9906
-          },
-          "home_manager": "Martín Anselmi",
-          "away_manager": "Diego Simeone",
+          "home_manager": "Roberto D'Aversa",
+          "away_manager": "Massimiliano Allegri",
           "gender": "male",
           "coverage_level": "lower"
         },
         "h2h": {
           "homeWins": 2,
+          "draws": 7,
+          "awayWins": 16
+        },
+        "lineups": {
+          "home_formation": "3-4-3",
+          "away_formation": "3-5-2",
+          "home_players": ["Arijanet Murić", "Sebastian Walukiewicz", "Duje Ćaleta-Car", "Jay Idzes", "Ignace Van Der Brempt", "Kristian Thorstvedt", "Nemanja Matić", "Josh Doig", "Domenico Berardi", "Sebastiano Esposito", "Armand Laurienté"],
+          "away_players": ["Vanja Milinković-Savić", "Sam Beukema", "Amir Rrahmani", "Rafa Marín", "Matteo Politano", "Frank Anguissa", "Billy Gilmour", "Scott McTominay", "Mathías Olivera", "Rasmus Højlund", "Noa Lang"],
+          "home_missing_players": ["Fedde Leysen", "Daniel Boloca", "Darryl Bakola", "Ismaël Koné", "Vasilije Adžić", "Cristian Volpato"],
+          "away_missing_players": ["Giovanni Di Lorenzo", "Benoît Badiashile", "Alex Meret", "Alessandro Buongiorno", "Alisson Santos", "Antonio Vergara", "Stanislav Lobotka"]
+        },
+        "pregame_form": {
+          "home": "LLLLL",
+          "away": "LLDWD"
+        }
+      }
+    },
+    {
+      "team1": "Brighton",
+      "team1_logo": "https://img.singhs.com.np/team/10204.png",
+      "team2": "Newcastle",
+      "team2_logo": "https://img.singhs.com.np/team/10261.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "start": "2026-11-29T23:05:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=newcastle",
+      "streaming_url": "https://cdn.singhs.com.np/newcastle.json",
+      "event_id": 5795526,
+      "football_data": {
+        "event": {
+          "match_id": 5795526,
+          "league": "Premier League",
+          "league_id": 47,
+          "round": 12,
+          "tournament": "Premier League",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 14:05:00 GMT",
+          "venue": "American Express Stadium",
+          "venue_city": "Falmer, East Sussex",
+          "venue_country": "England",
+          "venue_lat": 50.861579551,
+          "venue_lng": -0.083642006,
+          "stadium_capacity": 32176,
+          "stadium_surface": "grass",
+          "referee": "Simon Hooper",
+          "home_team": {
+            "name": "Brighton & Hove Albion",
+            "id": 10204
+          },
+          "away_team": {
+            "name": "Newcastle United",
+            "id": 10261
+          },
+          "home_manager": "Fabian Hürzeler",
+          "away_manager": "Matthias Jaissle",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 10,
+          "draws": 8,
+          "awayWins": 6
+        },
+        "lineups": {
+          "home_formation": "4-2-3-1",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Bart Verbruggen", "Ferdi Kadıoğlu", "Luka Vušković", "Lewis Dunk", "Olivier Boscagli", "Chema Andrés", "Pascal Groß", "Diego Gómez", "Yasin Ayari", "Maxim De Cuyper", "Georginio Rutter"],
+          "away_players": ["Lukás Hornícek", "Amar Dedić", "Malick Thiaw", "Daniel Burn", "Lewis Hall", "Jacob Ramsey", "Lewis Miley", "Anthony Elanga", "Joseph Willock", "Harvey Barnes", "William Osula"],
+          "home_missing_players": ["Costinha", "Malick Junior Yalcouyé", "Evan Ferguson", "Kaoru Mitoma", "Stefanos Tzimas", "Zadok Yohanna"],
+          "away_missing_players": ["Ewen Jaouen", "Joelinton"]
+        },
+        "pregame_form": {
+          "home": "WWWLW",
+          "away": "WLLDD"
+        }
+      }
+    },
+    {
+      "team1": "Deportivo A Coruña",
+      "team1_logo": "https://img.singhs.com.np/team/9783.png",
+      "team2": "Barcelona",
+      "team2_logo": "https://img.singhs.com.np/team/8634.png",
+      "league_logo": "https://img.singhs.com.np/league/87.png",
+      "league": "LaLiga",
+      "start": "2026-11-30T00:15:00+09:00",
+      "league_id": 87,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=barcelona",
+      "streaming_url": "https://cdn.singhs.com.np/barcelona.json",
+      "event_id": 5868143,
+      "football_data": {
+        "event": {
+          "match_id": 5868143,
+          "league": "LaLiga",
+          "league_id": 87,
+          "round": 14,
+          "tournament": "LaLiga",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 15:15:00 GMT",
+          "venue": "Estadio Abanca-Riazor",
+          "venue_city": "A Coruña (La Coruña)",
+          "venue_country": "Spain",
+          "venue_lat": 43.368720349,
+          "venue_lng": -8.417529613,
+          "stadium_capacity": 32490,
+          "stadium_surface": "grass",
+          "referee": "Isidro Díaz de Mera Escuderos",
+          "home_team": {
+            "name": "Deportivo A Coruña",
+            "id": 9783
+          },
+          "away_team": {
+            "name": "Barcelona",
+            "id": 8634
+          },
+          "home_manager": "Antonio Hidalgo",
+          "away_manager": "Hans-Dieter Flick",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 1,
+          "draws": 3,
+          "awayWins": 8
+        },
+        "lineups": {
+          "home_formation": "4-4-2",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Leo Román", "Adrià Altimira", "Miguel Loureiro", "José Giménez", "Giacomo Quagliata", "Mario Soriano", "Lorenzo Amatucci", "Marc Casadó", "Yeremay Hernández", "Bil Nsongo", "Pierre-Emerick Aubameyang"],
+          "away_players": ["Joan García", "Eric García", "Pau Cubarsí", "Gerard Martín", "João Cancelo", "Frenkie de Jong", "Pedri", "Lamine Yamal", "Dani Olmo", "Anthony Gordon", "Raphinha"],
+          "home_missing_players": ["Bright Ede"],
+          "away_missing_players": ["Jordi Pesquer", "Marc Bernal", "Hamza Abdelkarim", "Alejandro Balde", "Xavi Espart", "Fermín López", "Roony Bardghji"]
+        },
+        "pregame_form": {
+          "home": "LWWDL",
+          "away": "WWWWW"
+        }
+      }
+    },
+    {
+      "team1": "Arsenal",
+      "team1_logo": "https://img.singhs.com.np/team/9825.png",
+      "team2": "Man City",
+      "team2_logo": "https://img.singhs.com.np/team/8456.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "start": "2026-11-30T01:30:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=arsenal",
+      "streaming_url": "https://cdn.singhs.com.np/arsenal.json",
+      "event_id": 5795525,
+      "football_data": {
+        "event": {
+          "match_id": 5795525,
+          "league": "Premier League",
+          "league_id": 47,
+          "round": 12,
+          "tournament": "Premier League",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 16:30:00 GMT",
+          "venue": "Emirates Stadium",
+          "venue_city": "London",
+          "venue_country": "England",
+          "venue_lat": 51.555074614,
+          "venue_lng": -0.108457804,
+          "stadium_capacity": 60704,
+          "stadium_surface": "grass",
+          "referee": "John Brooks",
+          "home_team": {
+            "name": "Arsenal",
+            "id": 9825
+          },
+          "away_team": {
+            "name": "Manchester City",
+            "id": 8456
+          },
+          "home_manager": "Mikel Arteta",
+          "away_manager": "Enzo Maresca",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 12,
+          "draws": 10,
+          "awayWins": 23
+        },
+        "lineups": {
+          "home_formation": "4-2-3-1",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Kepa Arrizabalaga", "Jurriën Timber", "Ezri Konsa", "Gabriel", "Riccardo Calafiori", "Declan Rice", "Bruno Guimarães", "Noni Madueke", "Martin Ødegaard", "Eberechi Eze", "Kai Havertz"],
+          "away_players": ["Gianluigi Donnarumma", "Abdukodir Khusanov", "Rúben Dias", "Marc Guéhi", "Joško Gvardiol", "Elliot Anderson", "Ayyoub Bouaddi", "Iliman Ndiaye", "Enzo Fernández", "Jérémy Doku", "Erling Haaland"],
+          "home_missing_players": ["David Raya", "Martín Zubimendi", "Bukayo Saka"],
+          "away_missing_players": ["Antoine Semenyo"]
+        },
+        "pregame_form": {
+          "home": "WWWDD",
+          "away": "LWLDD"
+        }
+      }
+    },
+    {
+      "team1": "Roma",
+      "team1_logo": "https://img.singhs.com.np/team/8686.png",
+      "team2": "Monza",
+      "team2_logo": "https://img.singhs.com.np/team/6504.png",
+      "league_logo": "https://img.singhs.com.np/league/55.png",
+      "league": "Serie A",
+      "start": "2026-11-30T02:00:00+09:00",
+      "league_id": 55,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=roma",
+      "streaming_url": "https://cdn.singhs.com.np/roma.json",
+      "event_id": 5749760,
+      "football_data": {
+        "event": {
+          "match_id": 5749760,
+          "league": "Serie A",
+          "league_id": 55,
+          "round": 13,
+          "tournament": "Serie A",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 17:00:00 GMT",
+          "venue": "Stadio Olimpico",
+          "venue_city": "Roma",
+          "venue_country": "Italy",
+          "venue_lat": 41.933947912,
+          "venue_lng": 12.454757094,
+          "stadium_capacity": 70634,
+          "stadium_surface": "grass",
+          "referee": "Giuseppe Collu",
+          "home_team": {
+            "name": "Roma",
+            "id": 8686
+          },
+          "away_team": {
+            "name": "Monza",
+            "id": 6504
+          },
+          "home_manager": "Gian Piero Gasperini",
+          "away_manager": "Ivan Jurić",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 4,
+          "draws": 2,
+          "awayWins": 0
+        },
+        "lineups": {
+          "home_formation": "3-4-2-1",
+          "away_formation": "3-5-2",
+          "home_players": ["Mile Svilar", "Daniele Ghilardi", "Evan N'Dicka", "Mario Hermoso", "Emanuele Lulli", "Bryan Cristante", "Manu Koné", "Wesley", "Paulo Dybala", "Rodrigo Mora", "Donyell Malen"],
+          "away_players": ["Noel Törnqvist", "Eddy Kouadio", "Saba Goglichidze", "Lorenzo Lucchesi", "Samuele Birindelli", "Ebenezer Akinsanmiro", "Leonardo Colombo", "Matteo Pessina", "Ricardo Mangas", "Gustavo Varela", "Jay Robinson"],
+          "home_missing_players": ["Devyne Rensch", "Lorenzo Pellegrini"],
+          "away_missing_players": ["Yvan Kouadio Maye", "Michael Folorunsho", "Cyril Ngonge"]
+        },
+        "pregame_form": {
+          "home": "WLWWD",
+          "away": "LLLLW"
+        }
+      }
+    },
+    {
+      "team1": "Dortmund",
+      "team1_logo": "https://img.singhs.com.np/team/9789.png",
+      "team2": "Leverkusen",
+      "team2_logo": "https://img.singhs.com.np/team/8178.png",
+      "league_logo": "https://img.singhs.com.np/league/1000005083.png",
+      "league": "Bundesliga",
+      "start": "2026-11-30T03:30:00+09:00",
+      "league_id": 1000005083,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=dortmund",
+      "streaming_url": "https://cdn.singhs.com.np/dortmund.json",
+      "event_id": 5881233,
+      "football_data": {
+        "event": {
+          "match_id": 5881233,
+          "league": "Bundesliga",
+          "league_id": 54,
+          "round": 11,
+          "tournament": "Bundesliga",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 18:30:00 GMT",
+          "venue": "SIGNAL IDUNA PARK",
+          "venue_city": "Dortmund",
+          "venue_country": "Germany",
+          "venue_lat": 51.492606578,
+          "venue_lng": 7.451777458,
+          "stadium_capacity": 81365,
+          "stadium_surface": "grass",
+          "referee": "Daniel Schlager",
+          "home_team": {
+            "name": "Borussia Dortmund",
+            "id": 9789
+          },
+          "away_team": {
+            "name": "Bayer Leverkusen",
+            "id": 8178
+          },
+          "home_manager": "Niko Kovač",
+          "away_manager": "Carles Martínez",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 17,
+          "draws": 6,
+          "awayWins": 10
+        },
+        "lineups": {
+          "home_formation": "3-4-2-1",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Gregor Kobel", "Joane Gadou", "Waldemar Anton", "Nico Schlotterbeck", "Julian Ryerson", "Jobe Bellingham", "Felix Nmecha", "Daniel Svensson", "Konstantinos Karetsas", "Maximilian Beier", "Serhou Guirassy"],
+          "away_players": ["Mark Flekken", "Jarell Quansah", "Edmond Tapsoba", "Facundo Medina", "Miguel Gutiérrez", "Equi Fernández", "Aleix García", "Nathan Tella", "Ibrahim Maza", "Afonso Moreira", "Patrik Schick"],
+          "home_missing_players": ["Emre Can", "Giannis Konstantelias", "Justin Lerma", "Samuele Inácio"],
+          "away_missing_players": ["Kennet Eichhorn", "Lucas Vázquez", "Martin Terrier"]
+        },
+        "pregame_form": {
+          "home": "DWWWD",
+          "away": "LLWWW"
+        }
+      }
+    },
+    {
+      "team1": "Vitória",
+      "team1_logo": "https://img.singhs.com.np/team/7733.png",
+      "team2": "Santos",
+      "team2_logo": "https://img.singhs.com.np/team/8514.png",
+      "league_logo": "https://img.singhs.com.np/league/1000001407.png",
+      "league": "Série A",
+      "start": "2026-11-30T04:00:00+09:00",
+      "league_id": 1000001407,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=santos",
+      "streaming_url": "https://cdn.singhs.com.np/santos.json",
+      "event_id": 5103732,
+      "football_data": {
+        "event": {
+          "match_id": 5103732,
+          "league": "Série A",
+          "league_id": 268,
+          "round": 37,
+          "tournament": "Série A",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 19:00:00 GMT",
+          "venue": "Estádio Manoel Barradas",
+          "venue_city": "Salvador, Bahia",
+          "venue_country": "Brazil",
+          "venue_lat": -12.919165391,
+          "venue_lng": -38.427081853,
+          "stadium_capacity": 35980,
+          "stadium_surface": "grass",
+          "referee": "Wilton Pereira Sampaio",
+          "home_team": {
+            "name": "Vitória",
+            "id": 7733
+          },
+          "away_team": {
+            "name": "Santos",
+            "id": 8514
+          },
+          "home_manager": "Lacerda",
+          "away_manager": "Cuca",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 4,
           "draws": 2,
           "awayWins": 11
         },
         "lineups": {
           "home_formation": "4-2-3-1",
-          "away_formation": "4-3-3",
-          "home_players": ["Matías Dituro", "Buba Sangaré", "Federico Redondo", "Víctor Chust", "Roy Revivo", "Gonzalo Villar", "Javi Morcillo", "Lucas Cepeda", "Grady Diangana", "Germán Valera", "Fer Niño"],
-          "away_players": ["Jan Oblak", "Marcos Llorente", "Marc Pubill", "Dávid Hancko", "Alejandro Grimaldo", "Johnny Cardoso", "Morten Hjulmand", "Pablo Barrios", "Giuliano Simeone", "Julián Álvarez", "Álex Baena"],
-          "home_missing_players": ["Adam Boayar", "Yago Santiago", "Rubén Sánchez", "Thomas Lemar"],
-          "away_missing_players": ["Jorge Domínguez", "Cristian Romero", "Ademola Lookman", "Alexander Sørloth"]
+          "away_formation": "4-1-3-2",
+          "home_players": ["Lucas Arcanjo", "Jamerson", "Cacá", "Emanuel Brítez", "Ramon", "Gabriel Baralhas", "Emmanuel Martínez", "Erick", "Matheuzinho", "Diego Tarzia", "Renê"],
+          "away_players": ["Diógenes", "Rodinei", "João Alencar", "Willian Arão", "Luan Peres", "Arthur", "Gabriel Bontempo", "Philippe Coutinho", "Éverton", "Gabriel Barbosa", "Neymar"],
+          "home_missing_players": ["Emmanuel Martínez", "Rafael Lacerda", "Fabiano Souza", "Nathan Mendes", "Riccieli", "Edu", "Dudu"],
+          "away_missing_players": ["Álvaro Barreal", "Lucas Veríssimo", "Gabriel Brazão", "Vinicius Lira"]
         },
         "pregame_form": {
-          "home": "WWLLD",
-          "away": "WLLWW"
+          "home": "DLLWW",
+          "away": "DDLWL"
         }
       }
     },
     {
-      "team1": "Inter",
-      "team1_logo": "https://img.singhs.com.np/team/8636.png",
-      "team2": "Genoa",
-      "team2_logo": "https://img.singhs.com.np/team/10233.png",
+      "team1": "Como",
+      "team1_logo": "https://img.singhs.com.np/team/10171.png",
+      "team2": "Juventus",
+      "team2_logo": "https://img.singhs.com.np/team/9885.png",
       "league_logo": "https://img.singhs.com.np/league/55.png",
       "league": "Serie A",
-      "start": "2026-11-29T04:45:00+09:00",
+      "start": "2026-11-30T04:45:00+09:00",
       "league_id": 55,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=inter",
-      "streaming_url": "https://cdn.singhs.com.np/inter.json",
-      "event_id": 5749764,
+      "details_url": "https://home.getemoji.online/?yosintv=juventus",
+      "streaming_url": "https://cdn.singhs.com.np/juventus.json",
+      "event_id": 5749762,
       "football_data": {
         "event": {
-          "match_id": 5749764,
+          "match_id": 5749762,
           "league": "Serie A",
           "league_id": 55,
           "round": 13,
           "tournament": "Serie A",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 19:45:00 GMT",
-          "venue": "Stadio Giuseppe Meazza",
-          "venue_city": "Milano",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 19:45:00 GMT",
+          "venue": "Stadio Giuseppe Sinigaglia",
+          "venue_city": "Como",
           "venue_country": "Italy",
-          "venue_lat": 45.478083998,
-          "venue_lng": 9.123979211,
-          "stadium_capacity": 75817,
+          "venue_lat": 45.813856655,
+          "venue_lng": 9.072376192,
+          "stadium_capacity": 13602,
           "stadium_surface": "grass",
-          "referee": "Giovanni Ayroldi",
+          "referee": "Maurizio Mariani",
           "home_team": {
-            "name": "Inter",
-            "id": 8636
+            "name": "Como",
+            "id": 10171
           },
           "away_team": {
-            "name": "Genoa",
-            "id": 10233
+            "name": "Juventus",
+            "id": 9885
           },
-          "home_manager": "Cristian Chivu",
-          "away_manager": "Daniele De Rossi",
+          "home_manager": "Cesc Fàbregas",
+          "away_manager": "Luciano Spalletti",
           "gender": "male",
           "coverage_level": "lower"
         },
         "h2h": {
-          "homeWins": 22,
-          "draws": 5,
-          "awayWins": 5
-        },
-        "lineups": {
-          "home_formation": "3-5-2",
-          "away_formation": "3-4-2-1",
-          "home_players": ["Ivan Provedel", "Benjamin Pavard", "Manuel Akanji", "Carlos Augusto", "Andy Diouf", "Nicolò Barella", "Petar Sučić", "Curtis Jones", "Federico Dimarco", "Marcus Thuram", "Lautaro Martínez"],
-          "away_players": ["Justin Bijlow", "Alessandro Marcandalli", "Sebastian Otoa", "Johan Vásquez", "Kingsley Ehizibue", "Hamed Traorè", "Samuel Wiafe", "Mikael Egill Ellertsson", "Junior Messias", "Stephan El Shaarawy", "Milutin Osmajić"],
-          "home_missing_players": ["Alessandro Bastoni", "Hakan Çalhanoğlu", "Ange-Yoan Bonny"],
-          "away_missing_players": ["Tommaso Baldanzi", "Leo Østigård", "Lorenzo Colombo"]
-        },
-        "pregame_form": {
-          "home": "LWWDW",
-          "away": "WWWLW"
-        }
-      }
-    },
-    {
-      "team1": "PSG",
-      "team1_logo": "https://img.singhs.com.np/team/9847.png",
-      "team2": "Lorient",
-      "team2_logo": "https://img.singhs.com.np/team/8689.png",
-      "league_logo": "https://img.singhs.com.np/league/1000006325.png",
-      "league": "Ligue 1",
-      "start": "2026-11-29T04:45:00+09:00",
-      "league_id": 1000006325,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=psg",
-      "streaming_url": "https://cdn.singhs.com.np/psg.json",
-      "event_id": 5803007,
-      "football_data": {
-        "event": {
-          "match_id": 5803007,
-          "league": "Ligue 1",
-          "league_id": 53,
-          "round": 12,
-          "tournament": "Ligue 1",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 19:45:00 GMT",
-          "venue": "Parc des Princes",
-          "venue_city": "Paris",
-          "venue_country": "France",
-          "venue_lat": 48.841433445,
-          "venue_lng": 2.253048867,
-          "stadium_capacity": 47929,
-          "stadium_surface": "grass",
-          "referee": "Bastien Dechepy",
-          "home_team": {
-            "name": "Paris Saint-Germain",
-            "id": 9847
-          },
-          "away_team": {
-            "name": "Lorient",
-            "id": 8689
-          },
-          "home_manager": "Luis Enrique",
-          "away_manager": "Alexandre Dujeux",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 16,
-          "draws": 7,
-          "awayWins": 3
-        },
-        "lineups": {
-          "home_formation": "4-3-3",
-          "away_formation": "3-4-2-1",
-          "home_players": ["Matvey Safonov", "Achraf Hakimi", "Marquinhos", "Willian Pacho", "Lucas Hernández", "Lucas Beraldo", "João Neves", "Fabián Ruiz", "Maghnes Akliouche", "Ousmane Dembélé", "Mika Godts"],
-          "away_players": ["Yvon Mvogo", "Nathaniel Adjei", "Montassar Talbi", "Nosa Edward Obaretin", "Dembo Sylla", "Noah Cadiou", "Arthur Avom", "Arsène Kouassi", "Jean-Victor Makengo", "Gabin Bernardeau", "Aiyegun Tosin"],
-          "home_missing_players": ["Nuno Mendes", "Désiré Doué", "Khvicha Kvaratskhelia"],
-          "away_missing_players": ["Souleymane Touré", "Bandiougou Fadiga", "Mohamed Bamba", "Panos Katseris"]
-        },
-        "pregame_form": {
-          "home": "WWWWD",
-          "away": "WDLWD"
-        }
-      }
-    },
-    {
-      "team1": "Real Madrid",
-      "team1_logo": "https://img.singhs.com.np/team/8633.png",
-      "team2": "Deportivo Alavés",
-      "team2_logo": "https://img.singhs.com.np/team/9866.png",
-      "league_logo": "https://img.singhs.com.np/league/87.png",
-      "league": "LaLiga",
-      "start": "2026-11-29T05:00:00+09:00",
-      "league_id": 87,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=realmadrid",
-      "streaming_url": "https://cdn.singhs.com.np/realmadrid.json",
-      "event_id": 5868148,
-      "football_data": {
-        "event": {
-          "match_id": 5868148,
-          "league": "LaLiga",
-          "league_id": 87,
-          "round": 14,
-          "tournament": "LaLiga",
-          "kick_off_time_utc": "Sat, 28 Nov 2026 20:00:00 GMT",
-          "venue": "Estadio Bernabéu",
-          "venue_city": "Madrid",
-          "venue_country": "Spain",
-          "venue_lat": 40.453068279,
-          "venue_lng": -3.688353896,
-          "stadium_capacity": 83186,
-          "stadium_surface": "grass",
-          "referee": "César Soto Grado",
-          "home_team": {
-            "name": "Real Madrid",
-            "id": 8633
-          },
-          "away_team": {
-            "name": "Deportivo Alavés",
-            "id": 9866
-          },
-          "home_manager": "José Mourinho",
-          "away_manager": "Quique Sánchez Flores",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 16,
+          "homeWins": 2,
           "draws": 0,
           "awayWins": 2
         },
         "lineups": {
           "home_formation": "4-2-3-1",
-          "away_formation": "3-5-2",
-          "home_players": ["Thibaut Courtois", "Federico Valverde", "Ibrahima Konaté", "Dean Huijsen", "Marc Cucurella", "Bernardo Silva", "Arda Güler", "Yan Diomande", "Jude Bellingham", "Vinícius Júnior", "Kylian Mbappé"],
-          "away_players": ["Antonio Sivera", "Nahuel Tenaglia", "Ville Koski", "Jonny Otto", "Ángel Pérez", "Pablo Ibáñez", "Antonio Blanco", "Denis Suárez", "Abderrahman Rebbach", "Lucas Boyé", "Toni Martínez"],
-          "home_missing_players": ["Raúl Asencio", "Trent Alexander-Arnold", "Rodrygo", "Endrick"],
-          "away_missing_players": ["Lander Pinillos", "Carlos Protesoni", "Facundo Garcés", "Hugo Novoa", "Mikel Rodríguez"]
+          "away_formation": "4-4-2",
+          "home_players": ["Jean Butez", "Yan Couto", "Jacobo Ramón", "Trevoh Chalobah", "Álex Valle", "Luis Milla", "Máximo Perrone", "Lucas Da Cunha", "Nico Paz", "Martin Baturina", "Anastasios Douvikas"],
+          "away_players": ["Guglielmo Vicario", "Zeki Çelik", "Gleison Bremer", "Jhon Lucumí", "Juan Cabal", "Weston McKennie", "Douglas Luiz", "Teun Koopmeiners", "Kerim Alajbegović", "Randal Kolo Muani", "Nick Woltemade"],
+          "home_missing_players": ["Riccardo Cassano", "Willy Kambwala", "Jesús Rodríguez", "Moise Kean"],
+          "away_missing_players": ["Kamil Grabara", "Khéphren Thuram-Ulien", "Manuel Locatelli", "Nicolás González", "Kenan Yıldız"]
         },
         "pregame_form": {
-          "home": "WWWWW",
-          "away": "DLDWW"
+          "home": "WWLWW",
+          "away": "WWDWW"
+        }
+      }
+    },
+    {
+      "team1": "FC Porto",
+      "team1_logo": "https://img.singhs.com.np/team/9773.png",
+      "team2": "Sporting CP",
+      "team2_logo": "https://img.singhs.com.np/team/9768.png",
+      "league_logo": "https://img.singhs.com.np/league/61.png",
+      "league": "Liga Portugal",
+      "start": "2026-11-30T05:30:00+09:00",
+      "league_id": 61,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=fcporto",
+      "streaming_url": "https://cdn.singhs.com.np/fcporto.json",
+      "event_id": 5887687,
+      "football_data": {
+        "event": {
+          "match_id": 5887687,
+          "league": "Liga Portugal",
+          "league_id": 61,
+          "round": 12,
+          "tournament": "Liga Portugal",
+          "kick_off_time_utc": "Sun, 29 Nov 2026 20:30:00 GMT",
+          "venue": "Estádio Do Dragão",
+          "venue_city": "Porto",
+          "venue_country": "Portugal",
+          "venue_lat": 41.16179085,
+          "venue_lng": -8.5837394,
+          "stadium_capacity": 50399,
+          "stadium_surface": "grass",
+          "referee": "João Pinheiro",
+          "home_team": {
+            "name": "FC Porto",
+            "id": 9773
+          },
+          "away_team": {
+            "name": "Sporting CP",
+            "id": 9768
+          },
+          "home_manager": "Francesco Farioli",
+          "away_manager": "Paulo Fonseca",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 19,
+          "draws": 18,
+          "awayWins": 10
+        },
+        "lineups": {
+          "home_formation": "4-3-3",
+          "away_formation": "4-3-3",
+          "home_players": ["Diogo Costa", "Alberto Costa", "Jan Bednarek", "Jakub Kiwior", "Zaidu Sanusi", "Victor Froholdt", "Pablo Rosario", "Gabriel Veiga", "Pepê", "André Silva", "Borja Sainz"],
+          "away_players": ["Kaique Pereira", "Iván Fresneda", "Eduardo Quaresma", "Gonçalo Inácio", "Maxi Araújo", "Silas Andersen", "Sergi Altimira", "Issa Doumbia", "Geny Catamo", "Luis Suárez", "Nestory Irankunda"],
+          "home_missing_players": ["Chris Smalling", "Gabriel Mec", "Vasco Sousa"],
+          "away_missing_players": ["Zeno Debast", "Nuno Santos"]
+        },
+        "pregame_form": {
+          "home": "WWWDW",
+          "away": "WWWWD"
         }
       }
     }
