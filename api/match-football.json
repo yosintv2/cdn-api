@@ -59,7 +59,8 @@
           "home": "DWLLL",
           "away": "WWWWL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Chelsea",
@@ -120,7 +121,8 @@
           "home": "DWLLL",
           "away": "DLLWL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Liverpool",
@@ -181,7 +183,8 @@
           "home": "LWWWD",
           "away": "LWDDL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Man City",
@@ -242,129 +245,8 @@
           "home": "WLDDD",
           "away": "DLWWW"
         }
-      }
-    },
-    {
-      "team1": "Frankfurt",
-      "team1_logo": "https://img.singhs.com.np/team/9810.png",
-      "team2": "Dortmund",
-      "team2_logo": "https://img.singhs.com.np/team/9789.png",
-      "league_logo": "https://img.singhs.com.np/league/936417.png",
-      "league": "DFB Pokal",
-      "start": "2026-12-03T04:45:00+09:00",
-      "league_id": 936417,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=dortmund",
-      "streaming_url": "https://cdn.singhs.com.np/dortmund.json",
-      "event_id": 6545816,
-      "football_data": {
-        "event": {
-          "match_id": 6545816,
-          "league": "DFB Pokal",
-          "league_id": 936417,
-          "round": 1,
-          "tournament": "DFB Pokal",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 19:45:00 GMT",
-          "venue": "Deutsche Bank Park",
-          "venue_city": "Frankfurt am Main",
-          "venue_country": "Germany",
-          "venue_lat": 50.06857736,
-          "venue_lng": 8.645448312,
-          "stadium_capacity": 60100,
-          "stadium_surface": "grass",
-          "referee": "Felix Zwayer",
-          "home_team": {
-            "name": "Eintracht Frankfurt",
-            "id": 9810
-          },
-          "away_team": {
-            "name": "Borussia Dortmund",
-            "id": 9789
-          },
-          "home_manager": "Adolf Hütter",
-          "away_manager": "Niko Kovač",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 6,
-          "draws": 8,
-          "awayWins": 21
-        },
-        "lineups": {
-          "home_formation": "4-4-2",
-          "away_formation": "3-4-2-1",
-          "home_players": ["Noah Atubolu", "Ansgar Knauff", "Robin Koch", "Lilian Brassier", "Elias Baum", "Ritsu Doan", "Noël Aséko", "Raphael Onyedika", "Farès Chaïbi", "Younes Ebnoutalib", "Jonathan Burkardt"],
-          "away_players": ["Gregor Kobel", "Joane Gadou", "Waldemar Anton", "Nico Schlotterbeck", "Julian Ryerson", "Jobe Bellingham", "Joey Veerman", "Daniel Svensson", "Fábio Silva", "Felix Nmecha", "Serhou Guirassy"],
-          "home_missing_players": ["Can Uzun", "Jessic Ngankam"],
-          "away_missing_players": ["Alexander Meyer", "Emre Can", "Giannis Konstantelias", "Justin Lerma", "Marcel Sabitzer", "Samuele Inácio", "Konstantinos Karetsas"]
-        },
-        "pregame_form": {
-          "home": "WWDWD",
-          "away": "WWWDL"
-        }
-      }
-    },
-    {
-      "team1": "Aston Villa",
-      "team1_logo": "https://img.singhs.com.np/team/10252.png",
-      "team2": "Everton",
-      "team2_logo": "https://img.singhs.com.np/team/8668.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-12-03T05:15:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=astonvilla",
-      "streaming_url": "https://cdn.singhs.com.np/astonvilla.json",
-      "event_id": 5795536,
-      "football_data": {
-        "event": {
-          "match_id": 5795536,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 13,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 20:15:00 GMT",
-          "venue": "Villa Park",
-          "venue_city": "Birmingham",
-          "venue_country": "England",
-          "venue_lat": 52.509090736,
-          "venue_lng": -1.884841919,
-          "stadium_capacity": 43205,
-          "stadium_surface": "grass",
-          "referee": "Thomas Bramall",
-          "home_team": {
-            "name": "Aston Villa",
-            "id": 10252
-          },
-          "away_team": {
-            "name": "Everton",
-            "id": 8668
-          },
-          "home_manager": "Unai Emery",
-          "away_manager": "David Moyes",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 11,
-          "draws": 8,
-          "awayWins": 8
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Zion Suzuki", "Matty Cash", "Victor Nilsson Lindelöf", "Tyrone Mings", "Ian Maatsen", "Boubacar Kamara", "Leon Goretzka", "John McGinn", "Emiliano Buendía", "Johan Manzambi", "Nicolas Jackson"],
-          "away_players": ["Jordan Pickford", "Jake O'Brien", "Michael Keane", "Jarrad Branthwaite", "Vitaliy Mykolenko", "Hayden Hackney", "James Garner", "Brennan Johnson", "Kiernan Dewsbury-Hall", "Jack Grealish", "Thierno Barry"],
-          "home_missing_players": ["Matteo Ruggeri", "Amadou Onana"],
-          "away_missing_players": ["James Tarkowski", "Christian Nørgaard"]
-        },
-        "pregame_form": {
-          "home": "LDDLD",
-          "away": "WWWLD"
-        }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Brentford",
@@ -425,7 +307,8 @@
           "home": "LWLWW",
           "away": "WWDDD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Newcastle",
@@ -486,7 +369,8 @@
           "home": "LLDDW",
           "away": "WDLDL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Barcelona",
@@ -547,7 +431,8 @@
           "home": "WWWWW",
           "away": "LLWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Santos",
@@ -608,7 +493,8 @@
           "home": "DLWLW",
           "away": "LWLDL"
         }
-      }
+      },
+      "pushed": true
     }
   ]
 }
