@@ -10,8 +10,8 @@
       "start": "2026-12-04T03:00:00+09:00",
       "league_id": 1000005303,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=cdatleticopaso",
-      "streaming_url": "https://cdn.singhs.com.np/cdatleticopaso.json",
+      "details_url": "https://home.getemoji.online/?yosintv=sevilla",
+      "streaming_url": "https://cdn.singhs.com.np/sevilla.json",
       "event_id": 1000024652,
       "football_data": {
         "event": {
@@ -49,7 +49,12 @@
           "home_players": [],
           "away_players": [],
           "home_missing_players": [],
-          "away_missing_players": ["José Ángel Carmona", "Alfon González", "Miguel Sierra", "Marcão"]
+          "away_missing_players": [
+            "José Ángel Carmona",
+            "Alfon González",
+            "Miguel Sierra",
+            "Marcão"
+          ]
         },
         "pregame_form": {
           "home": "LDLWD",
@@ -107,10 +112,46 @@
         "lineups": {
           "home_formation": "3-5-2",
           "away_formation": "4-3-3",
-          "home_players": ["Guglielmo Vicario", "Pierre Kalulu", "Gleison Bremer", "Jhon Lucumí", "Zeki Çelik", "Weston McKennie", "Pape Sarr", "Teun Koopmeiners", "Andrea Cambiaso", "Randal Kolo Muani", "Nick Woltemade"],
-          "away_players": ["Arijanet Murić", "Sebastian Walukiewicz", "Jay Idzes", "Duje Ćaleta-Car", "Josh Doig", "Ibrahim Sulemana", "Nemanja Matić", "Kristian Thorstvedt", "Domenico Berardi", "Kieron Bowie", "Armand Laurienté"],
-          "home_missing_players": ["Lloyd Kelly", "Kamil Grabara", "Khéphren Thuram-Ulien", "Manuel Locatelli", "Kenan Yıldız"],
-          "away_missing_players": ["Cristian Volpato", "Daniel Boloca", "Fedde Leysen", "Ismaël Koné", "Vasilije Adžić"]
+          "home_players": [
+            "Guglielmo Vicario",
+            "Pierre Kalulu",
+            "Gleison Bremer",
+            "Jhon Lucumí",
+            "Zeki Çelik",
+            "Weston McKennie",
+            "Pape Sarr",
+            "Teun Koopmeiners",
+            "Andrea Cambiaso",
+            "Randal Kolo Muani",
+            "Nick Woltemade"
+          ],
+          "away_players": [
+            "Arijanet Murić",
+            "Sebastian Walukiewicz",
+            "Jay Idzes",
+            "Duje Ćaleta-Car",
+            "Josh Doig",
+            "Ibrahim Sulemana",
+            "Nemanja Matić",
+            "Kristian Thorstvedt",
+            "Domenico Berardi",
+            "Kieron Bowie",
+            "Armand Laurienté"
+          ],
+          "home_missing_players": [
+            "Lloyd Kelly",
+            "Kamil Grabara",
+            "Khéphren Thuram-Ulien",
+            "Manuel Locatelli",
+            "Kenan Yıldız"
+          ],
+          "away_missing_players": [
+            "Cristian Volpato",
+            "Daniel Boloca",
+            "Fedde Leysen",
+            "Ismaël Koné",
+            "Vasilije Adžić"
+          ]
         },
         "pregame_form": {
           "home": "WDWWL",
@@ -168,10 +209,48 @@
         "lineups": {
           "home_formation": "4-2-3-1",
           "away_formation": "4-2-3-1",
-          "home_players": ["Antonín Kinský", "Archie Gray", "Jan Paul van Hecke", "Marcos Senesi", "Andrew Robertson", "Sandro Tonali", "Mateus Fernandes", "Dejan Kulusevski", "Conor Gallagher", "Lucá Williams-Barnett", "Omar Marmoush"],
-          "away_players": ["Bernd Leno", "Timothy Castagne", "David Affengruber", "Calvin Bassey", "Antonee Robinson", "Sander Berge", "Shea Charles", "Ryan Sessegnon", "Joshua King", "Alex Iwobi", "Rodrigo Muniz"],
-          "home_missing_players": ["James Maddison", "Lucas Bergvall", "Tosin Adarabioyo", "Xavi Simons", "Mathys Tel", "Mykhaylo Mudryk", "Sávio", "Wilson Odobert"],
-          "away_missing_players": ["Benjamin Lecomte", "Joachim Andersen", "Emile Smith Rowe", "Oscar Bobb"]
+          "home_players": [
+            "Antonín Kinský",
+            "Archie Gray",
+            "Jan Paul van Hecke",
+            "Marcos Senesi",
+            "Andrew Robertson",
+            "Sandro Tonali",
+            "Mateus Fernandes",
+            "Dejan Kulusevski",
+            "Conor Gallagher",
+            "Lucá Williams-Barnett",
+            "Omar Marmoush"
+          ],
+          "away_players": [
+            "Bernd Leno",
+            "Timothy Castagne",
+            "David Affengruber",
+            "Calvin Bassey",
+            "Antonee Robinson",
+            "Sander Berge",
+            "Shea Charles",
+            "Ryan Sessegnon",
+            "Joshua King",
+            "Alex Iwobi",
+            "Rodrigo Muniz"
+          ],
+          "home_missing_players": [
+            "James Maddison",
+            "Lucas Bergvall",
+            "Tosin Adarabioyo",
+            "Xavi Simons",
+            "Mathys Tel",
+            "Mykhaylo Mudryk",
+            "Sávio",
+            "Wilson Odobert"
+          ],
+          "away_missing_players": [
+            "Benjamin Lecomte",
+            "Joachim Andersen",
+            "Emile Smith Rowe",
+            "Oscar Bobb"
+          ]
         },
         "pregame_form": {
           "home": "WWLWW",
