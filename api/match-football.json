@@ -1,500 +1,183 @@
 {
   "matches": [
     {
-      "team1": "Real Sociedad",
-      "team1_logo": "https://img.singhs.com.np/team/8560.png",
-      "team2": "Real Madrid",
-      "team2_logo": "https://img.singhs.com.np/team/8633.png",
-      "league_logo": "https://img.singhs.com.np/league/87.png",
-      "league": "LaLiga",
-      "start": "2026-12-03T03:00:00+09:00",
-      "league_id": 87,
+      "team1": "CD Atlético Paso",
+      "team1_logo": "https://images.fotmob.com/image_resources/logo/teamlogo/1394299.png",
+      "team2": "Sevilla",
+      "team2_logo": "https://img.singhs.com.np/team/8302.png",
+      "league_logo": "https://img.singhs.com.np/league/1000005303.png",
+      "league": "Copa del Rey - 2nd Round",
+      "start": "2026-12-04T03:00:00+09:00",
+      "league_id": 1000005303,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=realmadrid",
-      "streaming_url": "https://cdn.singhs.com.np/realmadrid.json",
-      "event_id": 5868239,
+      "details_url": "https://home.getemoji.online/?yosintv=cdatleticopaso",
+      "streaming_url": "https://cdn.singhs.com.np/cdatleticopaso.json",
+      "event_id": 1000024652,
       "football_data": {
         "event": {
-          "match_id": 5868239,
-          "league": "LaLiga",
-          "league_id": 87,
-          "round": 23,
-          "tournament": "LaLiga",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 18:00:00 GMT",
-          "venue": "Estadio Municipal de Anoeta",
-          "venue_city": "Donostia-San Sebastián",
+          "match_id": 1000024652,
+          "league": "Copa del Rey",
+          "league_id": 138,
+          "round": 2,
+          "tournament": "Copa del Rey",
+          "kick_off_time_utc": "Thu, 03 Dec 2026 18:00:00 GMT",
+          "venue": "Campo Municipal de El Paso",
+          "venue_city": "El Paso",
           "venue_country": "Spain",
-          "venue_lat": 43.301375816,
-          "venue_lng": -1.97360158,
-          "stadium_capacity": 40000,
-          "stadium_surface": "grass",
-          "referee": "José María Sánchez Martínez",
+          "venue_lat": 28.647401614,
+          "venue_lng": -17.884034971,
+          "stadium_capacity": 5000,
+          "stadium_surface": "artificial turf",
+          "referee": "Jon Ander González Esteban",
           "home_team": {
-            "name": "Real Sociedad",
-            "id": 8560
+            "name": "CD Atlético Paso",
+            "id": 1394299
           },
           "away_team": {
-            "name": "Real Madrid",
-            "id": 8633
+            "name": "Sevilla",
+            "id": 8302
           },
-          "home_manager": "Pellegrino Matarazzo",
-          "away_manager": "José Mourinho",
+          "home_manager": null,
+          "away_manager": null,
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": null,
+        "lineups": {
+          "home_formation": null,
+          "away_formation": null,
+          "home_players": [],
+          "away_players": [],
+          "home_missing_players": [],
+          "away_missing_players": ["José Ángel Carmona", "Alfon González", "Miguel Sierra", "Marcão"]
+        },
+        "pregame_form": {
+          "home": "LDLWD",
+          "away": "WLDDW"
+        }
+      }
+    },
+    {
+      "team1": "Juventus",
+      "team1_logo": "https://img.singhs.com.np/team/9885.png",
+      "team2": "Sassuolo",
+      "team2_logo": "https://img.singhs.com.np/team/7943.png",
+      "league_logo": "https://img.singhs.com.np/league/938423.png",
+      "league": "Coppa Italia",
+      "start": "2026-12-04T05:00:00+09:00",
+      "league_id": 938423,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=juventus",
+      "streaming_url": "https://cdn.singhs.com.np/juventus.json",
+      "event_id": 6003680,
+      "football_data": {
+        "event": {
+          "match_id": 6003680,
+          "league": "Coppa Italia",
+          "league_id": 938423,
+          "round": 1,
+          "tournament": "Coppa Italia",
+          "kick_off_time_utc": "Thu, 03 Dec 2026 20:00:00 GMT",
+          "venue": "Allianz Stadium",
+          "venue_city": "Torino",
+          "venue_country": "Italy",
+          "venue_lat": 45.109527284,
+          "venue_lng": 7.641302313,
+          "stadium_capacity": 41700,
+          "stadium_surface": "grass",
+          "referee": null,
+          "home_team": {
+            "name": "Juventus",
+            "id": 9885
+          },
+          "away_team": {
+            "name": "Sassuolo",
+            "id": 7943
+          },
+          "home_manager": "Luciano Spalletti",
+          "away_manager": "Roberto D'Aversa",
           "gender": "male",
           "coverage_level": "lower"
         },
         "h2h": {
-          "homeWins": 5,
-          "draws": 5,
-          "awayWins": 26
+          "homeWins": 18,
+          "draws": 4,
+          "awayWins": 5
         },
         "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Alex Remiro", "Héctor Fort", "Jon Martín", "Mamadou Sarr", "Sergio Gómez", "Carlos Soler", "Beñat Turrientes", "Takefusa Kubo", "Luka Sučić", "Gonçalo Guedes", "Mikel Oyarzabal"],
-          "away_players": ["Thibaut Courtois", "Federico Valverde", "Antonio Rüdiger", "Dean Huijsen", "Marc Cucurella", "Bernardo Silva", "Aurélien Tchouaméni", "Yan Diomande", "Arda Güler", "Vinícius Júnior", "Kylian Mbappé"],
-          "home_missing_players": ["Álvaro Odriozola", "Jon Aramburu", "Yangel Herrera", "Ander Barrenetxea"],
-          "away_missing_players": ["Ibrahima Konaté", "Raúl Asencio", "Jude Bellingham", "Rodrygo", "Endrick"]
+          "home_formation": "3-5-2",
+          "away_formation": "4-3-3",
+          "home_players": ["Guglielmo Vicario", "Pierre Kalulu", "Gleison Bremer", "Jhon Lucumí", "Zeki Çelik", "Weston McKennie", "Pape Sarr", "Teun Koopmeiners", "Andrea Cambiaso", "Randal Kolo Muani", "Nick Woltemade"],
+          "away_players": ["Arijanet Murić", "Sebastian Walukiewicz", "Jay Idzes", "Duje Ćaleta-Car", "Josh Doig", "Ibrahim Sulemana", "Nemanja Matić", "Kristian Thorstvedt", "Domenico Berardi", "Kieron Bowie", "Armand Laurienté"],
+          "home_missing_players": ["Lloyd Kelly", "Kamil Grabara", "Khéphren Thuram-Ulien", "Manuel Locatelli", "Kenan Yıldız"],
+          "away_missing_players": ["Cristian Volpato", "Daniel Boloca", "Fedde Leysen", "Ismaël Koné", "Vasilije Adžić"]
         },
         "pregame_form": {
-          "home": "DWLLL",
-          "away": "WWWWL"
+          "home": "WDWWL",
+          "away": "LLLLD"
         }
-      },
-      "pushed": true
+      }
     },
     {
-      "team1": "Chelsea",
-      "team1_logo": "https://img.singhs.com.np/team/8455.png",
-      "team2": "Crystal Palace",
-      "team2_logo": "https://img.singhs.com.np/team/9826.png",
+      "team1": "Tottenham",
+      "team1_logo": "https://img.singhs.com.np/team/8586.png",
+      "team2": "Fulham",
+      "team2_logo": "https://img.singhs.com.np/team/9879.png",
       "league_logo": "https://img.singhs.com.np/league/47.png",
       "league": "Premier League",
-      "start": "2026-12-03T04:30:00+09:00",
+      "start": "2026-12-04T05:00:00+09:00",
       "league_id": 47,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=chelsea",
-      "streaming_url": "https://cdn.singhs.com.np/chelsea.json",
-      "event_id": 5795538,
+      "details_url": "https://home.getemoji.online/?yosintv=tottenhamhotspur",
+      "streaming_url": "https://cdn.singhs.com.np/tottenhamhotspur.json",
+      "event_id": 5795544,
       "football_data": {
         "event": {
-          "match_id": 5795538,
+          "match_id": 5795544,
           "league": "Premier League",
           "league_id": 47,
           "round": 13,
           "tournament": "Premier League",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 19:30:00 GMT",
-          "venue": "Stamford Bridge",
+          "kick_off_time_utc": "Thu, 03 Dec 2026 20:00:00 GMT",
+          "venue": "Tottenham Hotspur Stadium",
           "venue_city": "London",
           "venue_country": "England",
-          "venue_lat": 51.481711963,
-          "venue_lng": -0.190974623,
-          "stadium_capacity": 40044,
+          "venue_lat": 51.604216666,
+          "venue_lng": -0.066229079,
+          "stadium_capacity": 62850,
           "stadium_surface": "grass",
-          "referee": "Thomas Kirk",
+          "referee": "Paul Tierney",
           "home_team": {
-            "name": "Chelsea",
-            "id": 8455
+            "name": "Tottenham Hotspur",
+            "id": 8586
           },
           "away_team": {
-            "name": "Crystal Palace",
-            "id": 9826
+            "name": "Fulham",
+            "id": 9879
           },
-          "home_manager": "Xabi Alonso",
-          "away_manager": "Thomas Frank",
+          "home_manager": "Roberto De Zerbi",
+          "away_manager": "Álvaro Arbeloa",
           "gender": "male",
           "coverage_level": "lower"
         },
         "h2h": {
-          "homeWins": 21,
+          "homeWins": 14,
           "draws": 3,
-          "awayWins": 4
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "3-4-2-1",
-          "home_players": ["Emiliano Martínez", "Marco Palestra", "Levi Colwill", "Moisés Caicedo", "Pep Chavarría", "Roméo Lavia", "Valentín Barco", "Pedro Neto", "Cole Palmer", "Morgan Rogers", "Emanuel Emegha"],
-          "away_players": ["Dean Henderson", "Chris Richards", "Jaydee Canvot", "Jefferson Lerma", "Anan Khalaili", "Adam Wharton", "Quinten Timber", "Tyrick Mitchell", "Daichi Kamada", "Yéremi Pino", "Jean-Philippe Mateta"],
-          "home_missing_players": ["Jorrel Hato", "Maxence Lacroix", "Reece James", "Jamie Gittens", "João Pedro"],
-          "away_missing_players": ["Takehiro Tomiyasu", "Chadi Riad", "Ismaïla Sarr"]
-        },
-        "pregame_form": {
-          "home": "DWLLL",
-          "away": "DLLWL"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Liverpool",
-      "team1_logo": "https://img.singhs.com.np/team/8650.png",
-      "team2": "Sunderland",
-      "team2_logo": "https://img.singhs.com.np/team/8472.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-12-03T04:30:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=liverpool",
-      "streaming_url": "https://cdn.singhs.com.np/liverpool.json",
-      "event_id": 5795541,
-      "football_data": {
-        "event": {
-          "match_id": 5795541,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 13,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 19:30:00 GMT",
-          "venue": "Anfield",
-          "venue_city": "Liverpool",
-          "venue_country": "England",
-          "venue_lat": 53.430827885,
-          "venue_lng": -2.960852981,
-          "stadium_capacity": 61276,
-          "stadium_surface": "grass",
-          "referee": "Lewis Smith",
-          "home_team": {
-            "name": "Liverpool",
-            "id": 8650
-          },
-          "away_team": {
-            "name": "Sunderland",
-            "id": 8472
-          },
-          "home_manager": "Andoni Iraola",
-          "away_manager": "Régis Le Bris",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 9,
-          "draws": 7,
-          "awayWins": 1
+          "awayWins": 6
         },
         "lineups": {
           "home_formation": "4-2-3-1",
           "away_formation": "4-2-3-1",
-          "home_players": ["Alisson Becker", "Ronald Araujo", "Jérémy Jacquet", "Virgil van Dijk", "Konstantinos Tsimikas", "Trey Nyoni", "Dominik Szoboszlai", "Víctor Muñoz", "Florian Wirtz", "Rio Ngumoha", "Alexander Isak"],
-          "away_players": ["Robin Roefs", "Trai Hume", "Nordi Mukiele", "Luke O'Nien", "Dayann Méthalie", "Jules Ahoka", "Noah Sadiki", "Nilson Angulo", "Chris Rigg", "Malick Fofana", "Timur Tuterov"],
-          "home_missing_players": ["Conor Bradley", "Giovanni Leoni", "Ryan Gravenberch", "Cody Gakpo", "Hugo Ekitiké"],
-          "away_missing_players": ["Omar Alderete", "Daniel Ballard", "Thomas Meunier", "Enzo Le Fée", "Granit Xhaka", "Habib Diarra", "Brian Brobbey", "Romaine Mundle"]
+          "home_players": ["Antonín Kinský", "Archie Gray", "Jan Paul van Hecke", "Marcos Senesi", "Andrew Robertson", "Sandro Tonali", "Mateus Fernandes", "Dejan Kulusevski", "Conor Gallagher", "Lucá Williams-Barnett", "Omar Marmoush"],
+          "away_players": ["Bernd Leno", "Timothy Castagne", "David Affengruber", "Calvin Bassey", "Antonee Robinson", "Sander Berge", "Shea Charles", "Ryan Sessegnon", "Joshua King", "Alex Iwobi", "Rodrigo Muniz"],
+          "home_missing_players": ["James Maddison", "Lucas Bergvall", "Tosin Adarabioyo", "Xavi Simons", "Mathys Tel", "Mykhaylo Mudryk", "Sávio", "Wilson Odobert"],
+          "away_missing_players": ["Benjamin Lecomte", "Joachim Andersen", "Emile Smith Rowe", "Oscar Bobb"]
         },
         "pregame_form": {
-          "home": "LWWWD",
-          "away": "LWDDL"
+          "home": "WWLWW",
+          "away": "LDDDL"
         }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Man City",
-      "team1_logo": "https://img.singhs.com.np/team/8456.png",
-      "team2": "Leeds",
-      "team2_logo": "https://img.singhs.com.np/team/8463.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-12-03T04:30:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=mancity",
-      "streaming_url": "https://cdn.singhs.com.np/mancity.json",
-      "event_id": 5795542,
-      "football_data": {
-        "event": {
-          "match_id": 5795542,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 13,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 19:30:00 GMT",
-          "venue": "Etihad Stadium",
-          "venue_city": "Manchester",
-          "venue_country": "England",
-          "venue_lat": 53.483152259,
-          "venue_lng": -2.200409174,
-          "stadium_capacity": 61470,
-          "stadium_surface": "grass",
-          "referee": "Chris Kavanagh",
-          "home_team": {
-            "name": "Manchester City",
-            "id": 8456
-          },
-          "away_team": {
-            "name": "Leeds United",
-            "id": 8463
-          },
-          "home_manager": "Enzo Maresca",
-          "away_manager": "Daniel Farke",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 7,
-          "draws": 1,
-          "awayWins": 1
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "3-4-2-1",
-          "home_players": ["Gianluigi Donnarumma", "Matheus Nunes", "Abdukodir Khusanov", "Marc Guéhi", "Joško Gvardiol", "Mateo Kovačić", "Elliot Anderson", "Phil Foden", "Enzo Fernández", "Iliman Ndiaye", "Erling Haaland"],
-          "away_players": ["James Trafford", "Joe Rodon", "Nico Elvedi", "Tarik Muharemović", "James Justin", "Ethan Ampadu", "Anton Stach", "Melvin Bard", "Sean Longstaff", "Brenden Aaronson", "Dominic Calvert-Lewin"],
-          "home_missing_players": ["Rayan Cherki", "Antoine Semenyo"],
-          "away_missing_players": ["Jayden Bogle", "Mateo Joseph"]
-        },
-        "pregame_form": {
-          "home": "WLDDD",
-          "away": "DLWWW"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Brentford",
-      "team1_logo": "https://img.singhs.com.np/team/9937.png",
-      "team2": "Arsenal",
-      "team2_logo": "https://img.singhs.com.np/team/9825.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-12-03T05:15:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=arsenal",
-      "streaming_url": "https://cdn.singhs.com.np/arsenal.json",
-      "event_id": 5795537,
-      "football_data": {
-        "event": {
-          "match_id": 5795537,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 13,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 20:15:00 GMT",
-          "venue": "Gtech Community Stadium",
-          "venue_city": "Brentford, Middlesex",
-          "venue_country": "England",
-          "venue_lat": 51.490729,
-          "venue_lng": -0.288884,
-          "stadium_capacity": 17250,
-          "stadium_surface": "grass",
-          "referee": "Samuel Barrott",
-          "home_team": {
-            "name": "Brentford",
-            "id": 9937
-          },
-          "away_team": {
-            "name": "Arsenal",
-            "id": 9825
-          },
-          "home_manager": "Keith Andrews",
-          "away_manager": "Mikel Arteta",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 1,
-          "draws": 3,
-          "awayWins": 8
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Caoimhín Kelleher", "Michael Kayode", "Kristoffer Ajer", "Sepp van den Berg", "Keane Lewis-Potter", "Mamadou Sangaré", "Vitaly Janelt", "Jaidon Anthony", "Mathias Jensen", "Kevin Schade", "Dango Ouattara"],
-          "away_players": ["David Raya", "Ben White", "William Saliba", "Gabriel", "Piero Hincapié", "Declan Rice", "Myles Lewis-Skelly", "Noni Madueke", "Martin Ødegaard", "Eberechi Eze", "Kai Havertz"],
-          "home_missing_players": ["Yehor Yarmoliuk", "Aaron Hickey", "Nathan Collins", "Rico Henry", "Antoni Milambo", "Callum Wilson", "Igor Thiago"],
-          "away_missing_players": ["Mikel Arteta", "Martín Zubimendi", "Bukayo Saka"]
-        },
-        "pregame_form": {
-          "home": "LWLWW",
-          "away": "WWDDD"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Newcastle",
-      "team1_logo": "https://img.singhs.com.np/team/10261.png",
-      "team2": "Man United",
-      "team2_logo": "https://img.singhs.com.np/team/10260.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-12-03T05:15:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=newcastle",
-      "streaming_url": "https://cdn.singhs.com.np/newcastle.json",
-      "event_id": 5795543,
-      "football_data": {
-        "event": {
-          "match_id": 5795543,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 13,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 20:15:00 GMT",
-          "venue": "St. James' Park",
-          "venue_city": "Newcastle upon Tyne",
-          "venue_country": "England",
-          "venue_lat": 54.975540166,
-          "venue_lng": -1.621620655,
-          "stadium_capacity": 52719,
-          "stadium_surface": "grass",
-          "referee": "Darren England",
-          "home_team": {
-            "name": "Newcastle United",
-            "id": 10261
-          },
-          "away_team": {
-            "name": "Manchester United",
-            "id": 10260
-          },
-          "home_manager": "Matthias Jaissle",
-          "away_manager": "Mauricio Pochettino",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 10,
-          "draws": 6,
-          "awayWins": 17
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Lukás Hornícek", "Amar Dedić", "Malick Thiaw", "Daniel Burn", "Lewis Hall", "Lewis Miley", "Jacob Ramsey", "Anthony Elanga", "Joseph Willock", "Harvey Barnes", "Yoane Wissa"],
-          "away_players": ["Senne Lammens", "Diogo Dalot", "Leny Yoro", "Lisandro Martínez", "Luke Shaw", "Youri Tielemans", "Kobbie Mainoo", "Shea Lacey", "Bruno Fernandes", "Bryan Mbeumo", "Matheus Cunha"],
-          "home_missing_players": ["Matias Fernandez-Pardo", "Sean Steur", "Ewen Jaouen", "Joelinton"],
-          "away_missing_players": ["Noussair Mazraoui", "Marcus Rashford", "Harry Maguire", "Carlos Baleba", "Manuel Ugarte", "Benjamin Šeško"]
-        },
-        "pregame_form": {
-          "home": "LLDDW",
-          "away": "WDLDL"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Barcelona",
-      "team1_logo": "https://img.singhs.com.np/team/8634.png",
-      "team2": "Atlético Madrid",
-      "team2_logo": "https://img.singhs.com.np/team/9906.png",
-      "league_logo": "https://img.singhs.com.np/league/87.png",
-      "league": "LaLiga",
-      "start": "2026-12-03T05:30:00+09:00",
-      "league_id": 87,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=barcelona",
-      "streaming_url": "https://cdn.singhs.com.np/barcelona.json",
-      "event_id": 5868237,
-      "football_data": {
-        "event": {
-          "match_id": 5868237,
-          "league": "LaLiga",
-          "league_id": 87,
-          "round": 23,
-          "tournament": "LaLiga",
-          "kick_off_time_utc": "Wed, 02 Dec 2026 20:30:00 GMT",
-          "venue": "Spotify Camp Nou",
-          "venue_city": "Barcelona",
-          "venue_country": "Spain",
-          "venue_lat": 41.380890137,
-          "venue_lng": 2.122812867,
-          "stadium_capacity": 99787,
-          "stadium_surface": "grass",
-          "referee": "José Luis Munuera Montero",
-          "home_team": {
-            "name": "Barcelona",
-            "id": 8634
-          },
-          "away_team": {
-            "name": "Atlético Madrid",
-            "id": 9906
-          },
-          "home_manager": "Hans-Dieter Flick",
-          "away_manager": "Diego Simeone",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 30,
-          "draws": 12,
-          "awayWins": 8
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-4-2",
-          "home_players": ["Joan García", "Eric García", "Pau Cubarsí", "Gerard Martín", "João Cancelo", "Rodri", "Pedri", "Lamine Yamal", "Dani Olmo", "Anthony Gordon", "Raphinha"],
-          "away_players": ["Jan Oblak", "Marcos Llorente", "Robin Le Normand", "Dávid Hancko", "Alejandro Grimaldo", "Giuliano Simeone", "Pablo Barrios", "Koke", "Álex Baena", "Julián Álvarez", "Kang-In Lee"],
-          "home_missing_players": ["Jordi Pesquer", "Andreas Christensen", "Hamza Abdelkarim", "Xavi Espart", "Fermín López", "Frenkie de Jong", "Marc Bernal", "Roony Bardghji"],
-          "away_missing_players": ["Jorge Domínguez", "Cristian Romero", "Marc Pubill", "Ademola Lookman", "Alexander Sørloth"]
-        },
-        "pregame_form": {
-          "home": "WWWWW",
-          "away": "LLWWW"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Santos",
-      "team1_logo": "https://img.singhs.com.np/team/8514.png",
-      "team2": "Botafogo",
-      "team2_logo": "https://img.singhs.com.np/team/8517.png",
-      "league_logo": "https://img.singhs.com.np/league/1000001407.png",
-      "league": "Série A",
-      "start": "2026-12-03T09:30:00+09:00",
-      "league_id": 1000001407,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=santos",
-      "streaming_url": "https://cdn.singhs.com.np/santos.json",
-      "event_id": 5103736,
-      "football_data": {
-        "event": {
-          "match_id": 5103736,
-          "league": "Série A",
-          "league_id": 268,
-          "round": 38,
-          "tournament": "Série A",
-          "kick_off_time_utc": "Thu, 03 Dec 2026 00:30:00 GMT",
-          "venue": "Estádio Urbano Caldeira",
-          "venue_city": "Santos, São Paulo",
-          "venue_country": "Brazil",
-          "venue_lat": -23.951096662,
-          "venue_lng": -46.338894367,
-          "stadium_capacity": 17923,
-          "stadium_surface": "grass",
-          "referee": "Rodrigo José Pereira de Lima",
-          "home_team": {
-            "name": "Santos",
-            "id": 8514
-          },
-          "away_team": {
-            "name": "Botafogo",
-            "id": 8517
-          },
-          "home_manager": "Cuca",
-          "away_manager": "Tite",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 12,
-          "draws": 7,
-          "awayWins": 9
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Diógenes", "Rodinei", "João Alencar", "Willian Arão", "Luan Peres", "Gustavo Henrique", "Arthur", "Gabriel Bontempo", "Neymar", "Éverton", "Gabriel Barbosa"],
-          "away_players": ["Gabriel Batista", "Vitinho", "Kaio", "Arthur Chaves", "Alex Telles", "Danilo", "Huguinho", "Matheus Martins", "Cristian Medina", "Álvaro Montoro", "Tiquinho Soares"],
-          "home_missing_players": ["Gonzalo Escobar", "João Alencar", "Álvaro Barreal", "Gabriel Brazão", "Vinicius Lira"],
-          "away_missing_players": ["Marçal", "Jordan Barrera"]
-        },
-        "pregame_form": {
-          "home": "DLWLW",
-          "away": "LWLDL"
-        }
-      },
-      "pushed": true
+      }
     }
   ]
 }
