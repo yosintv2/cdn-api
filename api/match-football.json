@@ -1,67 +1,6 @@
 {
   "matches": [
     {
-      "team1": "Al Nassr FC",
-      "team1_logo": "https://img.singhs.com.np/team/101918.png",
-      "team2": "Al Qadsiah",
-      "team2_logo": "https://img.singhs.com.np/team/101919.png",
-      "league_logo": "https://img.singhs.com.np/league/1000001787.png",
-      "league": "Saudi Pro League",
-      "start": "2026-12-05T02:30:00+09:00",
-      "league_id": 1000001787,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=alnassrfc",
-      "streaming_url": "https://cdn.singhs.com.np/alnassrfc.json",
-      "event_id": 1000021481,
-      "football_data": {
-        "event": {
-          "match_id": 1000021481,
-          "league": "Saudi Pro League",
-          "league_id": 536,
-          "round": 14,
-          "tournament": "Saudi Pro League",
-          "kick_off_time_utc": "Fri, 04 Dec 2026 17:30:00 GMT",
-          "venue": "Al-Awwal Park",
-          "venue_city": "Riyadh",
-          "venue_country": "Saudi Arabia",
-          "venue_lat": 24.729226747,
-          "venue_lng": 46.623754371,
-          "stadium_capacity": 26100,
-          "stadium_surface": "grass",
-          "referee": "Gustavo Tejera",
-          "home_team": {
-            "name": "Al Nassr FC",
-            "id": 101918
-          },
-          "away_team": {
-            "name": "Al Qadsiah",
-            "id": 101919
-          },
-          "home_manager": "Ange Postecoglou",
-          "away_manager": "Brendan Rodgers",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 5,
-          "draws": 2,
-          "awayWins": 7
-        },
-        "lineups": {
-          "home_formation": "4-4-1-1",
-          "away_formation": "3-1-4-2",
-          "home_players": ["Bento", "Nawaf Bu Washl", "Abdulelah Al Amri", "Iñigo Martínez", "Awad Aman", "Ângelo", "Rakan Al Ghamdi", "Samú", "Sadio Mané", "João Félix", "Cristiano Ronaldo"],
-          "away_players": ["Koen Casteels", "Jehad Thakri", "Nacho", "Gastón Álvarez", "Julian Weigl", "Mohammed Abu Al Shamat", "Tijjani Reijnders", "Musab Al Juwayr", "Sani Suleiman", "Abdullah Al Salem", "Julián Quiñones"],
-          "home_missing_players": ["Sultan Al Ghannam"],
-          "away_missing_players": []
-        },
-        "pregame_form": {
-          "home": "WWLWW",
-          "away": "DWWWW"
-        }
-      }
-    },
-    {
       "team1": "Bayern München",
       "team1_logo": "https://img.singhs.com.np/team/9823.png",
       "team2": "Paderborn",
@@ -120,7 +59,8 @@
           "home": "WDLDW",
           "away": "LDDLW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Bologna",
@@ -181,7 +121,8 @@
           "home": "WWWDD",
           "away": "LWWDW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Toulouse",
@@ -240,6 +181,68 @@
         },
         "pregame_form": {
           "home": "DLWDW",
+          "away": "WWWDW"
+        }
+      },
+      "pushed": true
+    },
+    {
+      "team1": "Chelsea",
+      "team1_logo": "https://img.singhs.com.np/team/8455.png",
+      "team2": "Liverpool",
+      "team2_logo": "https://img.singhs.com.np/team/8650.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "start": "2026-12-05T21:30:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=chelsea",
+      "streaming_url": "https://cdn.singhs.com.np/chelsea.json",
+      "event_id": 5795548,
+      "football_data": {
+        "event": {
+          "match_id": 5795548,
+          "league": "Premier League",
+          "league_id": 47,
+          "round": 14,
+          "tournament": "Premier League",
+          "kick_off_time_utc": "Sat, 05 Dec 2026 12:30:00 GMT",
+          "venue": "Stamford Bridge",
+          "venue_city": "London",
+          "venue_country": "England",
+          "venue_lat": 51.481711963,
+          "venue_lng": -0.190974623,
+          "stadium_capacity": 40044,
+          "stadium_surface": "grass",
+          "referee": "Simon Hooper",
+          "home_team": {
+            "name": "Chelsea",
+            "id": 8455
+          },
+          "away_team": {
+            "name": "Liverpool",
+            "id": 8650
+          },
+          "home_manager": "Xabi Alonso",
+          "away_manager": "Andoni Iraola",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 12,
+          "draws": 18,
+          "awayWins": 14
+        },
+        "lineups": {
+          "home_formation": "4-2-3-1",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Emiliano Martínez", "Josh Acheampong", "Moisés Caicedo", "Levi Colwill", "Pep Chavarría", "Roméo Lavia", "Jordan Henderson", "Estêvão", "Cole Palmer", "Morgan Rogers", "Emanuel Emegha"],
+          "away_players": ["Alisson Becker", "Ronald Araujo", "Jérémy Jacquet", "Virgil van Dijk", "Miloš Kerkez", "Dominik Szoboszlai", "Alexis Mac Allister", "Rio Ngumoha", "Florian Wirtz", "Bradley Barcola", "Alexander Isak"],
+          "home_missing_players": ["Jorrel Hato", "Maxence Lacroix", "Reece James", "Jamie Gittens", "João Pedro"],
+          "away_missing_players": ["Ryan Gravenberch", "Conor Bradley", "Giovanni Leoni", "Cody Gakpo", "Hugo Ekitiké"]
+        },
+        "pregame_form": {
+          "home": "WLLLW",
           "away": "WWWDW"
         }
       }
