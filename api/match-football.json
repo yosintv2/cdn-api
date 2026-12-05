@@ -59,7 +59,8 @@
           "home": "DDLDW",
           "away": "LLWLL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Man United",
@@ -120,7 +121,8 @@
           "home": "DLDLL",
           "away": "WLWLW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Frosinone",
@@ -181,7 +183,8 @@
           "home": "WWLLW",
           "away": "WDWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Nottm Forest",
@@ -242,7 +245,8 @@
           "home": "LWLWD",
           "away": "WLWLD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Santa Clara",
@@ -303,7 +307,8 @@
           "home": "LLWLW",
           "away": "WWDWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Napoli",
@@ -364,7 +369,8 @@
           "home": "LDWDD",
           "away": "LLDLL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Brentford",
@@ -425,7 +431,8 @@
           "home": "WLWWD",
           "away": "LDDDW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Barcelona",
@@ -486,129 +493,8 @@
           "home": "WWWWW",
           "away": "WLLLL"
         }
-      }
-    },
-    {
-      "team1": "Newcastle",
-      "team1_logo": "https://img.singhs.com.np/team/10261.png",
-      "team2": "Sunderland",
-      "team2_logo": "https://img.singhs.com.np/team/8472.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-12-06T23:00:00+09:00",
-      "league_id": 47,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=newcastle",
-      "streaming_url": "https://cdn.singhs.com.np/newcastle.json",
-      "event_id": 5795552,
-      "football_data": {
-        "event": {
-          "match_id": 5795552,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 14,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Sun, 06 Dec 2026 14:00:00 GMT",
-          "venue": "St. James' Park",
-          "venue_city": "Newcastle upon Tyne",
-          "venue_country": "England",
-          "venue_lat": 54.975540166,
-          "venue_lng": -1.621620655,
-          "stadium_capacity": 52719,
-          "stadium_surface": "grass",
-          "referee": "Paul Tierney",
-          "home_team": {
-            "name": "Newcastle United",
-            "id": 10261
-          },
-          "away_team": {
-            "name": "Sunderland",
-            "id": 8472
-          },
-          "home_manager": "Matthias Jaissle",
-          "away_manager": "Régis Le Bris",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 3,
-          "draws": 4,
-          "awayWins": 8
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Lukás Hornícek", "Valentino Livramento", "Malick Thiaw", "Daniel Burn", "Lewis Hall", "Lewis Miley", "Jacob Ramsey", "Anthony Elanga", "Joseph Willock", "Harvey Barnes", "William Osula"],
-          "away_players": ["Robin Roefs", "Nordi Mukiele", "Kevin Danso", "Luke O'Nien", "Reinildo", "Jules Ahoka", "Noah Sadiki", "Trai Hume", "Chris Rigg", "Chemsdine Talbi", "Wilson Isidor"],
-          "home_missing_players": ["Sean Steur", "Ewen Jaouen", "Joelinton"],
-          "away_missing_players": ["Brian Brobbey", "Habib Diarra", "Daniel Ballard", "Omar Alderete", "Thomas Meunier", "Enzo Le Fée", "Granit Xhaka", "Romaine Mundle"]
-        },
-        "pregame_form": {
-          "home": "LDDWW",
-          "away": "WDDLL"
-        }
-      }
-    },
-    {
-      "team1": "Schalke 04",
-      "team1_logo": "https://img.singhs.com.np/team/10189.png",
-      "team2": "Dortmund",
-      "team2_logo": "https://img.singhs.com.np/team/9789.png",
-      "league_logo": "https://img.singhs.com.np/league/1000005083.png",
-      "league": "Bundesliga",
-      "start": "2026-12-06T23:30:00+09:00",
-      "league_id": 1000005083,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=dortmund",
-      "streaming_url": "https://cdn.singhs.com.np/dortmund.json",
-      "event_id": 5881249,
-      "football_data": {
-        "event": {
-          "match_id": 5881249,
-          "league": "Bundesliga",
-          "league_id": 54,
-          "round": 12,
-          "tournament": "Bundesliga",
-          "kick_off_time_utc": "Sun, 06 Dec 2026 14:30:00 GMT",
-          "venue": "VELTINS-Arena",
-          "venue_city": "Gelsenkirchen",
-          "venue_country": "Germany",
-          "venue_lat": 51.554580973,
-          "venue_lng": 7.06738472,
-          "stadium_capacity": 62278,
-          "stadium_surface": "grass",
-          "referee": "Sven Jablonski",
-          "home_team": {
-            "name": "Schalke 04",
-            "id": 10189
-          },
-          "away_team": {
-            "name": "Borussia Dortmund",
-            "id": 9789
-          },
-          "home_manager": "Miron Muslić",
-          "away_manager": "Niko Kovač",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 5,
-          "draws": 9,
-          "awayWins": 11
-        },
-        "lineups": {
-          "home_formation": "3-4-2-1",
-          "away_formation": "3-5-2",
-          "home_players": ["Loris Karius", "Mertcan Ayhan", "Nikola Katić", "Hasan Kuruçay", "Dejan Ljubičić", "Soufian El-Faouzi", "Satoshi Tanaka", "Robin Gosens", "Kenan Karaman", "Adil Aouchiche", "Moussa Sylla"],
-          "away_players": ["Gregor Kobel", "Joane Gadou", "Waldemar Anton", "Nico Schlotterbeck", "Julian Ryerson", "Jobe Bellingham", "Joey Veerman", "Felix Nmecha", "Daniel Svensson", "Maximilian Beier", "Serhou Guirassy"],
-          "home_missing_players": ["Ayman Gülasi", "Maximilian Wöber", "Timo Becker", "Ron Schallenberg", "Bryan Lasme", "Junior Dina Ebimbe"],
-          "away_missing_players": ["Marcel Sabitzer", "Emre Can", "Giannis Konstantelias", "Justin Lerma", "Samuele Inácio", "Konstantinos Karetsas"]
-        },
-        "pregame_form": {
-          "home": "LLLDL",
-          "away": "WWDLL"
-        }
-      }
+      },
+      "pushed": true
     }
   ]
 }
