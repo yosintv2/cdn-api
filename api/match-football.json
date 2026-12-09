@@ -1,425 +1,246 @@
 {
   "matches": [
     {
-      "team1": "Al-Gharafa",
-      "team1_logo": "https://img.singhs.com.np/team/101897.png",
-      "team2": "Al Nassr FC",
-      "team2_logo": "https://img.singhs.com.np/team/101918.png",
-      "league_logo": "https://img.singhs.com.np/league/943983.png",
-      "league": "AFC Champions League Elite West",
-      "start": "2026-12-09T01:00:00+09:00",
-      "league_id": 943983,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=alnassrfc",
-      "streaming_url": "https://cdn.singhs.com.np/alnassrfc.json",
-      "event_id": 6050110,
-      "football_data": {
-        "event": {
-          "match_id": 6050110,
-          "league": "AFC Champions League Elite West",
-          "league_id": 943983,
-          "round": 6,
-          "tournament": "AFC Champions League Elite West",
-          "kick_off_time_utc": "Tue, 08 Dec 2026 16:00:00 GMT",
-          "venue": "Thani Bin Jassim Stadium (Al-Gharafah Stadium)",
-          "venue_city": "Al Rayyan (Ar-Rayyan)",
-          "venue_country": "Qatar",
-          "venue_lat": 25.344787181,
-          "venue_lng": 51.440552473,
-          "stadium_capacity": 24826,
-          "stadium_surface": "grass",
-          "referee": null,
-          "home_team": {
-            "name": "Al-Gharafa",
-            "id": 101897
-          },
-          "away_team": {
-            "name": "Al Nassr FC",
-            "id": 101918
-          },
-          "home_manager": "Pedro Martins",
-          "away_manager": "Ange Postecoglou",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 0,
-          "draws": 0,
-          "awayWins": 1
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-4-1-1",
-          "home_players": ["Khalifa Ababacar", "Abdulrahman Faiz Al Rashidi", "Ayoub Al Oui", "Jang Hyun-Soo", "Saif Eldeen Fadlalla", "Fabricio Díaz", "Ferjani Sassi", "Amro Surag", "Adam Ounas", "Yacine Brahimi", "Frank Magri"],
-          "away_players": ["Bento", "Nawaf Bu Washl", "Mohamed Simakan", "Abdulelah Al Amri", "Awad Aman", "Ângelo", "Rakan Al Ghamdi", "Samú", "Sadio Mané", "João Félix", "Cristiano Ronaldo"],
-          "home_missing_players": [],
-          "away_missing_players": ["Sultan Al Ghannam"]
-        },
-        "pregame_form": {
-          "home": "LWLWL",
-          "away": "WLWWW"
-        }
-      }
-    },
-    {
-      "team1": "Aston Villa",
-      "team1_logo": "https://img.singhs.com.np/team/10252.png",
-      "team2": "PSG",
-      "team2_logo": "https://img.singhs.com.np/team/9847.png",
+      "team1": "Arsenal",
+      "team1_logo": "https://img.singhs.com.np/team/9825.png",
+      "team2": "Real Madrid",
+      "team2_logo": "https://img.singhs.com.np/team/8633.png",
       "league_logo": "https://img.singhs.com.np/league/943230.png",
       "league": "Champions League",
-      "start": "2026-12-09T05:00:00+09:00",
+      "start": "2026-12-10T05:00:00+09:00",
       "league_id": 943230,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=astonvilla",
-      "streaming_url": "https://cdn.singhs.com.np/astonvilla.json",
-      "event_id": 6106282,
+      "details_url": "https://home.getemoji.online/?yosintv=arsenal",
+      "streaming_url": "https://cdn.singhs.com.np/arsenal.json",
+      "event_id": 6106258,
       "football_data": {
         "event": {
-          "match_id": 6106282,
+          "match_id": 6106258,
           "league": "Champions League",
           "league_id": 943230,
           "round": 6,
           "tournament": "Champions League",
-          "kick_off_time_utc": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "venue": "Villa Park",
-          "venue_city": "Birmingham",
+          "kick_off_time_utc": "Wed, 09 Dec 2026 20:00:00 GMT",
+          "venue": "Emirates Stadium",
+          "venue_city": "London",
           "venue_country": "England",
-          "venue_lat": 52.509090736,
-          "venue_lng": -1.884841919,
-          "stadium_capacity": 43205,
+          "venue_lat": 51.555074614,
+          "venue_lng": -0.108457804,
+          "stadium_capacity": 60704,
           "stadium_surface": "grass",
-          "referee": "Alejandro José Hernández Hernández",
+          "referee": "Sven Jablonski",
           "home_team": {
-            "name": "Aston Villa",
-            "id": 10252
+            "name": "Arsenal",
+            "id": 9825
           },
           "away_team": {
-            "name": "Paris Saint-Germain",
-            "id": 9847
+            "name": "Real Madrid",
+            "id": 8633
           },
-          "home_manager": "Unai Emery",
-          "away_manager": "Luis Enrique",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 1,
-          "draws": 0,
-          "awayWins": 2
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-3-3",
-          "home_players": ["Zion Suzuki", "Matty Cash", "Victor Nilsson Lindelöf", "Pau Torres", "Ian Maatsen", "Boubacar Kamara", "João Gomes", "Alysson Edward", "John McGinn", "Johan Manzambi", "Nicolas Jackson"],
-          "away_players": ["Matvey Safonov", "Achraf Hakimi", "Ilya Zabarnyi", "Willian Pacho", "Nuno Mendes", "João Neves", "Vítinha", "Warren Zaïre-Emery", "Maghnes Akliouche", "Ousmane Dembélé", "Senny Mayulu"],
-          "home_missing_players": ["Tyrone Mings", "Matteo Ruggeri", "Amadou Onana"],
-          "away_missing_players": ["Fabián Ruiz", "Désiré Doué", "Khvicha Kvaratskhelia"]
-        },
-        "pregame_form": {
-          "home": "DLDWD",
-          "away": "WWDWW"
-        }
-      }
-    },
-    {
-      "team1": "Barcelona",
-      "team1_logo": "https://img.singhs.com.np/team/8634.png",
-      "team2": "Man City",
-      "team2_logo": "https://img.singhs.com.np/team/8456.png",
-      "league_logo": "https://img.singhs.com.np/league/943230.png",
-      "league": "Champions League",
-      "start": "2026-12-09T05:00:00+09:00",
-      "league_id": 943230,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=barcelona",
-      "streaming_url": "https://cdn.singhs.com.np/barcelona.json",
-      "event_id": 6106262,
-      "football_data": {
-        "event": {
-          "match_id": 6106262,
-          "league": "Champions League",
-          "league_id": 943230,
-          "round": 6,
-          "tournament": "Champions League",
-          "kick_off_time_utc": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "venue": "Spotify Camp Nou",
-          "venue_city": "Barcelona",
-          "venue_country": "Spain",
-          "venue_lat": 41.380890137,
-          "venue_lng": 2.122812867,
-          "stadium_capacity": 99787,
-          "stadium_surface": "grass",
-          "referee": "Clément Turpin",
-          "home_team": {
-            "name": "Barcelona",
-            "id": 8634
-          },
-          "away_team": {
-            "name": "Manchester City",
-            "id": 8456
-          },
-          "home_manager": "Hans-Dieter Flick",
-          "away_manager": "Enzo Maresca",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 5,
-          "draws": 2,
-          "awayWins": 1
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Joan García", "Jules Koundé", "Pau Cubarsí", "Eric García", "Gerard Martín", "Gavi", "Rodri", "Karim Adeyemi", "Fermín López", "Anthony Gordon", "Raphinha"],
-          "away_players": ["Gianluigi Donnarumma", "Matheus Nunes", "Marc Guéhi", "Joško Gvardiol", "Nico O'Reilly", "Elliot Anderson", "Ayyoub Bouaddi", "Antoine Semenyo", "Enzo Fernández", "Jérémy Doku", "Erling Haaland"],
-          "home_missing_players": ["Jordi Pesquer", "Andreas Christensen", "Xavi Espart", "Frenkie de Jong", "Pedri", "Hamza Abdelkarim", "Lamine Yamal", "Roony Bardghji"],
-          "away_missing_players": ["Rayan Cherki", "Mateo Kovačić"]
-        },
-        "pregame_form": {
-          "home": "WWWWW",
-          "away": "DDDWD"
-        }
-      }
-    },
-    {
-      "team1": "Bayern München",
-      "team1_logo": "https://img.singhs.com.np/team/9823.png",
-      "team2": "Slavia Prague",
-      "team2_logo": "https://img.singhs.com.np/team/7787.png",
-      "league_logo": "https://img.singhs.com.np/league/943230.png",
-      "league": "Champions League",
-      "start": "2026-12-09T05:00:00+09:00",
-      "league_id": 943230,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=bayernmunchen",
-      "streaming_url": "https://cdn.singhs.com.np/bayernmunchen.json",
-      "event_id": 6106241,
-      "football_data": {
-        "event": {
-          "match_id": 6106241,
-          "league": "Champions League",
-          "league_id": 943230,
-          "round": 6,
-          "tournament": "Champions League",
-          "kick_off_time_utc": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "venue": "Allianz Arena",
-          "venue_city": "München",
-          "venue_country": "Germany",
-          "venue_lat": 48.218779054,
-          "venue_lng": 11.624743491,
-          "stadium_capacity": 75024,
-          "stadium_surface": "grass",
-          "referee": "Goga Kikacheishvili",
-          "home_team": {
-            "name": "Bayern München",
-            "id": 9823
-          },
-          "away_team": {
-            "name": "Slavia Prague",
-            "id": 7787
-          },
-          "home_manager": "Vincent Kompany",
-          "away_manager": "Jindřich Trpišovský",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": null,
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "3-4-3",
-          "home_players": ["Sven Ulreich", "Josip Stanišić", "Min-Jae Kim", "Jonathan Tah", "Nathaniel Brown", "Joshua Kimmich", "Aleksandar Pavlović", "Michael Olise", "Lennart Karl", "Luis Díaz", "Noah Codjo-Evora"],
-          "away_players": ["Jakub Markovič", "Tomás Holeš", "David Zima", "Ange N'Guessan", "Tomás Vlček", "Wiktor Nowak", "Michal Sadílek", "David Jurásek", "Emmanuel Ayaosi", "Mojmír Chytil", "Mubarak Suleiman"],
-          "home_missing_players": ["Dayot Upamecano", "Jonas Urbig", "Manuel Neuer", "Konrad Laimer", "Ismael Saibari", "Jamal Musiala", "Serge Gnabry", "Harry Kane"],
-          "away_missing_players": ["Lukás Provod", "Igoh Ogbu", "Stepán Chaloupek", "David Moses", "Adonija Ouanda", "Danijel Šturm"]
-        },
-        "pregame_form": {
-          "home": "DLDWW",
-          "away": "WWLWW"
-        }
-      }
-    },
-    {
-      "team1": "Man United",
-      "team1_logo": "https://img.singhs.com.np/team/10260.png",
-      "team2": "RB Leipzig",
-      "team2_logo": "https://img.singhs.com.np/team/178475.png",
-      "league_logo": "https://img.singhs.com.np/league/943230.png",
-      "league": "Champions League",
-      "start": "2026-12-09T05:00:00+09:00",
-      "league_id": 943230,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=manunited",
-      "streaming_url": "https://cdn.singhs.com.np/manunited.json",
-      "event_id": 6106292,
-      "football_data": {
-        "event": {
-          "match_id": 6106292,
-          "league": "Champions League",
-          "league_id": 943230,
-          "round": 6,
-          "tournament": "Champions League",
-          "kick_off_time_utc": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "venue": "Old Trafford",
-          "venue_city": "Manchester",
-          "venue_country": "England",
-          "venue_lat": 53.463094458,
-          "venue_lng": -2.29137361,
-          "stadium_capacity": 74244,
-          "stadium_surface": "grass",
-          "referee": "Davide Massa",
-          "home_team": {
-            "name": "Manchester United",
-            "id": 10260
-          },
-          "away_team": {
-            "name": "RB Leipzig",
-            "id": 178475
-          },
-          "home_manager": "Mauricio Pochettino",
-          "away_manager": "Martín Demichelis",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 1,
-          "draws": 0,
-          "awayWins": 1
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Senne Lammens", "Diogo Dalot", "Matthijs de Ligt", "Ayden Heaven", "Luke Shaw", "Andrey Santos", "Mason Mount", "Amad Diallo", "Bruno Fernandes", "Bryan Mbeumo", "Matheus Cunha"],
-          "away_players": ["Maarten Vandevoordt", "Ridle Baku", "Willi Orbán", "Castello Lukeba", "David Raum", "Ezechiel Banzuzi", "Neil El Aynaoui", "Brajan Gruda", "Christoph Baumgartner", "Antonio Nusa", "Rômulo"],
-          "home_missing_players": ["Kobbie Mainoo", "Lisandro Martínez", "Harry Maguire", "Leny Yoro", "Carlos Baleba", "Manuel Ugarte", "Benjamin Šeško"],
-          "away_missing_players": ["Maxime Estève", "Assan Ouédraogo", "Nicolas Seiwald", "Marc Guiu"]
-        },
-        "pregame_form": {
-          "home": "LDLLW",
-          "away": "WWDWL"
-        }
-      }
-    },
-    {
-      "team1": "Roma",
-      "team1_logo": "https://img.singhs.com.np/team/8686.png",
-      "team2": "Sporting CP",
-      "team2_logo": "https://img.singhs.com.np/team/9768.png",
-      "league_logo": "https://img.singhs.com.np/league/943230.png",
-      "league": "Champions League",
-      "start": "2026-12-09T05:00:00+09:00",
-      "league_id": 943230,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=roma",
-      "streaming_url": "https://cdn.singhs.com.np/roma.json",
-      "event_id": 6106275,
-      "football_data": {
-        "event": {
-          "match_id": 6106275,
-          "league": "Champions League",
-          "league_id": 943230,
-          "round": 6,
-          "tournament": "Champions League",
-          "kick_off_time_utc": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "venue": "Stadio Olimpico",
-          "venue_city": "Roma",
-          "venue_country": "Italy",
-          "venue_lat": 41.933947912,
-          "venue_lng": 12.454757094,
-          "stadium_capacity": 70634,
-          "stadium_surface": "grass",
-          "referee": "István Kovács",
-          "home_team": {
-            "name": "Roma",
-            "id": 8686
-          },
-          "away_team": {
-            "name": "Sporting CP",
-            "id": 9768
-          },
-          "home_manager": "Gian Piero Gasperini",
-          "away_manager": "Paulo Fonseca",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 0,
-          "draws": 0,
-          "awayWins": 2
-        },
-        "lineups": {
-          "home_formation": "3-4-2-1",
-          "away_formation": "4-3-3",
-          "home_players": ["Mile Svilar", "Gianluca Mancini", "Evan N'Dicka", "Mario Hermoso", "Nahuel Molina", "Bryan Cristante", "Manu Koné", "Emanuele Lulli", "Matías Soulé", "Rodrigo Mora", "Donyell Malen"],
-          "away_players": ["Kaique Pereira", "Iván Fresneda", "Ibrahima Ba", "Gonçalo Inácio", "Maxi Araújo", "Silas Andersen", "Sergi Altimira", "Issa Doumbia", "Luís Guilherme", "Luis Suárez", "Nestory Irankunda"],
-          "home_missing_players": ["Devyne Rensch", "Lorenzo Pellegrini", "Wesley"],
-          "away_missing_players": ["Nuno Santos", "Fotis Ioannidis"]
-        },
-        "pregame_form": {
-          "home": "WWDWL",
-          "away": "WWDLW"
-        }
-      }
-    },
-    {
-      "team1": "Napoli",
-      "team1_logo": "https://img.singhs.com.np/team/9875.png",
-      "team2": "Club Brugge",
-      "team2_logo": "https://img.singhs.com.np/team/8342.png",
-      "league_logo": "https://img.singhs.com.np/league/943230.png",
-      "league": "Champions League",
-      "start": "2026-12-09T05:00:00+09:00",
-      "league_id": 943230,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=napoli",
-      "streaming_url": "https://cdn.singhs.com.np/napoli.json",
-      "event_id": 6106319,
-      "football_data": {
-        "event": {
-          "match_id": 6106319,
-          "league": "Champions League",
-          "league_id": 943230,
-          "round": 6,
-          "tournament": "Champions League",
-          "kick_off_time_utc": "Tue, 08 Dec 2026 20:00:00 GMT",
-          "venue": "Stadio Diego Armando Maradona",
-          "venue_city": "Napoli",
-          "venue_country": "Italy",
-          "venue_lat": 40.827974049,
-          "venue_lng": 14.19293046,
-          "stadium_capacity": 54726,
-          "stadium_surface": "grass",
-          "referee": "Felix Zwayer",
-          "home_team": {
-            "name": "Napoli",
-            "id": 9875
-          },
-          "away_team": {
-            "name": "Club Brugge",
-            "id": 8342
-          },
-          "home_manager": "Massimiliano Allegri",
-          "away_manager": "Ivan Leko",
+          "home_manager": "Mikel Arteta",
+          "away_manager": "José Mourinho",
           "gender": "male",
           "coverage_level": "lower"
         },
         "h2h": {
           "homeWins": 2,
-          "draws": 0,
+          "draws": 1,
           "awayWins": 0
         },
         "lineups": {
-          "home_formation": "4-3-3",
-          "away_formation": "4-1-4-1",
-          "home_players": ["Vanja Milinković-Savić", "Giovanni Di Lorenzo", "Amir Rrahmani", "Rafa Marín", "Leonardo Spinazzola", "Frank Anguissa", "Billy Gilmour", "Scott McTominay", "Matteo Politano", "Rasmus Højlund", "David Neres"],
-          "away_players": ["Yann Sommer", "Kyriani Sabbe", "Jorne Spileers", "Brandon Mechele", "Joaquin Seys", "Freddie Potts", "Carlos Forbs", "Hugo Vetlesen", "Hans Vanaken", "Félix Lemaréchal", "Nicolò Tresoldi"],
-          "home_missing_players": ["Alex Meret", "Alessandro Buongiorno", "Alisson Santos", "Antonio Vergara", "Stanislav Lobotka"],
-          "away_missing_players": ["Joel Ordóñez"]
+          "home_formation": "4-2-3-1",
+          "away_formation": "4-2-3-1",
+          "home_players": ["David Raya", "Jurriën Timber", "Ezri Konsa", "Gabriel", "Riccardo Calafiori", "Declan Rice", "Myles Lewis-Skelly", "Noni Madueke", "Martin Ødegaard", "Eberechi Eze", "Kai Havertz"],
+          "away_players": ["Thibaut Courtois", "Federico Valverde", "Antonio Rüdiger", "Dean Huijsen", "Marc Cucurella", "Eduardo Camavinga", "Aurélien Tchouaméni", "Arda Güler", "Jude Bellingham", "Vinícius Júnior", "Kylian Mbappé"],
+          "home_missing_players": ["Martín Zubimendi", "Bukayo Saka"],
+          "away_missing_players": ["Raúl Asencio", "Rodrygo"]
         },
         "pregame_form": {
-          "home": "DWDDL",
-          "away": "DWLLL"
+          "home": "DDDDD",
+          "away": "WWLWD"
+        }
+      }
+    },
+    {
+      "team1": "Dortmund",
+      "team1_logo": "https://img.singhs.com.np/team/9789.png",
+      "team2": "Inter",
+      "team2_logo": "https://img.singhs.com.np/team/8636.png",
+      "league_logo": "https://img.singhs.com.np/league/943230.png",
+      "league": "Champions League",
+      "start": "2026-12-10T05:00:00+09:00",
+      "league_id": 943230,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=dortmund",
+      "streaming_url": "https://cdn.singhs.com.np/dortmund.json",
+      "event_id": 6106270,
+      "football_data": {
+        "event": {
+          "match_id": 6106270,
+          "league": "Champions League",
+          "league_id": 943230,
+          "round": 6,
+          "tournament": "Champions League",
+          "kick_off_time_utc": "Wed, 09 Dec 2026 20:00:00 GMT",
+          "venue": "SIGNAL IDUNA PARK",
+          "venue_city": "Dortmund",
+          "venue_country": "Germany",
+          "venue_lat": 51.492606578,
+          "venue_lng": 7.451777458,
+          "stadium_capacity": 81365,
+          "stadium_surface": "grass",
+          "referee": "Michael Oliver",
+          "home_team": {
+            "name": "Borussia Dortmund",
+            "id": 9789
+          },
+          "away_team": {
+            "name": "Inter",
+            "id": 8636
+          },
+          "home_manager": "Niko Kovač",
+          "away_manager": "Cristian Chivu",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 1,
+          "draws": 0,
+          "awayWins": 2
+        },
+        "lineups": {
+          "home_formation": "3-4-2-1",
+          "away_formation": "3-5-2",
+          "home_players": ["Gregor Kobel", "Joane Gadou", "Filippo Mane", "Nico Schlotterbeck", "Julian Ryerson", "Joey Veerman", "Felix Nmecha", "Ramy Bensebaini", "Jobe Bellingham", "Marcel Sabitzer", "Serhou Guirassy"],
+          "away_players": ["Josep Martínez", "Yann Aurel Bisseck", "Manuel Akanji", "John Stones", "Djed Spence", "Nicolò Barella", "Petar Sučić", "Piotr Zieliński", "Federico Dimarco", "Francesco Pio Esposito", "Lautaro Martínez"],
+          "home_missing_players": ["Maximilian Beier", "Waldemar Anton", "Daniel Svensson", "Konstantinos Karetsas", "Justin Lerma", "Giannis Konstantelias", "Emre Can", "Luca Reggiani", "Samuele Inácio"],
+          "away_missing_players": ["Alessandro Bastoni", "Carlos Augusto", "Hakan Çalhanoğlu"]
+        },
+        "pregame_form": {
+          "home": "WDLLW",
+          "away": "DWWWD"
+        }
+      }
+    },
+    {
+      "team1": "Liverpool",
+      "team1_logo": "https://img.singhs.com.np/team/8650.png",
+      "team2": "FC Porto",
+      "team2_logo": "https://img.singhs.com.np/team/9773.png",
+      "league_logo": "https://img.singhs.com.np/league/943230.png",
+      "league": "Champions League",
+      "start": "2026-12-10T05:00:00+09:00",
+      "league_id": 943230,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=liverpool",
+      "streaming_url": "https://cdn.singhs.com.np/liverpool.json",
+      "event_id": 6106247,
+      "football_data": {
+        "event": {
+          "match_id": 6106247,
+          "league": "Champions League",
+          "league_id": 943230,
+          "round": 6,
+          "tournament": "Champions League",
+          "kick_off_time_utc": "Wed, 09 Dec 2026 20:00:00 GMT",
+          "venue": "Anfield",
+          "venue_city": "Liverpool",
+          "venue_country": "England",
+          "venue_lat": 53.430827885,
+          "venue_lng": -2.960852981,
+          "stadium_capacity": 61276,
+          "stadium_surface": "grass",
+          "referee": "Serdar Gözübüyük",
+          "home_team": {
+            "name": "Liverpool",
+            "id": 8650
+          },
+          "away_team": {
+            "name": "FC Porto",
+            "id": 9773
+          },
+          "home_manager": "Andoni Iraola",
+          "away_manager": "Francesco Farioli",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 5,
+          "draws": 1,
+          "awayWins": 0
+        },
+        "lineups": {
+          "home_formation": "4-2-3-1",
+          "away_formation": "4-3-3",
+          "home_players": ["Alisson Becker", "Ronald Araujo", "Jérémy Jacquet", "Virgil van Dijk", "Miloš Kerkez", "Alexis Mac Allister", "Dominik Szoboszlai", "Víctor Muñoz", "Florian Wirtz", "Rio Ngumoha", "Alexander Isak"],
+          "away_players": ["Diogo Costa", "Alberto Costa", "Jan Bednarek", "Jakub Kiwior", "Zaidu Sanusi", "Victor Froholdt", "Pablo Rosario", "Gabriel Veiga", "Pepê", "André Silva", "Borja Sainz"],
+          "home_missing_players": ["Conor Bradley", "Giovanni Leoni", "Ryan Gravenberch", "Hugo Ekitiké"],
+          "away_missing_players": ["Chris Smalling", "Vasco Sousa", "Santiago Giménez"]
+        },
+        "pregame_form": {
+          "home": "WWDWL",
+          "away": "WDWWD"
+        }
+      }
+    },
+    {
+      "team1": "PSV Eindhoven",
+      "team1_logo": "https://img.singhs.com.np/team/8640.png",
+      "team2": "Atlético Madrid",
+      "team2_logo": "https://img.singhs.com.np/team/9906.png",
+      "league_logo": "https://img.singhs.com.np/league/943230.png",
+      "league": "Champions League",
+      "start": "2026-12-10T05:00:00+09:00",
+      "league_id": 943230,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=atleticomadrid",
+      "streaming_url": "https://cdn.singhs.com.np/atleticomadrid.json",
+      "event_id": 6106302,
+      "football_data": {
+        "event": {
+          "match_id": 6106302,
+          "league": "Champions League",
+          "league_id": 943230,
+          "round": 6,
+          "tournament": "Champions League",
+          "kick_off_time_utc": "Wed, 09 Dec 2026 20:00:00 GMT",
+          "venue": "Philips Stadion",
+          "venue_city": "Eindhoven",
+          "venue_country": "Netherlands",
+          "venue_lat": 51.441630196,
+          "venue_lng": 5.467452407,
+          "stadium_capacity": 35000,
+          "stadium_surface": "grass",
+          "referee": "Halil Umut Meler",
+          "home_team": {
+            "name": "PSV Eindhoven",
+            "id": 8640
+          },
+          "away_team": {
+            "name": "Atlético Madrid",
+            "id": 9906
+          },
+          "home_manager": "Peter Bosz",
+          "away_manager": "Diego Simeone",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 0,
+          "draws": 2,
+          "awayWins": 3
+        },
+        "lineups": {
+          "home_formation": "4-4-2",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Matěj Kovár", "Sergiño Dest", "Lutsharel Geertruida", "Armando Obispo", "Filip Kostić", "Ivan Perišić", "Kodai Sano", "Paul Wanner", "Ruben van Bommel", "Guus Til", "Ricardo Pepi"],
+          "away_players": ["Jan Oblak", "Marcos Llorente", "Robin Le Normand", "Dávid Hancko", "Alejandro Grimaldo", "Johnny Cardoso", "Koke", "Giuliano Simeone", "Kang-In Lee", "Álex Baena", "Julián Álvarez"],
+          "home_missing_players": ["Adamo Nagalo", "Alassane Pléa", "Jerdy Schouten", "Mauro Júnior", "Sami Ouaissa", "Sven Mijnans"],
+          "away_missing_players": ["Jorge Domínguez", "Ademola Lookman", "Alexander Sørloth"]
+        },
+        "pregame_form": {
+          "home": "WWLWW",
+          "away": "WWWLL"
         }
       }
     }
