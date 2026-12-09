@@ -1,17 +1,31 @@
 {
   "matches": [
     {
+      "team1": "Australia",
+      "team2": "New Zealand",
+      "team1_logo": "https://aimages.willow.tv/teamLogos/australia.png",
+      "team2_logo": "https://aimages.willow.tv/teamLogos/newzealand.png",
+      "league": "Trans-Tasman Trophy, 2026/27",
+      "start": "2026-12-10T11:20:00+09:00",
+      "duration": 10,
+      "format": "Test",
+      "details_url": "https://home.getemoji.online/?yosintv=australia",
+      "streaming_url": "https://cdn.singhs.com.np/australia.json",
+      "event_id": "270221",
+      "cricket_data": null
+    },
+    {
       "team1": "Nepal",
-      "team2": "Italy",
+      "team2": "United Arab Emirates",
       "team1_logo": "https://aimages.willow.tv/teamLogos/nepal.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/italy.png",
+      "team2_logo": "https://aimages.willow.tv/teamLogos/unitedarabemirates.png",
       "league": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "start": "2026-12-04T12:15:00+09:00",
+      "start": "2026-12-10T12:15:00+09:00",
       "duration": 8,
       "format": "ODI",
       "details_url": "https://home.getemoji.online/?yosintv=nepal",
       "streaming_url": "https://cdn.singhs.com.np/nepal.json",
-      "event_id": "276087",
+      "event_id": "276097",
       "cricket_data": null
     },
     {
@@ -19,13 +33,13 @@
       "team2": "Bangladesh",
       "team1_logo": "https://aimages.willow.tv/teamLogos/southafrica.png",
       "team2_logo": "https://aimages.willow.tv/teamLogos/bangladesh.png",
-      "league": "Bangladesh in South Africa, 3 ODI Series, 2026",
-      "start": "2026-12-04T20:30:00+09:00",
-      "duration": 8,
-      "format": "ODI",
+      "league": "Bangladesh in South Africa, 3 T20I Series, 2026",
+      "start": "2026-12-11T01:00:00+09:00",
+      "duration": 5,
+      "format": "T20",
       "details_url": "https://home.getemoji.online/?yosintv=southafrica",
       "streaming_url": "https://cdn.singhs.com.np/southafrica.json",
-      "event_id": "269801",
+      "event_id": "269804",
       "cricket_data": null
     }
   ]
