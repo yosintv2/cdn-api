@@ -1,34 +1,6 @@
 {
   "matches": [
     {
-      "team1": "Nepal",
-      "team2": "Jersey",
-      "team1_logo": "https://aimages.willow.tv/teamLogos/nepal.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/jersey.png",
-      "league": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "start": "2026-12-12T12:15:00+09:00",
-      "duration": 8,
-      "format": "ODI",
-      "details_url": "https://home.getemoji.online/?yosintv=nepal",
-      "streaming_url": "https://cdn.singhs.com.np/nepal.json",
-      "event_id": "276099",
-      "cricket_data": null
-    },
-    {
-      "team1": "South Africa",
-      "team2": "Bangladesh",
-      "team1_logo": "https://aimages.willow.tv/teamLogos/southafrica.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/bangladesh.png",
-      "league": "Bangladesh in South Africa, 3 T20I Series, 2026",
-      "start": "2026-12-12T21:30:00+09:00",
-      "duration": 5,
-      "format": "T20",
-      "details_url": "https://home.getemoji.online/?yosintv=southafrica",
-      "streaming_url": "https://cdn.singhs.com.np/southafrica.json",
-      "event_id": "269805",
-      "cricket_data": null
-    },
-    {
       "team1": "India",
       "team2": "Sri Lanka",
       "team1_logo": "https://aimages.willow.tv/teamLogos/india.png",
