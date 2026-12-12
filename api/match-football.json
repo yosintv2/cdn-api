@@ -59,7 +59,8 @@
           "home": "DLLWW",
           "away": "LWWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Ipswich",
@@ -120,7 +121,8 @@
           "home": "LLDLL",
           "away": "DDWWL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Liverpool",
@@ -181,7 +183,8 @@
           "home": "WDWLL",
           "away": "WWWLW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Wolves",
@@ -242,7 +245,8 @@
           "home": "WWDWW",
           "away": "LLLWD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "PSG",
@@ -303,7 +307,8 @@
           "home": "WDWWD",
           "away": "WWWLD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Man City",
@@ -364,7 +369,8 @@
           "home": "DDWDL",
           "away": "LLLWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Málaga",
@@ -425,7 +431,8 @@
           "home": "LLLWL",
           "away": "WWWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Al Nassr FC",
@@ -486,7 +493,8 @@
           "home": "LWWWW",
           "away": "DWWWW"
         }
-      }
+      },
+      "pushed": true
     }
   ]
 }
