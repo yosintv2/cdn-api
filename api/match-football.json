@@ -50,16 +50,17 @@
         "lineups": {
           "home_formation": "4-3-3",
           "away_formation": "3-4-2-1",
-          "home_players": ["Christos Mandas", "Romano Floriani", "Danilho Doekhi", "Oliver Provstgaard", "Alfonso Pedraza", "Davide Frattesi", "Reda Belahyane", "Matteo Cancellieri", "Gustav Isaksen", "Tijjani Noslin", "Mattia Zaccagni"],
-          "away_players": ["Mile Svilar", "Mario Hermoso", "Leonardo Balerdi", "Konstantinos Koulierakis", "Nahuel Molina", "Bryan Cristante", "Marten de Roon", "Emanuele Lulli", "Paulo Dybala", "Rodrigo Mora", "Santiago Castro"],
-          "home_missing_players": ["Josip Šutalo", "Adam Marušić", "Fisayo Dele-Bashiru"],
+          "home_players": ["Christos Mandas", "Romano Floriani", "Diogo Leite", "Oliver Provstgaard", "Nuno Tavares", "Davide Frattesi", "Reda Belahyane", "Kenneth Taylor", "Gustav Isaksen", "Tijjani Noslin", "Mattia Zaccagni"],
+          "away_players": ["Mile Svilar", "Leonardo Balerdi", "Evan N'Dicka", "Mario Hermoso", "Emanuele Lulli", "Bryan Cristante", "Manu Koné", "Nahuel Molina", "Paulo Dybala", "Matías Soulé", "Donyell Malen"],
+          "home_missing_players": ["Josip Šutalo", "Fisayo Dele-Bashiru"],
           "away_missing_players": ["Gianluca Mancini", "Devyne Rensch", "Lorenzo Pellegrini", "Wesley"]
         },
         "pregame_form": {
           "home": "WDWWD",
           "away": "WDWLD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Atlético Madrid",
@@ -89,7 +90,7 @@
           "venue_lng": -3.599460125,
           "stadium_capacity": 70692,
           "stadium_surface": "grass",
-          "referee": null,
+          "referee": "Isidro Diaz de Mera",
           "home_team": {
             "name": "Atlético Madrid",
             "id": 9906
@@ -110,17 +111,18 @@
         },
         "lineups": {
           "home_formation": "4-4-2",
-          "away_formation": "4-4-2",
-          "home_players": ["Jan Oblak", "Marcos Llorente", "Marc Pubill", "Dávid Hancko", "Dani Martínez", "Giuliano Simeone", "Pablo Barrios", "Johnny Cardoso", "Arnau Ortiz", "Jonathan David", "Kang-In Lee"],
-          "away_players": ["Stole Dimitrievski", "Arnau Martínez", "César Tárrega", "José Copete", "José Gayà", "Pablo Maffeo", "Filip Ugrinic", "Pepelu", "Javier Guerra", "Umar Sadiq", "Arnaut Danjuma"],
-          "home_missing_players": ["Jorge Domínguez", "Alexander Sørloth", "Ademola Lookman", "Álex Baena"],
-          "away_missing_players": ["Dimitri Foulquier", "Kayne van Oevelen", "Jesús Vázquez", "Aliou Dieng", "Diego López", "Sergi Canós"]
+          "away_formation": "4-2-3-1",
+          "home_players": ["Jan Oblak", "Marcos Llorente", "Marc Pubill", "Dávid Hancko", "Alejandro Grimaldo", "Giuliano Simeone", "Koke", "Pablo Barrios", "Kang-In Lee", "Jonathan David", "Julián Álvarez"],
+          "away_players": ["Stole Dimitrievski", "Arnau Martínez", "César Tárrega", "José Copete", "José Gayà", "Guido Rodríguez", "Pepelu", "Pablo Maffeo", "Javier Guerra", "Arnaut Danjuma", "Umar Sadiq"],
+          "home_missing_players": ["Jorge Domínguez", "Ademola Lookman", "Álex Baena", "Alexander Sørloth"],
+          "away_missing_players": ["Dimitri Foulquier", "Kayne van Oevelen", "Jesús Vázquez", "Aliou Dieng", "Diego López"]
         },
         "pregame_form": {
           "home": "WWLLD",
           "away": "WWDWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Arsenal",
@@ -172,9 +174,9 @@
         "lineups": {
           "home_formation": "4-2-3-1",
           "away_formation": "4-2-3-1",
-          "home_players": ["David Raya", "Jurriën Timber", "Ezri Konsa", "Gabriel", "Riccardo Calafiori", "Declan Rice", "Bruno Guimarães", "Noni Madueke", "Martin Ødegaard", "Eberechi Eze", "Kai Havertz"],
+          "home_players": ["David Raya", "Ben White", "William Saliba", "Gabriel", "Riccardo Calafiori", "Declan Rice", "Bruno Guimarães", "Noni Madueke", "Martin Ødegaard", "Eberechi Eze", "Kai Havertz"],
           "away_players": ["Djordje Petrović", "Adam Smith", "James Hill", "António Silva", "Adrien Truffert", "Tyler Adams", "Alex Scott", "Rayan", "Justin Kluivert", "Marcus Tavernier", "Evanilson"],
-          "home_missing_players": ["Martín Zubimendi", "Bukayo Saka"],
+          "home_missing_players": ["Bukayo Saka"],
           "away_missing_players": ["Julián Araujo", "Alex Tóth", "Juanlu Sánchez"]
         },
         "pregame_form": {
@@ -234,16 +236,17 @@
         "lineups": {
           "home_formation": "4-2-3-1",
           "away_formation": "3-4-2-1",
-          "home_players": ["Robin Roefs", "Nordi Mukiele", "Kevin Danso", "Luke O'Nien", "Reinildo", "Jules Ahoka", "Noah Sadiki", "Trai Hume", "Chris Rigg", "Chemsdine Talbi", "Wilson Isidor"],
-          "away_players": ["Matz Sels", "Jair Cunha", "Ousmane Diomande", "Murillo", "Daniel Muñoz", "Xaver Schlager", "Ryan Yates", "Neco Williams", "Dan Ndoye", "Morgan Gibbs-White", "Igor Jesus"],
-          "home_missing_players": ["Daniel Ballard", "Omar Alderete", "Thomas Meunier", "Enzo Le Fée", "Granit Xhaka", "Habib Diarra", "Brian Brobbey", "Romaine Mundle"],
-          "away_missing_players": ["John Victor", "Nicolò Savona", "James McAtee", "Nicolás Domínguez"]
+          "home_players": ["Robin Roefs", "Nordi Mukiele", "Kevin Danso", "Luke O'Nien", "Reinildo", "Chris Rigg", "Jules Ahoka", "Trai Hume", "Chemsdine Talbi", "Nilson Angulo", "Wilson Isidor"],
+          "away_players": ["Matz Sels", "Jair Cunha", "Ousmane Diomande", "Murillo", "Daniel Muñoz", "Xaver Schlager", "Ryan Yates", "Neco Williams", "Morgan Gibbs-White", "Callum Hudson-Odoi", "Liam Delap"],
+          "home_missing_players": ["Noah Sadiki", "Daniel Ballard", "Omar Alderete", "Thomas Meunier", "Enzo Le Fée", "Granit Xhaka", "Romaine Mundle"],
+          "away_missing_players": ["Igor Jesus", "Nicolò Savona", "James McAtee", "Nicolás Domínguez"]
         },
         "pregame_form": {
           "home": "DLLWL",
           "away": "WLWDD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Inter",
@@ -295,16 +298,17 @@
         "lineups": {
           "home_formation": "3-5-2",
           "away_formation": "3-5-2",
-          "home_players": ["Ivan Provedel", "Manuel Akanji", "John Stones", "Carlos Augusto", "Djed Spence", "Nicolò Barella", "Petar Sučić", "Piotr Zieliński", "Federico Dimarco", "Ange-Yoan Bonny", "Lautaro Martínez"],
-          "away_players": ["Lucas Perri", "Pietro Comuzzo", "Saúl Coco", "Gvidas Gineitis", "Nathan Patterson", "Nikola Vlašić", "Rolando Mandragora", "Cesare Casadei", "Niccolò Fortini", "Ché Adams", "Giovanni Simeone"],
-          "home_missing_players": ["Alessandro Bastoni", "Hakan Çalhanoğlu", "Marcus Thuram"],
-          "away_missing_players": ["Alessio Cacciamani", "Ricardo Rodríguez", "Rafik Belghali"]
+          "home_players": ["Josep Martínez", "Benjamin Pavard", "John Stones", "Manuel Akanji", "Andy Diouf", "Nicolò Barella", "Aleksandar Stanković", "Petar Sučić", "Federico Dimarco", "Lautaro Martínez", "Francesco Pio Esposito"],
+          "away_players": ["Lucas Perri", "Pietro Comuzzo", "Saúl Coco", "Ardian Ismajli", "Nathan Patterson", "Daniel Bragança", "Rolando Mandragora", "Cesare Casadei", "Gvidas Gineitis", "Ché Adams", "Giovanni Simeone"],
+          "home_missing_players": ["Alessandro Bastoni", "Carlos Augusto", "Hakan Çalhanoğlu", "Piotr Zieliński"],
+          "away_missing_players": ["Ricardo Rodríguez", "Alessio Cacciamani", "Rafik Belghali"]
         },
         "pregame_form": {
           "home": "WWWDL",
           "away": "LDLLD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Coventry",
@@ -365,7 +369,8 @@
           "home": "LWLWL",
           "away": "LDWDD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Hoffenheim",
@@ -426,7 +431,8 @@
           "home": "LWLDW",
           "away": "LDWWL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Crystal Palace",
@@ -487,7 +493,8 @@
           "home": "WLLDD",
           "away": "DLLWD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Napoli",
@@ -548,7 +555,8 @@
           "home": "WDDLW",
           "away": "WWWWW"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Real Madrid",
@@ -608,6 +616,68 @@
         "pregame_form": {
           "home": "WLWDW",
           "away": "DWDWW"
+        }
+      },
+      "pushed": true
+    },
+    {
+      "team1": "FC Porto",
+      "team1_logo": "https://img.singhs.com.np/team/9773.png",
+      "team2": "Estrela da Amadora",
+      "team2_logo": "https://images.fotmob.com/image_resources/logo/teamlogo/1074320.png",
+      "league_logo": "https://img.singhs.com.np/league/61.png",
+      "league": "Liga Portugal",
+      "start": "2026-12-14T05:30:00+09:00",
+      "league_id": 61,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=fcporto",
+      "streaming_url": "https://cdn.singhs.com.np/fcporto.json",
+      "event_id": 5887705,
+      "football_data": {
+        "event": {
+          "match_id": 5887705,
+          "league": "Liga Portugal",
+          "league_id": 61,
+          "round": 14,
+          "tournament": "Liga Portugal",
+          "kick_off_time_utc": "Sun, 13 Dec 2026 20:30:00 GMT",
+          "venue": "Estádio Do Dragão",
+          "venue_city": "Porto",
+          "venue_country": "Portugal",
+          "venue_lat": 41.16179085,
+          "venue_lng": -8.5837394,
+          "stadium_capacity": 50399,
+          "stadium_surface": "grass",
+          "referee": "João Ferreira",
+          "home_team": {
+            "name": "FC Porto",
+            "id": 9773
+          },
+          "away_team": {
+            "name": "Estrela da Amadora",
+            "id": 1074320
+          },
+          "home_manager": "Francesco Farioli",
+          "away_manager": "Pepa",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 5,
+          "draws": 0,
+          "awayWins": 1
+        },
+        "lineups": {
+          "home_formation": "4-3-3",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Diogo Costa", "Martim Fernandes", "Jan Bednarek", "Jakub Kiwior", "Zaidu Sanusi", "Victor Froholdt", "Pablo Rosario", "Gabriel Veiga", "Oskar Pietuszewski", "André Silva", "Pepê"],
+          "away_players": ["Léo Linck", "Luan Patrick", "Stefan Leković", "Bernardo Schappo", "Lucas Mincarelli Davin", "Kevin Höög Jansson", "Joan Jordán", "Alisson Jesus", "Lovro Zvonarek", "Ianis Stoica", "Leandro Antonetti"],
+          "home_missing_players": ["Santiago Giménez", "Chris Smalling", "Vasco Sousa"],
+          "away_missing_players": ["Jefferson Encada", "Abraham Marcus", "Max Scholze", "Jeremy Arévalo"]
+        },
+        "pregame_form": {
+          "home": "DWWDW",
+          "away": "LLWDW"
         }
       }
     }
