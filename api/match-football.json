@@ -311,7 +311,7 @@
       "pushed": true
     },
     {
-      "team1": "Coventry",
+      "team1": "Coventry City",
       "team1_logo": "https://img.singhs.com.np/team/8669.png",
       "team2": "Aston Villa",
       "team2_logo": "https://img.singhs.com.np/team/10252.png",
@@ -679,7 +679,8 @@
           "home": "DWWDW",
           "away": "LLWDW"
         }
-      }
+      },
+      "pushed": true
     }
   ]
 }
