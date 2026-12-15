@@ -1,246 +1,120 @@
 {
   "matches": [
     {
-      "team1": "Juventus",
-      "team1_logo": "https://img.singhs.com.np/team/9885.png",
-      "team2": "Monza",
-      "team2_logo": "https://img.singhs.com.np/team/6504.png",
-      "league_logo": "https://img.singhs.com.np/league/55.png",
-      "league": "Serie A",
-      "start": "2026-12-15T04:45:00+09:00",
-      "league_id": 55,
+      "team1": "Manchester City",
+      "team1_logo": "https://img.singhs.com.np/team/8456.png",
+      "team2": "Bradford City",
+      "team2_logo": "https://img.singhs.com.np/team/8484.png",
+      "league_logo": "https://img.singhs.com.np/league/938221.png",
+      "league": "EFL Cup",
+      "start": "2026-12-16T05:00:00+09:00",
+      "league_id": 938221,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=juventus",
-      "streaming_url": "https://cdn.singhs.com.np/juventus.json",
-      "event_id": 5749784,
+      "details_url": "https://home.getemoji.online/?yosintv=mancity",
+      "streaming_url": "https://cdn.singhs.com.np/mancity.json",
+      "event_id": 6532338,
       "football_data": {
         "event": {
-          "match_id": 5749784,
-          "league": "Serie A",
-          "league_id": 55,
-          "round": 15,
-          "tournament": "Serie A",
-          "kick_off_time_utc": "Mon, 14 Dec 2026 19:45:00 GMT",
-          "venue": "Allianz Stadium",
-          "venue_city": "Torino",
-          "venue_country": "Italy",
-          "venue_lat": 45.109527284,
-          "venue_lng": 7.641302313,
-          "stadium_capacity": 41700,
+          "match_id": 6532338,
+          "league": "EFL Cup",
+          "league_id": 938221,
+          "round": 1,
+          "tournament": "EFL Cup",
+          "kick_off_time_utc": "Tue, 15 Dec 2026 20:00:00 GMT",
+          "venue": "Etihad Stadium",
+          "venue_city": "Manchester",
+          "venue_country": "England",
+          "venue_lat": 53.483152259,
+          "venue_lng": -2.200409174,
+          "stadium_capacity": 61470,
           "stadium_surface": "grass",
-          "referee": "Matteo Marchetti",
+          "referee": "Adam Herczeg",
           "home_team": {
-            "name": "Juventus",
-            "id": 9885
+            "name": "Manchester City",
+            "id": 8456
           },
           "away_team": {
-            "name": "Monza",
-            "id": 6504
+            "name": "Bradford City",
+            "id": 8484
           },
-          "home_manager": "Luciano Spalletti",
-          "away_manager": "Ivan Jurić",
+          "home_manager": "Enzo Maresca",
+          "away_manager": "Michael Duff",
           "gender": "male",
           "coverage_level": "lower"
         },
-        "h2h": {
-          "homeWins": 6,
-          "draws": 0,
-          "awayWins": 2
-        },
+        "h2h": null,
         "lineups": {
-          "home_formation": "3-4-2-1",
+          "home_formation": "4-2-3-1",
           "away_formation": "3-4-2-1",
-          "home_players": ["Guglielmo Vicario", "Pierre Kalulu", "Gleison Bremer", "Lloyd Kelly", "Zeki Çelik", "Weston McKennie", "Teun Koopmeiners", "Andrea Cambiaso", "Francisco Conceição", "Kerim Alajbegović", "Nick Woltemade"],
-          "away_players": ["Demba Thiam", "Eddy Kouadio", "Jan Ziólkowski", "Andrea Carboni", "Idrissa Touré", "Leonardo Colombo", "Matteo Pessina", "Ricardo Mangas", "Dany Mota", "Jay Robinson", "Gustavo Varela"],
-          "home_missing_players": ["Kamil Grabara", "Juan Cabal", "Khéphren Thuram-Ulien", "Manuel Locatelli", "Kenan Yıldız", "Randal Kolo Muani"],
-          "away_missing_players": ["Lorenzo Lucchesi", "Samuele Birindelli", "Cyril Ngonge"]
+          "home_players": ["Gianluigi Donnarumma", "Abdukodir Khusanov", "Rúben Dias", "Marc Guéhi", "Joško Gvardiol", "Ayyoub Bouaddi", "Elliot Anderson", "Antoine Semenyo", "Enzo Fernández", "Jérémy Doku", "Erling Haaland"],
+          "away_players": ["Jon McCracken", "Matthew Pennington", "Aden Baldwin", "Macaulay Gillesphey", "Josh Neufville", "Adam Phillips", "Callum Connolly", "Ibou Touray", "Will Swan", "Stephen Humphrys", "Nick Powell"],
+          "home_missing_players": ["Mateo Kovačić"],
+          "away_missing_players": ["Tyreik Wright", "Bobby Pointon"]
         },
         "pregame_form": {
-          "home": "WLWWW",
-          "away": "LLWLW"
+          "home": "DWDLD",
+          "away": "DDWWW"
         }
       }
     },
     {
-      "team1": "Hull",
-      "team1_logo": "https://img.singhs.com.np/team/8667.png",
-      "team2": "Tottenham",
-      "team2_logo": "https://img.singhs.com.np/team/8586.png",
-      "league_logo": "https://img.singhs.com.np/league/47.png",
-      "league": "Premier League",
-      "start": "2026-12-15T05:00:00+09:00",
-      "league_id": 47,
+      "team1": "Real Zaragoza",
+      "team1_logo": "https://img.singhs.com.np/team/8394.png",
+      "team2": "Barcelona",
+      "team2_logo": "https://img.singhs.com.np/team/8634.png",
+      "league_logo": "https://img.singhs.com.np/league/1000005295.png",
+      "league": "Copa del Rey",
+      "start": "2026-12-16T05:00:00+09:00",
+      "league_id": 1000005295,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=tottenham",
-      "streaming_url": "https://cdn.singhs.com.np/tottenham.json",
-      "event_id": 5795560,
+      "details_url": "https://home.getemoji.online/?yosintv=barcelona",
+      "streaming_url": "https://cdn.singhs.com.np/barcelona.json",
+      "event_id": 1000025101,
       "football_data": {
         "event": {
-          "match_id": 5795560,
-          "league": "Premier League",
-          "league_id": 47,
-          "round": 15,
-          "tournament": "Premier League",
-          "kick_off_time_utc": "Mon, 14 Dec 2026 20:00:00 GMT",
-          "venue": "MKM Stadium",
-          "venue_city": "Hull",
-          "venue_country": "England",
-          "venue_lat": 53.746239635,
-          "venue_lng": -0.367639661,
-          "stadium_capacity": 25586,
+          "match_id": 1000025101,
+          "league": "Copa del Rey",
+          "league_id": 138,
+          "round": 16,
+          "tournament": "Copa del Rey",
+          "kick_off_time_utc": "Tue, 15 Dec 2026 20:00:00 GMT",
+          "venue": "Ibercaja Estadio",
+          "venue_city": "Zaragoza",
+          "venue_country": "Spain",
+          "venue_lat": 41.684110552,
+          "venue_lng": -0.895763242,
+          "stadium_capacity": 20103,
           "stadium_surface": "grass",
-          "referee": "Tony Harrington",
+          "referee": null,
           "home_team": {
-            "name": "Hull City",
-            "id": 8667
+            "name": "Real Zaragoza",
+            "id": 8394
           },
           "away_team": {
-            "name": "Tottenham Hotspur",
-            "id": 8586
+            "name": "Barcelona",
+            "id": 8634
           },
-          "home_manager": "Sergej Jakirović",
-          "away_manager": "Roberto De Zerbi",
+          "home_manager": null,
+          "away_manager": null,
           "gender": "male",
           "coverage_level": "lower"
         },
         "h2h": {
           "homeWins": 0,
-          "draws": 2,
-          "awayWins": 5
-        },
-        "lineups": {
-          "home_formation": "5-4-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Konstantinos Tzolakis", "Semi Ajayi", "John Egan", "Nobel Mendy", "Brooke Norton-Cuffy", "Ryan Giles", "Mohamed Belloumi", "Lucas Gourna-Douath", "Regan Slater", "Sorba Thomas", "Oli McBurnie"],
-          "away_players": ["Antonín Kinský", "Pedro Porro", "Jan Paul van Hecke", "Micky van de Ven", "Andrew Robertson", "Sandro Tonali", "Rodrigo Bentancur", "Mohammed Kudus", "James Maddison", "Lucá Williams-Barnett", "Dominic Solanke"],
-          "home_missing_players": ["Joe Gelhardt", "Matt Targett", "Eliot Matazo", "Elliot Stroud", "Hidemasa Morita", "Tim Iroegbunam"],
-          "away_missing_players": ["Mykhaylo Mudryk", "Xavi Simons", "Sávio", "Wilson Odobert"]
-        },
-        "pregame_form": {
-          "home": "LWWDW",
-          "away": "LWWDD"
-        }
-      }
-    },
-    {
-      "team1": "Espanyol",
-      "team1_logo": "https://img.singhs.com.np/team/8558.png",
-      "team2": "Celta Vigo",
-      "team2_logo": "https://img.singhs.com.np/team/9910.png",
-      "league_logo": "https://img.singhs.com.np/league/87.png",
-      "league": "LaLiga",
-      "start": "2026-12-15T05:00:00+09:00",
-      "league_id": 87,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=espanyol",
-      "streaming_url": "https://cdn.singhs.com.np/espanyol.json",
-      "event_id": 5868165,
-      "football_data": {
-        "event": {
-          "match_id": 5868165,
-          "league": "LaLiga",
-          "league_id": 87,
-          "round": 16,
-          "tournament": "LaLiga",
-          "kick_off_time_utc": "Mon, 14 Dec 2026 20:00:00 GMT",
-          "venue": "RCDE Stadium",
-          "venue_city": "Cornella de Llobregat",
-          "venue_country": "Spain",
-          "venue_lat": 41.347859897,
-          "venue_lng": 2.075622082,
-          "stadium_capacity": 40423,
-          "stadium_surface": "grass",
-          "referee": "César Soto Grado",
-          "home_team": {
-            "name": "Espanyol",
-            "id": 8558
-          },
-          "away_team": {
-            "name": "Celta Vigo",
-            "id": 9910
-          },
-          "home_manager": "Eder Sarabia",
-          "away_manager": "Claudio Giráldez",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 10,
-          "draws": 11,
+          "draws": 0,
           "awayWins": 6
         },
         "lineups": {
-          "home_formation": "3-5-2",
-          "away_formation": "3-4-3",
-          "home_players": ["Ángel Fortuño", "Clemens Riedel", "Leandro Cabrera", "Vanja Drkušić", "Alejandro Santiago", "Javi Hernández", "Pol Lozano", "Edu Expósito", "Tyrhys Dolan", "Pere Milla", "Roberto Fernández"],
-          "away_players": ["Ionuț Radu", "Javi Rodríguez", "Yoel Lago", "Marcos Alonso", "Javi Rueda", "Aleix Febas", "Ilaix Moriba", "Sergio Carreira", "Hugo Álvarez", "Ferrán Jutglà", "Williot Swedberg"],
-          "home_missing_players": ["Roger Hinojo", "Urko González", "Kike García", "Omar El Hilali", "Gabriel Moscardo", "Álex Calatrava"],
-          "away_missing_players": ["Sebastián Cáceres", "Álvaro Núñez", "Iago Aspas"]
+          "home_formation": null,
+          "away_formation": null,
+          "home_players": [],
+          "away_players": [],
+          "home_missing_players": [],
+          "away_missing_players": ["Pedri", "Andreas Christensen", "Lamine Yamal", "Frenkie de Jong", "Hamza Abdelkarim", "Xavi Espart", "Roony Bardghji"]
         },
         "pregame_form": {
-          "home": "WDWDD",
-          "away": "LLLLD"
-        }
-      }
-    },
-    {
-      "team1": "Benfica",
-      "team1_logo": "https://img.singhs.com.np/team/9772.png",
-      "team2": "Braga",
-      "team2_logo": "https://img.singhs.com.np/team/10264.png",
-      "league_logo": "https://img.singhs.com.np/league/61.png",
-      "league": "Liga Portugal",
-      "start": "2026-12-15T05:15:00+09:00",
-      "league_id": 61,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=benfica",
-      "streaming_url": "https://cdn.singhs.com.np/benfica.json",
-      "event_id": 5887706,
-      "football_data": {
-        "event": {
-          "match_id": 5887706,
-          "league": "Liga Portugal",
-          "league_id": 61,
-          "round": 14,
-          "tournament": "Liga Portugal",
-          "kick_off_time_utc": "Mon, 14 Dec 2026 20:15:00 GMT",
-          "venue": "Estádio do Sport Lisboa e Benfica (da Luz)",
-          "venue_city": "Lisboa",
-          "venue_country": "Portugal",
-          "venue_lat": 38.75264836,
-          "venue_lng": -9.184699059,
-          "stadium_capacity": 68100,
-          "stadium_surface": "grass",
-          "referee": "David Silva",
-          "home_team": {
-            "name": "Benfica",
-            "id": 9772
-          },
-          "away_team": {
-            "name": "Braga",
-            "id": 10264
-          },
-          "home_manager": "Marco Silva",
-          "away_manager": "Franclim Carvalho",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 29,
-          "draws": 8,
-          "awayWins": 12
-        },
-        "lineups": {
-          "home_formation": "4-2-3-1",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Anatoliy Trubin", "Alexander Bah", "Alessandro Circati", "Manu Silva", "Samuel Dahl", "Fredrik Aursnes", "João Palhinha", "Andreas Schjelderup", "Claudio Echeverri", "Gianluca Prestianni", "Vangelis Pavlidis"],
-          "away_players": ["Bernardo Fontes", "Diogo Travassos", "Adrian Barišić", "Bright Arrey-Mbi", "Adrian Bajrami", "Jean-Baptiste Gorby", "João Moutinho", "Pau Víctor", "Ricardo Horta", "Gabriel Silva", "Fran Navarro"],
-          "home_missing_players": ["Jhon Durán", "Clément Lenglet", "Tomás Araújo", "Leandro Barreiro"],
-          "away_missing_players": ["Sikou Niakaté", "Gabri Martínez"]
-        },
-        "pregame_form": {
-          "home": "WLWWW",
-          "away": "WWDWL"
+          "home": "WDWWW",
+          "away": "WWWWW"
         }
       }
     }
