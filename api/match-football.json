@@ -1,7 +1,7 @@
 {
   "matches": [
     {
-      "team1": "Paris Saint-Germain",
+      "team1": "PSG",
       "team1_logo": "https://img.singhs.com.np/team/9847.png",
       "team2": "Mamelodi Sundowns FC",
       "team2_logo": "https://img.singhs.com.np/team/4530.png",
@@ -55,21 +55,20 @@
           "home": "DWWDW",
           "away": "LLWWD"
         }
-      },
-      "pushed": true
+      }
     },
     {
       "team1": "Al-Fayha",
       "team1_logo": "https://images.fotmob.com/image_resources/logo/teamlogo/582749.png",
-      "team2": "Al Nassr FC",
+      "team2": "Al-Nassr",
       "team2_logo": "https://img.singhs.com.np/team/101918.png",
       "league_logo": "https://img.singhs.com.np/league/1000001787.png",
       "league": "Saudi Pro League",
       "start": "2026-12-17T01:00:00+09:00",
       "league_id": 1000001787,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=nsr",
-      "streaming_url": "https://cdn.singhs.com.np/nsr.json",
+      "details_url": "https://home.getemoji.online/?yosintv=alnassr",
+      "streaming_url": "https://cdn.singhs.com.np/alnassr.json",
       "event_id": 1000021497,
       "football_data": {
         "event": {
@@ -117,68 +116,6 @@
           "home": "DWLWD",
           "away": "WWWWW"
         }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Crystal Palace",
-      "team1_logo": "https://img.singhs.com.np/team/9826.png",
-      "team2": "Sunderland",
-      "team2_logo": "https://img.singhs.com.np/team/8472.png",
-      "league_logo": "https://img.singhs.com.np/league/938221.png",
-      "league": "EFL Cup",
-      "start": "2026-12-17T04:30:00+09:00",
-      "league_id": 938221,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=crystalpalace",
-      "streaming_url": "https://cdn.singhs.com.np/crystalpalace.json",
-      "event_id": 6532339,
-      "football_data": {
-        "event": {
-          "match_id": 6532339,
-          "league": "EFL Cup",
-          "league_id": 938221,
-          "round": 1,
-          "tournament": "EFL Cup",
-          "kick_off_time_utc": "Wed, 16 Dec 2026 19:30:00 GMT",
-          "venue": "Selhurst Park",
-          "venue_city": "London",
-          "venue_country": "England",
-          "venue_lat": 51.398278578,
-          "venue_lng": -0.085503459,
-          "stadium_capacity": 25486,
-          "stadium_surface": "grass",
-          "referee": "Thomas Bramall",
-          "home_team": {
-            "name": "Crystal Palace",
-            "id": 9826
-          },
-          "away_team": {
-            "name": "Sunderland",
-            "id": 8472
-          },
-          "home_manager": "Thomas Frank",
-          "away_manager": "Régis Le Bris",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 3,
-          "draws": 3,
-          "awayWins": 4
-        },
-        "lineups": {
-          "home_formation": "3-4-2-1",
-          "away_formation": "3-4-2-1",
-          "home_players": ["Dean Henderson", "Chris Richards", "Axel Disasi", "Jaydee Canvot", "Óscar Mingueza", "Adam Wharton", "Daichi Kamada", "Ben Chilwell", "Darío Osorio", "Yéremi Pino", "Jean-Philippe Mateta"],
-          "away_players": ["Robin Roefs", "Nordi Mukiele", "Kevin Danso", "Luke O'Nien", "Trai Hume", "Jules Ahoka", "Chris Rigg", "Reinildo", "Nilson Angulo", "Chemsdine Talbi", "Wilson Isidor"],
-          "home_missing_players": ["Chadi Riad", "Tyrick Mitchell", "Ismaïla Sarr"],
-          "away_missing_players": ["Alan Browne", "Wilson Isidor", "Chemsdine Talbi", "Noah Sadiki", "Daniel Ballard", "Omar Alderete", "Enzo Le Fée", "Granit Xhaka", "Romaine Mundle"]
-        },
-        "pregame_form": {
-          "home": "LLDDW",
-          "away": "LLWLD"
-        }
       }
     },
     {
@@ -191,8 +128,8 @@
       "start": "2026-12-17T05:00:00+09:00",
       "league_id": 938221,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=liv",
-      "streaming_url": "https://cdn.singhs.com.np/liv.json",
+      "details_url": "https://home.getemoji.online/?yosintv=liverpool",
+      "streaming_url": "https://cdn.singhs.com.np/liverpool.json",
       "event_id": 6532340,
       "football_data": {
         "event": {
@@ -240,8 +177,7 @@
           "home": "DWLLD",
           "away": "WDLLL"
         }
-      },
-      "pushed": true
+      }
     },
     {
       "team1": "Napoli",
@@ -253,8 +189,8 @@
       "start": "2026-12-17T05:00:00+09:00",
       "league_id": 938423,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=nap",
-      "streaming_url": "https://cdn.singhs.com.np/nap.json",
+      "details_url": "https://home.getemoji.online/?yosintv=napoli",
+      "streaming_url": "https://cdn.singhs.com.np/napoli.json",
       "event_id": 6003682,
       "football_data": {
         "event": {
@@ -302,21 +238,20 @@
           "home": "DDLWD",
           "away": "DLLWL"
         }
-      },
-      "pushed": true
+      }
     },
     {
       "team1": "Arosa SC",
       "team1_logo": "https://images.fotmob.com/image_resources/logo/teamlogo/474525.png",
-      "team2": "Atlético Madrid",
+      "team2": "Atletico",
       "team2_logo": "https://img.singhs.com.np/team/9906.png",
       "league_logo": "https://img.singhs.com.np/league/1000005295.png",
       "league": "Copa del Rey",
       "start": "2026-12-17T05:00:00+09:00",
       "league_id": 1000005295,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=atm",
-      "streaming_url": "https://cdn.singhs.com.np/atm.json",
+      "details_url": "https://home.getemoji.online/?yosintv=atletico",
+      "streaming_url": "https://cdn.singhs.com.np/atletico.json",
       "event_id": 1000025096,
       "football_data": {
         "event": {
@@ -360,8 +295,7 @@
           "home": "DWWDL",
           "away": "WLLDD"
         }
-      },
-      "pushed": true
+      }
     }
   ]
 }
