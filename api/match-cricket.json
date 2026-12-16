@@ -1,20 +1,6 @@
 {
   "matches": [
     {
-      "team1": "Adelaide Strikers",
-      "team2": "Sydney Thunder",
-      "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c824977/adelaide-strikers.jpg",
-      "team2_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c824991/sydney-thunder.jpg",
-      "league": "Big Bash League 2026-27",
-      "start": "2026-12-16T17:15:00+09:00",
-      "duration": 5,
-      "format": "T20",
-      "details_url": "https://home.getemoji.online/?yosintv=adelaide-strikers",
-      "streaming_url": "https://cdn.singhs.com.np/adelaide-strikers.json",
-      "event_id": "167440",
-      "cricket_data": null
-    },
-    {
       "team1": "India",
       "team2": "Sri Lanka",
       "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776162/india.jpg",
@@ -29,17 +15,17 @@
       "cricket_data": null
     },
     {
-      "team1": "Australia",
-      "team2": "New Zealand",
-      "team1_logo": "https://aimages.willow.tv/teamLogos/australia.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/newzealand.png",
-      "league": "Trans-Tasman Trophy, 2026/27",
-      "start": "2026-12-16T09:30:00+09:00",
-      "duration": 10,
-      "format": "Test",
-      "details_url": "https://home.getemoji.online/?yosintv=australia",
-      "streaming_url": "https://cdn.singhs.com.np/australia.json",
-      "event_id": "270222",
+      "team1": "Sri Lanka Women U19",
+      "team2": "Nepal Women U19",
+      "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776270/sri-lanka-women-u19.jpg",
+      "team2_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776190/nepal-women-u19.jpg",
+      "league": "ACC Women's U19 Asia Cup 2026",
+      "start": "2026-12-16T18:00:00+09:00",
+      "duration": 5,
+      "format": "T20",
+      "details_url": "https://home.getemoji.online/?yosintv=sri-lanka-women-u19",
+      "streaming_url": "https://cdn.singhs.com.np/sri-lanka-women-u19.json",
+      "event_id": "180840",
       "cricket_data": null
     },
     {
@@ -54,20 +40,6 @@
       "details_url": "https://home.getemoji.online/?yosintv=australia",
       "streaming_url": "https://cdn.singhs.com.np/australia.json",
       "event_id": "151228",
-      "cricket_data": null
-    },
-    {
-      "team1": "South Africa",
-      "team2": "England",
-      "team1_logo": "https://aimages.willow.tv/teamLogos/southafrica.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/england.png",
-      "league": "Basil D'Oliveira Trophy, 2026/27",
-      "start": "2026-12-17T17:00:00+09:00",
-      "duration": 10,
-      "format": "Test",
-      "details_url": "https://home.getemoji.online/?yosintv=southafrica",
-      "streaming_url": "https://cdn.singhs.com.np/southafrica.json",
-      "event_id": "269793",
       "cricket_data": null
     },
     {
