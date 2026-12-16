@@ -15,20 +15,6 @@
       "cricket_data": null
     },
     {
-      "team1": "Sri Lanka Women U19",
-      "team2": "Nepal Women U19",
-      "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776270/sri-lanka-women-u19.jpg",
-      "team2_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776190/nepal-women-u19.jpg",
-      "league": "ACC Women's U19 Asia Cup 2026",
-      "start": "2026-12-16T18:00:00+09:00",
-      "duration": 5,
-      "format": "T20",
-      "details_url": "https://home.getemoji.online/?yosintv=sri-lanka-women-u19",
-      "streaming_url": "https://cdn.singhs.com.np/sri-lanka-women-u19.json",
-      "event_id": "180840",
-      "cricket_data": null
-    },
-    {
       "team1": "Australia",
       "team2": "New Zealand",
       "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776202/australia.jpg",
@@ -54,6 +40,34 @@
       "details_url": "https://home.getemoji.online/?yosintv=south-africa",
       "streaming_url": "https://cdn.singhs.com.np/south-africa.json",
       "event_id": "148030",
+      "cricket_data": null
+    },
+    {
+      "team1": "Hobart Hurricanes",
+      "team2": "Brisbane Heat",
+      "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c824981/hobart-hurricanes.jpg",
+      "team2_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c824979/brisbane-heat.jpg",
+      "league": "Big Bash League 2026-27",
+      "start": "2026-12-17T17:15:00+09:00",
+      "duration": 5,
+      "format": "T20",
+      "details_url": "https://home.getemoji.online/?yosintv=hobart-hurricanes",
+      "streaming_url": "https://cdn.singhs.com.np/hobart-hurricanes.json",
+      "event_id": "167447",
+      "cricket_data": null
+    },
+    {
+      "team1": "MI Emirates",
+      "team2": "Dubai Capitals",
+      "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c824995/mi-emirates.jpg",
+      "team2_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c831136/dubai-capitals.jpg",
+      "league": "International League T20 2026",
+      "start": "2026-12-17T23:30:00+09:00",
+      "duration": 5,
+      "format": "T20",
+      "details_url": "https://home.getemoji.online/?yosintv=mi-emirates",
+      "streaming_url": "https://cdn.singhs.com.np/mi-emirates.json",
+      "event_id": "175463",
       "cricket_data": null
     }
   ]
