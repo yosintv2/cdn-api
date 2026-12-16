@@ -1,9 +1,9 @@
 {
   "matches": [
     {
-      "team1": "PSG",
+      "team1": "Paris Saint-Germain",
       "team1_logo": "https://img.singhs.com.np/team/9847.png",
-      "team2": "Mamelodi",
+      "team2": "Mamelodi Sundowns FC",
       "team2_logo": "https://img.singhs.com.np/team/4530.png",
       "league_logo": "https://img.singhs.com.np/league/944452.png",
       "league": "FIFA Intercontinental Cup",
@@ -46,49 +46,22 @@
         "lineups": {
           "home_formation": "4-3-3",
           "away_formation": "5-4-1",
-          "home_players": [
-            "Matvey Safonov",
-            "Achraf Hakimi",
-            "Marquinhos",
-            "Willian Pacho",
-            "Lucas Hernández",
-            "Dro Fernández",
-            "Vítinha",
-            "Warren Zaïre-Emery",
-            "Quentin Ndjantou",
-            "Ferrán Torres",
-            "Mika Godts"
-          ],
-          "away_players": [
-            "Ronwen Williams",
-            "Malibongwe Khoza",
-            "Mothobi Mvala",
-            "Khulumani Ndamane",
-            "Thabang Matuludi",
-            "Aubrey Maphosa Modiba",
-            "Percy Tau",
-            "Marcelo Allende",
-            "Bathusi Aubaas",
-            "Antonio Van Wyk",
-            "Teboho Mokoena"
-          ],
-          "home_missing_players": [
-            "Beraldo",
-            "Désiré Doué",
-            "Khvicha Kvaratskhelia"
-          ],
+          "home_players": ["Matvey Safonov", "Achraf Hakimi", "Marquinhos", "Willian Pacho", "Lucas Hernández", "Dro Fernández", "Vítinha", "Warren Zaïre-Emery", "Quentin Ndjantou", "Ferrán Torres", "Mika Godts"],
+          "away_players": ["Ronwen Williams", "Malibongwe Khoza", "Mothobi Mvala", "Khulumani Ndamane", "Thabang Matuludi", "Aubrey Maphosa Modiba", "Percy Tau", "Marcelo Allende", "Bathusi Aubaas", "Antonio Van Wyk", "Teboho Mokoena"],
+          "home_missing_players": ["Beraldo", "Désiré Doué", "Khvicha Kvaratskhelia"],
           "away_missing_players": []
         },
         "pregame_form": {
           "home": "DWWDW",
           "away": "LLWWD"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Al-Fayha",
       "team1_logo": "https://images.fotmob.com/image_resources/logo/teamlogo/582749.png",
-      "team2": "Al-Nassr",
+      "team2": "Al Nassr FC",
       "team2_logo": "https://img.singhs.com.np/team/101918.png",
       "league_logo": "https://img.singhs.com.np/league/1000001787.png",
       "league": "Saudi Pro League",
@@ -135,42 +108,76 @@
         "lineups": {
           "home_formation": "4-4-2",
           "away_formation": "4-2-3-1",
-          "home_players": [
-            "Orlando Mosquera",
-            "Mohammed Al Baqawi",
-            "Ziyad Al Sahafi",
-            "Omar Colley",
-            "Rayan Enad",
-            "Yago",
-            "Alfa Semedo",
-            "Hugo Moura",
-            "Al Hussain Boulahrech",
-            "Lázaro",
-            "Fashion Sakala"
-          ],
-          "away_players": [
-            "Bento",
-            "Nawaf Bu Washl",
-            "Mohamed Simakan",
-            "Abdulelah Al Amri",
-            "Awad Aman",
-            "Rakan Al Ghamdi",
-            "Samú",
-            "Ângelo",
-            "João Félix",
-            "Sadio Mané",
-            "Cristiano Ronaldo"
-          ],
+          "home_players": ["Orlando Mosquera", "Mohammed Al Baqawi", "Ziyad Al Sahafi", "Omar Colley", "Rayan Enad", "Yago", "Alfa Semedo", "Hugo Moura", "Al Hussain Boulahrech", "Lázaro", "Fashion Sakala"],
+          "away_players": ["Bento", "Nawaf Bu Washl", "Mohamed Simakan", "Abdulelah Al Amri", "Awad Aman", "Rakan Al Ghamdi", "Samú", "Ângelo", "João Félix", "Sadio Mané", "Cristiano Ronaldo"],
           "home_missing_players": [],
-          "away_missing_players": [
-            "Iñigo Martínez",
-            "Abdulelah Al Amri",
-            "Sultan Al Ghannam"
-          ]
+          "away_missing_players": ["Iñigo Martínez", "Abdulelah Al Amri", "Sultan Al Ghannam"]
         },
         "pregame_form": {
           "home": "DWLWD",
           "away": "WWWWW"
+        }
+      },
+      "pushed": true
+    },
+    {
+      "team1": "Crystal Palace",
+      "team1_logo": "https://img.singhs.com.np/team/9826.png",
+      "team2": "Sunderland",
+      "team2_logo": "https://img.singhs.com.np/team/8472.png",
+      "league_logo": "https://img.singhs.com.np/league/938221.png",
+      "league": "EFL Cup",
+      "start": "2026-12-17T04:30:00+09:00",
+      "league_id": 938221,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=crystalpalace",
+      "streaming_url": "https://cdn.singhs.com.np/crystalpalace.json",
+      "event_id": 6532339,
+      "football_data": {
+        "event": {
+          "match_id": 6532339,
+          "league": "EFL Cup",
+          "league_id": 938221,
+          "round": 1,
+          "tournament": "EFL Cup",
+          "kick_off_time_utc": "Wed, 16 Dec 2026 19:30:00 GMT",
+          "venue": "Selhurst Park",
+          "venue_city": "London",
+          "venue_country": "England",
+          "venue_lat": 51.398278578,
+          "venue_lng": -0.085503459,
+          "stadium_capacity": 25486,
+          "stadium_surface": "grass",
+          "referee": "Thomas Bramall",
+          "home_team": {
+            "name": "Crystal Palace",
+            "id": 9826
+          },
+          "away_team": {
+            "name": "Sunderland",
+            "id": 8472
+          },
+          "home_manager": "Thomas Frank",
+          "away_manager": "Régis Le Bris",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 3,
+          "draws": 3,
+          "awayWins": 4
+        },
+        "lineups": {
+          "home_formation": "3-4-2-1",
+          "away_formation": "3-4-2-1",
+          "home_players": ["Dean Henderson", "Chris Richards", "Axel Disasi", "Jaydee Canvot", "Óscar Mingueza", "Adam Wharton", "Daichi Kamada", "Ben Chilwell", "Darío Osorio", "Yéremi Pino", "Jean-Philippe Mateta"],
+          "away_players": ["Robin Roefs", "Nordi Mukiele", "Kevin Danso", "Luke O'Nien", "Trai Hume", "Jules Ahoka", "Chris Rigg", "Reinildo", "Nilson Angulo", "Chemsdine Talbi", "Wilson Isidor"],
+          "home_missing_players": ["Chadi Riad", "Tyrick Mitchell", "Ismaïla Sarr"],
+          "away_missing_players": ["Alan Browne", "Wilson Isidor", "Chemsdine Talbi", "Noah Sadiki", "Daniel Ballard", "Omar Alderete", "Enzo Le Fée", "Granit Xhaka", "Romaine Mundle"]
+        },
+        "pregame_form": {
+          "home": "LLDDW",
+          "away": "LLWLD"
         }
       }
     },
@@ -224,52 +231,17 @@
         "lineups": {
           "home_formation": "4-2-3-1",
           "away_formation": "4-2-3-1",
-          "home_players": [
-            "Alisson Becker",
-            "Joseph Gomez",
-            "Ronald Araujo",
-            "Jérémy Jacquet",
-            "Miloš Kerkez",
-            "Dominik Szoboszlai",
-            "Trey Nyoni",
-            "Víctor Muñoz",
-            "Florian Wirtz",
-            "Cody Gakpo",
-            "Alexander Isak"
-          ],
-          "away_players": [
-            "Djordje Petrović",
-            "Adam Smith",
-            "James Hill",
-            "António Silva",
-            "Adrien Truffert",
-            "Tyler Adams",
-            "Alex Scott",
-            "Rayan",
-            "Justin Kluivert",
-            "Marcus Tavernier",
-            "Evanilson"
-          ],
-          "home_missing_players": [
-            "Wataru Endo",
-            "Virgil van Dijk",
-            "Giovanni Leoni",
-            "Conor Bradley",
-            "Ryan Gravenberch",
-            "Hugo Ekitiké"
-          ],
-          "away_missing_players": [
-            "Alex Scott",
-            "Julián Araujo",
-            "Alex Tóth",
-            "Juanlu Sánchez"
-          ]
+          "home_players": ["Alisson Becker", "Joseph Gomez", "Ronald Araujo", "Jérémy Jacquet", "Miloš Kerkez", "Dominik Szoboszlai", "Trey Nyoni", "Víctor Muñoz", "Florian Wirtz", "Cody Gakpo", "Alexander Isak"],
+          "away_players": ["Djordje Petrović", "Adam Smith", "James Hill", "António Silva", "Adrien Truffert", "Tyler Adams", "Alex Scott", "Rayan", "Justin Kluivert", "Marcus Tavernier", "Evanilson"],
+          "home_missing_players": ["Wataru Endo", "Virgil van Dijk", "Giovanni Leoni", "Conor Bradley", "Ryan Gravenberch", "Hugo Ekitiké"],
+          "away_missing_players": ["Alex Scott", "Julián Araujo", "Alex Tóth", "Juanlu Sánchez"]
         },
         "pregame_form": {
           "home": "DWLLD",
           "away": "WDLLL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Napoli",
@@ -321,56 +293,22 @@
         "lineups": {
           "home_formation": "3-4-2-1",
           "away_formation": "4-3-3",
-          "home_players": [
-            "Vanja Milinković-Savić",
-            "Sam Beukema",
-            "Amir Rrahmani",
-            "Mathías Olivera",
-            "Giovanni Di Lorenzo",
-            "Scott McTominay",
-            "Billy Gilmour",
-            "Noa Lang",
-            "Giovane Nascimento",
-            "Kevin De Bruyne",
-            "Rasmus Højlund"
-          ],
-          "away_players": [
-            "David de Gea",
-            "Álex Jiménez",
-            "Radu Drăgușin",
-            "Luca Ranieri",
-            "João Mário",
-            "Cher Ndour",
-            "Christ Inao Oulaï",
-            "Marco Brescianini",
-            "Franco Mastantuono",
-            "Mateo Pellegrino",
-            "Arthur Atta"
-          ],
-          "home_missing_players": [
-            "Kevin De Bruyne",
-            "Sam Beukema",
-            "David Neres",
-            "Alex Meret",
-            "Alessandro Buongiorno",
-            "Antonio Vergara"
-          ],
-          "away_missing_players": [
-            "Marin Pongračić",
-            "Valde",
-            "Fabiano Parisi"
-          ]
+          "home_players": ["Vanja Milinković-Savić", "Sam Beukema", "Amir Rrahmani", "Mathías Olivera", "Giovanni Di Lorenzo", "Scott McTominay", "Billy Gilmour", "Noa Lang", "Giovane Nascimento", "Kevin De Bruyne", "Rasmus Højlund"],
+          "away_players": ["David de Gea", "Álex Jiménez", "Radu Drăgușin", "Luca Ranieri", "João Mário", "Cher Ndour", "Christ Inao Oulaï", "Marco Brescianini", "Franco Mastantuono", "Mateo Pellegrino", "Arthur Atta"],
+          "home_missing_players": ["Kevin De Bruyne", "Sam Beukema", "David Neres", "Alex Meret", "Alessandro Buongiorno", "Antonio Vergara"],
+          "away_missing_players": ["Marin Pongračić", "Valde", "Fabiano Parisi"]
         },
         "pregame_form": {
           "home": "DDLWD",
           "away": "DLLWL"
         }
-      }
+      },
+      "pushed": true
     },
     {
       "team1": "Arosa SC",
       "team1_logo": "https://images.fotmob.com/image_resources/logo/teamlogo/474525.png",
-      "team2": "Atletico",
+      "team2": "Atlético Madrid",
       "team2_logo": "https://img.singhs.com.np/team/9906.png",
       "league_logo": "https://img.singhs.com.np/league/1000005295.png",
       "league": "Copa del Rey",
@@ -416,18 +354,14 @@
           "home_players": [],
           "away_players": [],
           "home_missing_players": [],
-          "away_missing_players": [
-            "Julián Álvarez",
-            "Álex Baena",
-            "Alexander Sørloth",
-            "Ademola Lookman"
-          ]
+          "away_missing_players": ["Julián Álvarez", "Álex Baena", "Alexander Sørloth", "Ademola Lookman"]
         },
         "pregame_form": {
           "home": "DWWDL",
           "away": "WLLDD"
         }
-      }
+      },
+      "pushed": true
     }
   ]
 }
