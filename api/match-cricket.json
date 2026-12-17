@@ -41,20 +41,6 @@
       "streaming_url": "https://cdn.singhs.com.np/nepal.json",
       "event_id": "178360",
       "cricket_data": null
-    },
-    {
-      "team1": "South Africa A",
-      "team2": "England Lions",
-      "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776296/south-africa-a.jpg",
-      "team2_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776239/england-lions.jpg",
-      "league": "England Lions tour of South Africa, 2026",
-      "start": "2026-12-18T17:00:00+09:00",
-      "duration": 10,
-      "format": "Test",
-      "details_url": "https://home.getemoji.online/?yosintv=south-africa-a",
-      "streaming_url": "https://cdn.singhs.com.np/south-africa-a.json",
-      "event_id": "178151",
-      "cricket_data": null
     }
   ]
 }
