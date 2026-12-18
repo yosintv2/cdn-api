@@ -1,248 +1,52 @@
 {
   "matches": [
     {
-      "team1": "Real Ávila",
-      "team1_logo": "https://img.singhs.com.np/team/189689.png",
-      "team2": "Real Madrid",
-      "team2_logo": "https://img.singhs.com.np/team/8633.png",
-      "league_logo": "https://img.singhs.com.np/league/1000005295.png",
-      "league": "Copa del Rey",
-      "start": "2026-12-18T05:00:00+09:00",
-      "league_id": 1000005295,
+      "team1": "Bayern München",
+      "team1_logo": "https://img.singhs.com.np/team/9823.png",
+      "team2": "Werder Bremen",
+      "team2_logo": "https://img.singhs.com.np/team/8697.png",
+      "league_logo": "https://img.singhs.com.np/league/1000005083.png",
+      "league": "Bundesliga",
+      "round": "14",
+      "start": "2026-12-19T04:30:00+09:00",
+      "league_id": 1000005083,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=realmadrid",
-      "streaming_url": "https://cdn.singhs.com.np/realmadrid.json",
-      "event_id": 1000025098,
-      "football_data": {
-        "event": {
-          "match_id": 1000025098,
-          "league": "Copa del Rey",
-          "league_id": 138,
-          "round": 16,
-          "tournament": "Copa del Rey",
-          "kick_off_time_utc": "Thu, 17 Dec 2026 20:00:00 GMT",
-          "venue": "Estadio Municipal Adolfo Suárez",
-          "venue_city": "Ávila",
-          "venue_country": "Spain",
-          "venue_lat": 40.646241241,
-          "venue_lng": -4.701620042,
-          "stadium_capacity": 5500,
-          "stadium_surface": "grass",
-          "referee": "Manuel Jesús Orellana Cid",
-          "home_team": {
-            "name": "Real Ávila",
-            "id": 189689
-          },
-          "away_team": {
-            "name": "Real Madrid",
-            "id": 8633
-          },
-          "home_manager": null,
-          "away_manager": null,
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": null,
-        "lineups": {
-          "home_formation": null,
-          "away_formation": null,
-          "home_players": [],
-          "away_players": [],
-          "home_missing_players": [],
-          "away_missing_players": ["Dean Huijsen", "Raúl Asencio", "Rodrygo"]
-        },
-        "pregame_form": {
-          "home": "WLWWD",
-          "away": "LWDWW"
-        }
-      },
-      "pushed": true
+      "details_url": "https://home.getemoji.online/?yosintv=bayernmunchen",
+      "streaming_url": "https://cdn.singhs.com.np/bayernmunchen.json",
+      "event_id": 5881262,
+      "football_data": null
     },
     {
-      "team1": "Ajax",
-      "team1_logo": "https://img.singhs.com.np/team/8593.png",
-      "team2": "Getafe",
-      "team2_logo": "https://img.singhs.com.np/team/8305.png",
-      "league_logo": "https://img.singhs.com.np/league/943231.png",
-      "league": "Conference League",
-      "start": "2026-12-18T05:00:00+09:00",
-      "league_id": 943231,
+      "team1": "Lecce",
+      "team1_logo": "https://img.singhs.com.np/team/9888.png",
+      "team2": "Inter",
+      "team2_logo": "https://img.singhs.com.np/team/8636.png",
+      "league_logo": "https://img.singhs.com.np/league/55.png",
+      "league": "Serie A",
+      "round": "16",
+      "start": "2026-12-19T04:45:00+09:00",
+      "league_id": 55,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=ajax",
-      "streaming_url": "https://cdn.singhs.com.np/ajax.json",
-      "event_id": 6112394,
-      "football_data": {
-        "event": {
-          "match_id": 6112394,
-          "league": "Conference League",
-          "league_id": 943231,
-          "round": 6,
-          "tournament": "Conference League",
-          "kick_off_time_utc": "Thu, 17 Dec 2026 20:00:00 GMT",
-          "venue": "Johan Cruijff ArenA",
-          "venue_city": "Amsterdam",
-          "venue_country": "Netherlands",
-          "venue_lat": 52.314303269,
-          "venue_lng": 4.941959381,
-          "stadium_capacity": 55885,
-          "stadium_surface": "grass",
-          "referee": "Antoni Bandić",
-          "home_team": {
-            "name": "Ajax",
-            "id": 8593
-          },
-          "away_team": {
-            "name": "Getafe",
-            "id": 8305
-          },
-          "home_manager": "Míchel",
-          "away_manager": "José Bordalás",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 1,
-          "draws": 0,
-          "awayWins": 1
-        },
-        "lineups": {
-          "home_formation": "4-3-3",
-          "away_formation": "4-1-4-1",
-          "home_players": ["Maarten Paes", "Anton Gaaei", "Aaron Bouwman", "Youri Baas", "Lucas Rosa", "Davy Klaassen", "Sofyan Amrabat", "Julian Brandt", "Rayane Bounida", "Tolu Arokodare", "Oscar Gloukh"],
-          "away_players": ["David Soria", "Andrés García", "Nemanja Gudelj", "Zaid Abner Romero", "Johan Mojica", "Francho Serrano", "Iván Azón", "Ramón Terrats", "Mario Martín", "Martín Satriano", "Enes Ünal"],
-          "home_missing_players": ["Rayane Bounida", "Marc ter Stegen", "Daley Blind", "Owen Wijndal", "Jorthy Mokio", "Kasper Dolberg", "Marcos Leonardo"],
-          "away_missing_players": ["Ramón Terrats", "Orel Mangala", "Kiko", "Djené", "Daniel Carvajal", "Christantus Uche", "Juanmi"]
-        },
-        "pregame_form": {
-          "home": "DWWLW",
-          "away": "DLLWL"
-        }
-      },
-      "pushed": true
+      "details_url": "https://home.getemoji.online/?yosintv=inter",
+      "streaming_url": "https://cdn.singhs.com.np/inter.json",
+      "event_id": 5749796,
+      "football_data": null
     },
     {
-      "team1": "Fleetwood Town",
-      "team1_logo": "https://images.fotmob.com/image_resources/logo/teamlogo/45723.png",
-      "team2": "Everton",
-      "team2_logo": "https://img.singhs.com.np/team/8668.png",
-      "league_logo": "https://img.singhs.com.np/league/938221.png",
-      "league": "EFL Cup",
-      "start": "2026-12-18T05:00:00+09:00",
-      "league_id": 938221,
+      "team1": "Brentford",
+      "team1_logo": "https://img.singhs.com.np/team/9937.png",
+      "team2": "Newcastle",
+      "team2_logo": "https://img.singhs.com.np/team/10261.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "round": "16",
+      "start": "2026-12-19T21:30:00+09:00",
+      "league_id": 47,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=fleetwoodtown",
-      "streaming_url": "https://cdn.singhs.com.np/fleetwoodtown.json",
-      "event_id": 6532337,
-      "football_data": {
-        "event": {
-          "match_id": 6532337,
-          "league": "EFL Cup",
-          "league_id": 938221,
-          "round": 1,
-          "tournament": "EFL Cup",
-          "kick_off_time_utc": "Thu, 17 Dec 2026 20:00:00 GMT",
-          "venue": "Highbury Stadium",
-          "venue_city": "Fleetwood, Lancashire",
-          "venue_country": "England",
-          "venue_lat": 53.91649748,
-          "venue_lng": -3.024721742,
-          "stadium_capacity": 5327,
-          "stadium_surface": "grass",
-          "referee": "Ruebyn Ricardo",
-          "home_team": {
-            "name": "Fleetwood Town",
-            "id": 45723
-          },
-          "away_team": {
-            "name": "Everton",
-            "id": 8668
-          },
-          "home_manager": "Matt Lawlor",
-          "away_manager": "David Moyes",
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 0,
-          "draws": 0,
-          "awayWins": 2
-        },
-        "lineups": {
-          "home_formation": "5-3-2",
-          "away_formation": "4-2-3-1",
-          "home_players": ["Jay Lynch", "Shaun Rooney", "Rhys Bennett", "Conor Haughey", "Lewis McCann", "Jake Batty", "Crispin McLean", "Adam Murphy", "Andy Cannon", "Ched Evans", "Aaron Loupalo-Bi"],
-          "away_players": ["Jordan Pickford", "Merlin Röhl", "James Tarkowski", "Jarrad Branthwaite", "Vitaliy Mykolenko", "Hayden Hackney", "James Garner", "Tyler Dibling", "Kiernan Dewsbury-Hall", "Jack Grealish", "Thierno Barry"],
-          "home_missing_players": ["Finley Potter", "Kane Thompson-Sommers", "Will Johnson"],
-          "away_missing_players": ["Christian Nørgaard"]
-        },
-        "pregame_form": {
-          "home": "LWDWW",
-          "away": "LDLDL"
-        }
-      },
-      "pushed": true
-    },
-    {
-      "team1": "Benfica",
-      "team1_logo": "https://img.singhs.com.np/team/9772.png",
-      "team2": "Tondela",
-      "team2_logo": "https://img.singhs.com.np/team/188163.png",
-      "league_logo": "https://img.singhs.com.np/league/186.png",
-      "league": "Taca de Portugal",
-      "start": "2026-12-18T05:45:00+09:00",
-      "league_id": 186,
-      "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=benfica",
-      "streaming_url": "https://cdn.singhs.com.np/benfica.json",
-      "event_id": 6739515,
-      "football_data": {
-        "event": {
-          "match_id": 6739515,
-          "league": "Taca de Portugal",
-          "league_id": 186,
-          "round": 5,
-          "tournament": "Taca de Portugal",
-          "kick_off_time_utc": "Thu, 17 Dec 2026 20:45:00 GMT",
-          "venue": "Estádio do Sport Lisboa e Benfica (da Luz)",
-          "venue_city": "Lisboa",
-          "venue_country": "Portugal",
-          "venue_lat": 38.75264836,
-          "venue_lng": -9.184699059,
-          "stadium_capacity": 68100,
-          "stadium_surface": "grass",
-          "referee": null,
-          "home_team": {
-            "name": "Benfica",
-            "id": 9772
-          },
-          "away_team": {
-            "name": "Tondela",
-            "id": 188163
-          },
-          "home_manager": null,
-          "away_manager": null,
-          "gender": "male",
-          "coverage_level": "lower"
-        },
-        "h2h": {
-          "homeWins": 14,
-          "draws": 2,
-          "awayWins": 1
-        },
-        "lineups": {
-          "home_formation": null,
-          "away_formation": null,
-          "home_players": [],
-          "away_players": [],
-          "home_missing_players": ["Jhon Durán", "Leandro Barreiro"],
-          "away_missing_players": []
-        },
-        "pregame_form": {
-          "home": "LWWWW",
-          "away": "WWDDL"
-        }
-      },
-      "pushed": true
+      "details_url": "https://home.getemoji.online/?yosintv=newcastle",
+      "streaming_url": "https://cdn.singhs.com.np/newcastle.json",
+      "event_id": 5795567,
+      "football_data": null
     }
   ]
 }
