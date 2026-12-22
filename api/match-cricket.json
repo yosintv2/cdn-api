@@ -1,20 +1,6 @@
 {
   "matches": [
     {
-      "team1": "Sydney Sixers",
-      "team2": "Melbourne Renegades",
-      "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c824989/sydney-sixers.jpg",
-      "team2_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c824985/melbourne-renegades.jpg",
-      "league": "Big Bash League 2026-27",
-      "start": "2026-12-22T17:15:00+09:00",
-      "duration": 5,
-      "format": "T20",
-      "details_url": "https://new.yosintv.me/match/167490",
-      "streaming_url": "https://cdn.singhs.com.np/sydney-sixers.json",
-      "event_id": "167490",
-      "cricket_data": null
-    },
-    {
       "team1": "India",
       "team2": "Sri Lanka",
       "team1_logo": "https://static.cricbuzz.com/a/img/v1/0x0/i1/c776162/india.jpg",
@@ -23,7 +9,7 @@
       "start": "2026-12-22T22:30:00+09:00",
       "duration": 5,
       "format": "T20",
-      "details_url": "https://new.yosintv.me/match/151646",
+      "details_url": "https://home.getemoji.online/?yosintv=india",
       "streaming_url": "https://cdn.singhs.com.np/india.json",
       "event_id": "151646",
       "cricket_data": null
