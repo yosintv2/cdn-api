@@ -1,20 +1,6 @@
 {
   "matches": [
     {
-      "team1": "South Africa Women",
-      "team2": "India Women",
-      "team1_logo": "https://aimages.willow.tv/teamLogos/southafricawomen.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/indiawomen.png",
-      "league": "India Women tour of South Africa, 2026",
-      "start": "2026-12-22T21:00:00+09:00",
-      "duration": 8,
-      "format": "ODI",
-      "details_url": "https://home.getemoji.online/?yosintv=south-africa-women",
-      "streaming_url": "https://cdn.singhs.com.np/south-africa-women.json",
-      "event_id": "169761",
-      "cricket_data": null
-    },
-    {
       "team1": "India",
       "team2": "Sri Lanka",
       "team1_logo": "https://aimages.willow.tv/teamLogos/india.png",
@@ -26,6 +12,20 @@
       "details_url": "https://home.getemoji.online/?yosintv=india",
       "streaming_url": "https://cdn.singhs.com.np/india.json",
       "event_id": "151646",
+      "cricket_data": null
+    },
+    {
+      "team1": "Adelaide Strikers",
+      "team2": "Sydney Thunder",
+      "team1_logo": "https://aimages.willow.tv/teamLogos/adelaidestrikers.png",
+      "team2_logo": "https://aimages.willow.tv/teamLogos/sydneythunder.png",
+      "league": "Big Bash League 2026-27",
+      "start": "2026-12-23T17:15:00+09:00",
+      "duration": 5,
+      "format": "T20",
+      "details_url": "https://home.getemoji.online/?yosintv=adelaidestrikers",
+      "streaming_url": "https://cdn.singhs.com.np/adelaidestrikers.json",
+      "event_id": "167491",
       "cricket_data": null
     }
   ]
