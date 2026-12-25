@@ -6,12 +6,26 @@
       "team1_logo": "https://aimages.willow.tv/teamLogos/australia.png",
       "team2_logo": "https://aimages.willow.tv/teamLogos/newzealand.png",
       "league": "New Zealand tour of Australia, 2026-27",
-      "start": "2026-12-25T08:30:00+09:00",
+      "start": "2026-12-26T08:30:00+09:00",
       "duration": 10,
       "format": "Test",
       "details_url": "https://home.getemoji.online/?yosintv=australia",
       "streaming_url": "https://cdn.singhs.com.np/australia.json",
       "event_id": "151239",
+      "cricket_data": null
+    },
+    {
+      "team1": "Sydney Sixers",
+      "team2": "Brisbane Heat",
+      "team1_logo": "https://aimages.willow.tv/teamLogos/sydneysixers.png",
+      "team2_logo": "https://aimages.willow.tv/teamLogos/brisbaneheat.png",
+      "league": "Big Bash League 2026-27",
+      "start": "2026-12-26T16:05:00+09:00",
+      "duration": 5,
+      "format": "T20",
+      "details_url": "https://home.getemoji.online/?yosintv=sydneysixers",
+      "streaming_url": "https://cdn.singhs.com.np/sydneysixers.json",
+      "event_id": "167511",
       "cricket_data": null
     },
     {
@@ -26,6 +40,20 @@
       "details_url": "https://home.getemoji.online/?yosintv=southafrica",
       "streaming_url": "https://cdn.singhs.com.np/southafrica.json",
       "event_id": "148041",
+      "cricket_data": null
+    },
+    {
+      "team1": "Perth Scorchers",
+      "team2": "Melbourne Stars",
+      "team1_logo": "https://aimages.willow.tv/teamLogos/perthscorchers.png",
+      "team2_logo": "https://aimages.willow.tv/teamLogos/melbournestars.png",
+      "league": "Big Bash League 2026-27",
+      "start": "2026-12-26T19:15:00+09:00",
+      "duration": 5,
+      "format": "T20",
+      "details_url": "https://home.getemoji.online/?yosintv=perthscorchers",
+      "streaming_url": "https://cdn.singhs.com.np/perthscorchers.json",
+      "event_id": "167520",
       "cricket_data": null
     }
   ]
