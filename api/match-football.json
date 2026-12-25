@@ -1,19 +1,3782 @@
 {
   "matches": [
     {
-      "team1": "Al Ahli",
-      "team1_logo": "https://img.singhs.com.np/team/2530.png",
-      "team2": "Al-Nassr",
-      "team2_logo": "https://img.singhs.com.np/team/101918.png",
-      "league_logo": "https://img.singhs.com.np/league/1000003391.png",
-      "league": "Super Cup",
-      "round": "final",
-      "start": "2026-12-24T01:00:00+09:00",
-      "league_id": 1000003391,
+      "team1": "Aston Villa",
+      "team1_logo": "https://img.singhs.com.np/team/10252.png",
+      "team2": "Leeds United",
+      "team2_logo": "https://img.singhs.com.np/team/8463.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "round": "17",
+      "start": "2026-12-26T21:30:00+09:00",
+      "league_id": 47,
       "duration": 2.2,
-      "details_url": "https://home.getemoji.online/?yosintv=alnassr",
-      "streaming_url": "https://cdn.singhs.com.np/alnassr.json",
-      "event_id": 6911958,
+      "details_url": "https://home.getemoji.online/?yosintv=astonvilla",
+      "streaming_url": "https://cdn.singhs.com.np/astonvilla.json",
+      "event_id": 5795575,
+      "football_data": null
+    },
+    {
+      "team1": "Tottenham",
+      "team1_logo": "https://img.singhs.com.np/team/8586.png",
+      "team2": "AFC Bournemouth",
+      "team2_logo": "https://img.singhs.com.np/team/8678.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "round": "17",
+      "start": "2026-12-27T00:00:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=tottenham",
+      "streaming_url": "https://cdn.singhs.com.np/tottenham.json",
+      "event_id": 5795584,
+      "football_data": null
+    },
+    {
+      "team1": "Wolves",
+      "team1_logo": "https://img.singhs.com.np/team/8602.png",
+      "team2": "Swansea City",
+      "team2_logo": "https://img.singhs.com.np/team/10003.png",
+      "league_logo": "https://img.singhs.com.np/league/1000001801.png",
+      "league": "Championship",
+      "round": "23",
+      "start": "2026-12-27T00:00:00+09:00",
+      "league_id": 1000001801,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=wolves",
+      "streaming_url": "https://cdn.singhs.com.np/wolves.json",
+      "event_id": 5837029,
+      "football_data": null
+    },
+    {
+      "team1": "Hull City",
+      "team1_logo": "https://img.singhs.com.np/team/8667.png",
+      "team2": "Liverpool",
+      "team2_logo": "https://img.singhs.com.np/team/8650.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "round": "17",
+      "start": "2026-12-27T02:30:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=liverpool",
+      "streaming_url": "https://cdn.singhs.com.np/liverpool.json",
+      "event_id": 5795580,
+      "football_data": null
+    },
+    {
+      "team1": "Newcastle",
+      "team1_logo": "https://img.singhs.com.np/team/10261.png",
+      "team2": "Man City",
+      "team2_logo": "https://img.singhs.com.np/team/8456.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "round": "17",
+      "start": "2026-12-27T05:00:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=newcastle",
+      "streaming_url": "https://cdn.singhs.com.np/newcastle.json",
+      "event_id": 5795583,
+      "football_data": {
+        "general": {
+          "matchId": "5795583",
+          "matchName": "Newcastle United-vs-Manchester City_Sat, Dec 26, 2026, 20:00 UTC",
+          "matchRound": "17",
+          "teamColors": {
+            "darkMode": {
+              "home": "#ffffff",
+              "away": "#76b4e5"
+            },
+            "lightMode": {
+              "home": "#141413",
+              "away": "#69A8D8"
+            },
+            "fontDarkMode": {
+              "home": "rgba(29, 29, 29, 1.0)",
+              "away": "rgba(29, 29, 29, 1.0)"
+            },
+            "fontLightMode": {
+              "home": "rgba(255, 255, 255, 1.0)",
+              "away": "rgba(255, 255, 255, 1.0)"
+            }
+          },
+          "leagueId": 47,
+          "leagueName": "Premier League",
+          "leagueRoundName": "17",
+          "parentLeagueId": 47,
+          "countryCode": "ENG",
+          "homeTeamIsNationalTeam": false,
+          "awayTeamIsNationalTeam": false,
+          "homeTeam": {
+            "name": "Newcastle United",
+            "id": 10261
+          },
+          "awayTeam": {
+            "name": "Manchester City",
+            "id": 8456
+          },
+          "coverageLevel": "lower",
+          "matchTimeUTC": "Sat, Dec 26, 2026, 20:00 UTC",
+          "matchTimeUTCDate": "2026-12-26T20:00:00.000Z",
+          "started": false,
+          "finished": false,
+          "gender": "male",
+          "hasFotMobRanks": false
+        },
+        "header": {
+          "teams": [
+            {
+              "name": "Newcastle United",
+              "id": 10261,
+              "score": 0,
+              "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10261_small.png",
+              "pageUrl": "/teams/10261/overview/newcastle-united",
+              "isNationalTeam": false
+            },
+            {
+              "name": "Manchester City",
+              "id": 8456,
+              "score": 0,
+              "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8456_small.png",
+              "pageUrl": "/teams/8456/overview/manchester-city",
+              "isNationalTeam": false
+            }
+          ],
+          "status": {
+            "utcTime": "2026-12-26T20:00:00.000Z",
+            "timezone": "UTC",
+            "numberOfHomeRedCards": 0,
+            "numberOfAwayRedCards": 0,
+            "halfs": {},
+            "started": false,
+            "cancelled": false,
+            "finished": false
+          },
+          "events": null
+        },
+        "nav": ["matchfacts", "lineup", "table", "head to head"],
+        "ongoing": false,
+        "hasPendingVAR": false,
+        "content": {
+          "matchFacts": {
+            "matchId": 5795583,
+            "highlights": null,
+            "playerOfTheMatch": {},
+            "events": {
+              "ongoing": true,
+              "events": [],
+              "eventTypes": ["Injuries", "InternationalDuty"],
+              "penaltyShootoutEvents": null
+            },
+            "infoBox": {
+              "legInfo": null,
+              "Match Date": {
+                "utcTime": "2026-12-26T20:00:00.000Z",
+                "timezone": "UTC",
+                "isDateCorrect": true
+              },
+              "Tournament": {
+                "id": 47,
+                "parentLeagueId": 47,
+                "link": "/leagues/47/overview/premier-league",
+                "leagueName": "Premier League",
+                "roundName": "17",
+                "round": "17"
+              },
+              "Stadium": {
+                "name": "St. James' Park",
+                "city": "Newcastle upon Tyne",
+                "country": "England",
+                "lat": 54.975540166,
+                "long": -1.621620655,
+                "capacity": 52719,
+                "surface": "grass"
+              },
+              "Referee": {
+                "imgUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/eng.png",
+                "text": "Stuart Attwell",
+                "countryCode": "ENG",
+                "country": "England",
+                "id": 1001075752,
+                "leagueId": 47,
+                "leagueName": "Premier League",
+                "stats": [
+                  {
+                    "type": "matches",
+                    "value": 43,
+                    "valueType": "total"
+                  },
+                  {
+                    "type": "yellowCards",
+                    "value": 4.72,
+                    "valueType": "perMatch",
+                    "average": 3.89,
+                    "total": 203,
+                    "averageType": "above",
+                    "fillPercentage": 96.88,
+                    "averagePercentage": 50
+                  },
+                  {
+                    "type": "redCards",
+                    "value": 3,
+                    "valueType": "total"
+                  },
+                  {
+                    "type": "unknown",
+                    "value": 4,
+                    "valueType": "total"
+                  },
+                  {
+                    "type": "penalties",
+                    "value": 11,
+                    "valueType": "total"
+                  },
+                  {
+                    "type": "fouls",
+                    "value": 22.49,
+                    "valueType": "perMatch",
+                    "average": 22.03,
+                    "total": 967,
+                    "averageType": "average",
+                    "fillPercentage": 61.31,
+                    "averagePercentage": 50
+                  }
+                ]
+              },
+              "Attendance": null
+            },
+            "teamForm": [
+              [
+                {
+                  "result": 1,
+                  "resultString": "W",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10204.png",
+                  "linkToMatch": "/matches/brighton-hove-albion-vs-newcastle-united/3gos5a#5795526",
+                  "date": {
+                    "utcTime": "2026-11-29T14:05:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/10204/overview/brighton-hove-albion",
+                  "tooltipText": {
+                    "utcTime": "2026-11-29T14:05:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Brighton & Hove Albion",
+                    "homeTeamId": 10204,
+                    "homeScore": "0",
+                    "awayTeam": "Newcastle United",
+                    "awayTeamId": 10261,
+                    "awayScore": "1"
+                  },
+                  "score": "0 - 1",
+                  "home": {
+                    "id": "10204",
+                    "name": "Brighton & Hove Albion",
+                    "isOurTeam": false
+                  },
+                  "away": {
+                    "id": "10261",
+                    "name": "Newcastle United",
+                    "isOurTeam": true
+                  }
+                },
+                {
+                  "result": 1,
+                  "resultString": "W",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
+                  "linkToMatch": "/matches/manchester-united-vs-newcastle-united/3hddo2#5795543",
+                  "date": {
+                    "utcTime": "2026-12-02T20:15:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/10260/overview/manchester-united",
+                  "tooltipText": {
+                    "utcTime": "2026-12-02T20:15:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Newcastle United",
+                    "homeTeamId": 10261,
+                    "homeScore": "2",
+                    "awayTeam": "Manchester United",
+                    "awayTeamId": 10260,
+                    "awayScore": "1"
+                  },
+                  "score": "2 - 1",
+                  "home": {
+                    "id": "10261",
+                    "name": "Newcastle United",
+                    "isOurTeam": true
+                  },
+                  "away": {
+                    "id": "10260",
+                    "name": "Manchester United",
+                    "isOurTeam": false
+                  }
+                },
+                {
+                  "result": -1,
+                  "resultString": "L",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8472.png",
+                  "linkToMatch": "/matches/sunderland-vs-newcastle-united/2wh5lv#5795552",
+                  "date": {
+                    "utcTime": "2026-12-06T14:00:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/8472/overview/sunderland",
+                  "tooltipText": {
+                    "utcTime": "2026-12-06T14:00:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Newcastle United",
+                    "homeTeamId": 10261,
+                    "homeScore": "0",
+                    "awayTeam": "Sunderland",
+                    "awayTeamId": 8472,
+                    "awayScore": "1"
+                  },
+                  "score": "0 - 1",
+                  "home": {
+                    "id": "10261",
+                    "name": "Newcastle United",
+                    "isOurTeam": true
+                  },
+                  "away": {
+                    "id": "8472",
+                    "name": "Sunderland",
+                    "isOurTeam": false
+                  }
+                },
+                {
+                  "result": 1,
+                  "resultString": "W",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9902.png",
+                  "linkToMatch": "/matches/ipswich-town-vs-newcastle-united/3d1a38#5795561",
+                  "date": {
+                    "utcTime": "2026-12-12T15:00:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/9902/overview/ipswich-town",
+                  "tooltipText": {
+                    "utcTime": "2026-12-12T15:00:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Ipswich Town",
+                    "homeTeamId": 9902,
+                    "homeScore": "0",
+                    "awayTeam": "Newcastle United",
+                    "awayTeamId": 10261,
+                    "awayScore": "3"
+                  },
+                  "score": "0 - 3",
+                  "home": {
+                    "id": "9902",
+                    "name": "Ipswich Town",
+                    "isOurTeam": false
+                  },
+                  "away": {
+                    "id": "10261",
+                    "name": "Newcastle United",
+                    "isOurTeam": true
+                  }
+                },
+                {
+                  "result": 1,
+                  "resultString": "W",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
+                  "linkToMatch": "/matches/brentford-vs-newcastle-united/3dgf4m#5795567",
+                  "date": {
+                    "utcTime": "2026-12-19T12:30:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/9937/overview/brentford",
+                  "tooltipText": {
+                    "utcTime": "2026-12-19T12:30:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Brentford",
+                    "homeTeamId": 9937,
+                    "homeScore": "1",
+                    "awayTeam": "Newcastle United",
+                    "awayTeamId": 10261,
+                    "awayScore": "4"
+                  },
+                  "score": "1 - 4",
+                  "home": {
+                    "id": "9937",
+                    "name": "Brentford",
+                    "isOurTeam": false
+                  },
+                  "away": {
+                    "id": "10261",
+                    "name": "Newcastle United",
+                    "isOurTeam": true
+                  }
+                }
+              ],
+              [
+                {
+                  "result": 0,
+                  "resultString": "D",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/9937.png",
+                  "linkToMatch": "/matches/manchester-city-vs-brentford/2spwom#5795547",
+                  "date": {
+                    "utcTime": "2026-12-05T20:00:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/9937/overview/brentford",
+                  "tooltipText": {
+                    "utcTime": "2026-12-05T20:00:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Brentford",
+                    "homeTeamId": 9937,
+                    "homeScore": "1",
+                    "awayTeam": "Manchester City",
+                    "awayTeamId": 8456,
+                    "awayScore": "1"
+                  },
+                  "score": "1 - 1",
+                  "home": {
+                    "id": "9937",
+                    "name": "Brentford",
+                    "isOurTeam": false
+                  },
+                  "away": {
+                    "id": "8456",
+                    "name": "Manchester City",
+                    "isOurTeam": true
+                  }
+                },
+                {
+                  "result": -1,
+                  "resultString": "L",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8634.png",
+                  "linkToMatch": "/matches/manchester-city-vs-barcelona/2eydul#6106262",
+                  "date": {
+                    "utcTime": "2026-12-08T20:00:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/8634/overview/barcelona",
+                  "tooltipText": {
+                    "utcTime": "2026-12-08T20:00:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Barcelona",
+                    "homeTeamId": 8634,
+                    "homeScore": "2",
+                    "awayTeam": "Manchester City",
+                    "awayTeamId": 8456,
+                    "awayScore": "1"
+                  },
+                  "score": "2 - 1",
+                  "home": {
+                    "id": "8634",
+                    "name": "Barcelona",
+                    "isOurTeam": false
+                  },
+                  "away": {
+                    "id": "8456",
+                    "name": "Manchester City",
+                    "isOurTeam": true
+                  }
+                },
+                {
+                  "result": 0,
+                  "resultString": "D",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8455.png",
+                  "linkToMatch": "/matches/chelsea-vs-manchester-city/2d55kw#5795563",
+                  "date": {
+                    "utcTime": "2026-12-12T17:30:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/8455/overview/chelsea",
+                  "tooltipText": {
+                    "utcTime": "2026-12-12T17:30:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Manchester City",
+                    "homeTeamId": 8456,
+                    "homeScore": "3",
+                    "awayTeam": "Chelsea",
+                    "awayTeamId": 8455,
+                    "awayScore": "3"
+                  },
+                  "score": "3 - 3",
+                  "home": {
+                    "id": "8456",
+                    "name": "Manchester City",
+                    "isOurTeam": true
+                  },
+                  "away": {
+                    "id": "8455",
+                    "name": "Chelsea",
+                    "isOurTeam": false
+                  }
+                },
+                {
+                  "result": 1,
+                  "resultString": "W",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8484.png",
+                  "linkToMatch": "/matches/manchester-city-vs-bradford-city/2dfoci#6532338",
+                  "date": {
+                    "utcTime": "2026-12-15T20:00:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/8484/overview/bradford-city",
+                  "tooltipText": {
+                    "utcTime": "2026-12-15T20:00:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Manchester City",
+                    "homeTeamId": 8456,
+                    "homeScore": "5",
+                    "awayTeam": "Bradford City",
+                    "awayTeamId": 8484,
+                    "awayScore": "0"
+                  },
+                  "score": "5 - 0",
+                  "home": {
+                    "id": "8456",
+                    "name": "Manchester City",
+                    "isOurTeam": true
+                  },
+                  "away": {
+                    "id": "8484",
+                    "name": "Bradford City",
+                    "isOurTeam": false
+                  }
+                },
+                {
+                  "result": 1,
+                  "resultString": "W",
+                  "imageUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8667.png",
+                  "linkToMatch": "/matches/manchester-city-vs-hull-city/2fahgx#5795572",
+                  "date": {
+                    "utcTime": "2026-12-19T15:00:00.000Z",
+                    "timezone": "UTC"
+                  },
+                  "teamPageUrl": "/teams/8667/overview/hull-city",
+                  "tooltipText": {
+                    "utcTime": "2026-12-19T15:00:00.000Z",
+                    "timezone": "UTC",
+                    "homeTeam": "Manchester City",
+                    "homeTeamId": 8456,
+                    "homeScore": "2",
+                    "awayTeam": "Hull City",
+                    "awayTeamId": 8667,
+                    "awayScore": "1"
+                  },
+                  "score": "2 - 1",
+                  "home": {
+                    "id": "8456",
+                    "name": "Manchester City",
+                    "isOurTeam": true
+                  },
+                  "away": {
+                    "id": "8667",
+                    "name": "Hull City",
+                    "isOurTeam": false
+                  }
+                }
+              ]
+            ],
+            "poll": {
+              "oddspoll": {
+                "PollName": "oddspoll-match-5795583",
+                "MatchId": 5795583,
+                "HomeTeamId": 10261,
+                "AwayTeamId": 8456,
+                "HomeTeam": "Newcastle",
+                "AwayTeam": "Man City",
+                "Facts": [
+                  {
+                    "OddsType": "1x2",
+                    "DefaultLabel": "Who will win?",
+                    "TextLabelId": "who_will_win",
+                    "DefaultTemplate": "{0} have won the previous {2} matches against {1}.",
+                    "TextTemplateId": "h2h_winstreak",
+                    "StatValues": ["away_team", "home_team", "4"],
+                    "DefaultLabels": ["1", "x", "2"],
+                    "LabelTemplates": ["label_1", "label_x", "label_2"],
+                    "Icon": "poll_teams",
+                    "defaultText": "Manchester City have won the previous 4 matches against Newcastle United."
+                  },
+                  {
+                    "OddsType": "bts",
+                    "DefaultLabel": "Will both teams score?",
+                    "TextLabelId": "both_score",
+                    "DefaultTemplate": "{0} have scored in their last {1} away matches.",
+                    "TextTemplateId": "goalstreak_team_away",
+                    "StatValues": ["away_team", "5"],
+                    "DefaultLabels": ["yes", "no"],
+                    "LabelTemplates": ["label_yes", "label_no"],
+                    "Icon": "poll_goal",
+                    "defaultText": "Manchester City have scored in their last 5 away matches."
+                  },
+                  {
+                    "OddsType": "ou",
+                    "DefaultLabel": "Will there be more than 2.5 goals?",
+                    "TextLabelId": "over_under",
+                    "DefaultTemplate": "{0} have scored {1} goals in their last {2} matches.",
+                    "TextTemplateId": "goals_team",
+                    "StatValues": ["away_team", "10", "3"],
+                    "DefaultLabels": ["yes", "no"],
+                    "LabelTemplates": ["label_yes", "label_no"],
+                    "Icon": "poll_goal",
+                    "defaultText": "Manchester City have scored 10 goals in their last 3 matches."
+                  },
+                  {
+                    "OddsType": "dc",
+                    "DefaultLabel": "Double chance",
+                    "TextLabelId": "double_chance",
+                    "DefaultTemplate": "{0} haven't drawn in their last {1} matches.",
+                    "TextTemplateId": "draw_streak_team",
+                    "StatValues": ["home_team", "5"],
+                    "DefaultLabels": ["1x", "12", "x2"],
+                    "LabelTemplates": ["label_1x", "label_12", "label_x2"],
+                    "Icon": "poll_teams",
+                    "defaultText": "Newcastle United haven't drawn in their last 5 matches."
+                  }
+                ]
+              },
+              "renderToTop": true
+            },
+            "topPlayers": {
+              "homeTopPlayers": [],
+              "awayTopPlayers": []
+            },
+            "insights": [
+              {
+                "type": "team",
+                "playerId": null,
+                "teamId": 10261,
+                "priority": 1338,
+                "defaultText": "Have scored {0} goals in their last {1} matches",
+                "localizedTextId": "insights_goals_team",
+                "statValues": [
+                  {
+                    "value": 10,
+                    "name": null,
+                    "type": "integer"
+                  },
+                  {
+                    "value": 5,
+                    "name": null,
+                    "type": "integer"
+                  }
+                ],
+                "text": "Have scored 10 goals in their last 5 matches",
+                "color": "#141413"
+              },
+              {
+                "type": "player",
+                "playerId": 521148,
+                "teamId": 10261,
+                "priority": 1,
+                "defaultText": "{0} has created the most big chances for {1} ({2})",
+                "localizedTextId": "insights_player_most_chances_for_team",
+                "statValues": [
+                  {
+                    "value": 521148,
+                    "name": "Jacob Murphy",
+                    "type": "player"
+                  },
+                  {
+                    "value": 10261,
+                    "name": "Newcastle United",
+                    "type": "team"
+                  },
+                  {
+                    "value": 5,
+                    "name": null,
+                    "type": "integer"
+                  }
+                ],
+                "text": "Jacob Murphy has created the most big chances for Newcastle United (5)",
+                "color": "#141413"
+              },
+              {
+                "type": "player",
+                "playerId": 760359,
+                "teamId": 10261,
+                "priority": 1,
+                "defaultText": "{0} has the most shots on target per match for {1} ({2})",
+                "localizedTextId": "insights_player_most_shots_on_target_for_team",
+                "statValues": [
+                  {
+                    "value": 760359,
+                    "name": "Harvey Barnes",
+                    "type": "player"
+                  },
+                  {
+                    "value": 10261,
+                    "name": "Newcastle United",
+                    "type": "team"
+                  },
+                  {
+                    "value": 1.1,
+                    "name": null,
+                    "type": "double"
+                  }
+                ],
+                "text": "Harvey Barnes has the most shots on target per match for Newcastle United (1.1)",
+                "color": "#141413"
+              },
+              {
+                "type": "team",
+                "playerId": null,
+                "teamId": 8456,
+                "priority": 1338,
+                "defaultText": "Have scored {0} goals in their last {1} matches",
+                "localizedTextId": "insights_goals_team",
+                "statValues": [
+                  {
+                    "value": 12,
+                    "name": null,
+                    "type": "integer"
+                  },
+                  {
+                    "value": 5,
+                    "name": null,
+                    "type": "integer"
+                  }
+                ],
+                "text": "Have scored 12 goals in their last 5 matches",
+                "color": "#69A8D8"
+              },
+              {
+                "type": "team",
+                "playerId": null,
+                "teamId": 8456,
+                "priority": 8,
+                "defaultText": "{0} have won the previous {2} matches against {1}.",
+                "localizedTextId": "h2h_winstreak",
+                "statValues": [
+                  {
+                    "value": 8456,
+                    "name": "Manchester City",
+                    "type": "team"
+                  },
+                  {
+                    "value": 10261,
+                    "name": "Newcastle United",
+                    "type": "team"
+                  },
+                  {
+                    "value": 4,
+                    "name": null,
+                    "type": "integer"
+                  }
+                ],
+                "text": "Manchester City have won the previous 4 matches against Newcastle United.",
+                "color": "#69A8D8"
+              },
+              {
+                "type": "player",
+                "playerId": 737066,
+                "teamId": 8456,
+                "priority": 10,
+                "defaultText": "{0} is the competition's top scorer ({1})",
+                "localizedTextId": "insights_player_goals_scored",
+                "statValues": [
+                  {
+                    "value": 737066,
+                    "name": "Erling Haaland",
+                    "type": "player"
+                  },
+                  {
+                    "value": 15,
+                    "name": null,
+                    "type": "integer"
+                  }
+                ],
+                "text": "Erling Haaland is the competition's top scorer (15)",
+                "color": "#69A8D8"
+              }
+            ],
+            "topScorers": {
+              "section": "Top scorers",
+              "sectionId": 6,
+              "homePlayer": {
+                "playerId": 760359,
+                "position": 3,
+                "matchesWithRating": 16,
+                "lastName": "Barnes",
+                "fullName": "Harvey Barnes",
+                "stats": {
+                  "goals": 8,
+                  "goalAssist": 3,
+                  "ontargetScoringAtt": 1.55,
+                  "motm": 3,
+                  "gamesPlayed": 16,
+                  "minsPlayed": 1412,
+                  "minsPlayedGoal": 177,
+                  "expectedGoals": 5.227099895477295,
+                  "playerRating": 7.39
+                }
+              },
+              "awayPlayer": {
+                "playerId": 737066,
+                "position": 3,
+                "matchesWithRating": 16,
+                "lastName": "Haaland",
+                "fullName": "Erling Haaland",
+                "stats": {
+                  "goals": 15,
+                  "goalAssist": 0,
+                  "ontargetScoringAtt": 1.75,
+                  "motm": 3,
+                  "gamesPlayed": 16,
+                  "minsPlayed": 1430,
+                  "minsPlayedGoal": 95,
+                  "expectedGoals": 12.680999755859375,
+                  "playerRating": 7.77
+                }
+              },
+              "statsOrder": ["playerRating", "goals", "expectedGoals", "goalAssist", "minsPlayedGoal", "ontargetScoringAtt", "motm", "gamesPlayed", "minsPlayed"]
+            },
+            "countryCode": "ENG",
+            "QAData": [],
+            "matchInsightsConfig": {
+              "hasBettingInsight": true,
+              "languages": ["en", "nb", "no", "de", "es", "fr", "it", "ar", "pt-BR", "ku", "da", "el", "fa", "fi", "hi", "id", "in", "ja", "ko", "my", "nl", "pl", "pt", "ro", "ru", "sv", "sw", "th", "tr", "uk", "vi", "zh-Hans", "zh"],
+              "urlTemplate": "https://data.fotmob.com/generated-match-insights/47/5795583/matchinsights_{lang}.json",
+              "hasRefereeInsight": true
+            }
+          },
+          "liveticker": false,
+          "superlive": {
+            "superLiveUrl": null,
+            "showSuperLive": false
+          },
+          "buzz": null,
+          "stats": null,
+          "playerStats": null,
+          "shotmap": {
+            "shots": [],
+            "Periods": {
+              "All": []
+            }
+          },
+          "weather": {
+            "temperature": 5,
+            "windSpeed": 6,
+            "windDirectionCardinal": "WSW",
+            "iconCode": 29,
+            "relativeHumidity": 84,
+            "precipChance": 19,
+            "precipitation": 0,
+            "snow": 0,
+            "cloudCover": 46,
+            "description": "Partly Cloudy",
+            "apiUsed": "forecast",
+            "lastUpdated": "2026-12-23T20:00:00Z",
+            "localizedKey": "weather_condition_partly_cloudy",
+            "defaultTitle": "Partly Cloudy"
+          },
+          "lineup": {
+            "matchId": 5795583,
+            "lineupType": "predicted",
+            "source": "enetpulse",
+            "availableFilters": ["marketValue", "age", "country"],
+            "homeTeam": {
+              "id": 10261,
+              "name": "Newcastle United",
+              "formation": "4-2-3-1",
+              "starters": [
+                {
+                  "id": 1186978,
+                  "age": 24,
+                  "name": "Lukás Hornícek",
+                  "positionId": 11,
+                  "usualPlayingPositionId": 0,
+                  "shirtNumber": "21",
+                  "countryName": "Czechia",
+                  "countryCode": "CZE",
+                  "horizontalLayout": {
+                    "x": 0.1,
+                    "y": 0.5,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.5,
+                    "y": 0.1,
+                    "height": 0.192,
+                    "width": 1
+                  },
+                  "marketValue": 29630525,
+                  "firstName": "Lukás",
+                  "lastName": "Hornícek",
+                  "nationalTeamId": 8496,
+                  "rankings": null
+                },
+                {
+                  "id": 1296763,
+                  "age": 20,
+                  "name": "Lewis Miley",
+                  "positionId": 32,
+                  "usualPlayingPositionId": 2,
+                  "shirtNumber": "67",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.875,
+                    "height": 0.25,
+                    "width": 0.385
+                  },
+                  "verticalLayout": {
+                    "x": 0.125,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 43817332,
+                  "firstName": "Lewis",
+                  "lastName": "Miley",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 1137407,
+                  "age": 25,
+                  "name": "Malick Thiaw",
+                  "positionId": 34,
+                  "usualPlayingPositionId": 1,
+                  "shirtNumber": "12",
+                  "countryName": "Germany",
+                  "countryCode": "GER",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.625,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.375,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 60300282,
+                  "firstName": "Malick",
+                  "lastName": "Thiaw",
+                  "nationalTeamId": 8570,
+                  "rankings": null
+                },
+                {
+                  "id": 188058,
+                  "age": 34,
+                  "name": "Daniel Burn",
+                  "positionId": 36,
+                  "usualPlayingPositionId": 1,
+                  "shirtNumber": "33",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.375,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.625,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 2558725,
+                  "firstName": "Daniel",
+                  "lastName": "Burn",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 1197655,
+                  "age": 22,
+                  "name": "Lewis Hall",
+                  "positionId": 38,
+                  "usualPlayingPositionId": 1,
+                  "shirtNumber": "3",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.125,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.875,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 62403011,
+                  "firstName": "Lewis",
+                  "lastName": "Hall",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 1280132,
+                  "age": 24,
+                  "name": "Nico González",
+                  "positionId": 64,
+                  "usualPlayingPositionId": 2,
+                  "shirtNumber": "6",
+                  "countryName": "Spain",
+                  "countryCode": "ESP",
+                  "horizontalLayout": {
+                    "x": 0.485,
+                    "y": 0.7,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.3,
+                    "y": 0.485,
+                    "height": 0.192,
+                    "width": 0.4
+                  },
+                  "marketValue": 60746734,
+                  "firstName": "Nico",
+                  "lastName": "González",
+                  "nationalTeamId": 6720,
+                  "rankings": null
+                },
+                {
+                  "id": 1021929,
+                  "age": 25,
+                  "name": "Jacob Ramsey",
+                  "positionId": 66,
+                  "usualPlayingPositionId": 2,
+                  "shirtNumber": "41",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.485,
+                    "y": 0.3,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.7,
+                    "y": 0.485,
+                    "height": 0.192,
+                    "width": 0.4
+                  },
+                  "marketValue": 43234993,
+                  "firstName": "Jacob",
+                  "lastName": "Ramsey",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 521148,
+                  "age": 31,
+                  "name": "Jacob Murphy",
+                  "positionId": 83,
+                  "usualPlayingPositionId": 3,
+                  "shirtNumber": "23",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.678,
+                    "y": 0.837,
+                    "height": 0.25,
+                    "width": 0.385
+                  },
+                  "verticalLayout": {
+                    "x": 0.162,
+                    "y": 0.678,
+                    "height": 0.192,
+                    "width": 0.325
+                  },
+                  "marketValue": 6898111,
+                  "firstName": "Jacob",
+                  "lastName": "Murphy",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 535936,
+                  "age": 30,
+                  "name": "Joelinton",
+                  "positionId": 85,
+                  "usualPlayingPositionId": 2,
+                  "shirtNumber": "7",
+                  "countryName": "Brazil",
+                  "countryCode": "BRA",
+                  "horizontalLayout": {
+                    "x": 0.678,
+                    "y": 0.5,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.5,
+                    "y": 0.678,
+                    "height": 0.192,
+                    "width": 0.337
+                  },
+                  "marketValue": 17773329,
+                  "firstName": "",
+                  "lastName": "Joelinton",
+                  "nationalTeamId": 8256,
+                  "rankings": null
+                },
+                {
+                  "id": 760359,
+                  "age": 29,
+                  "name": "Harvey Barnes",
+                  "positionId": 87,
+                  "usualPlayingPositionId": 3,
+                  "shirtNumber": "11",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.678,
+                    "y": 0.163,
+                    "height": 0.25,
+                    "width": 0.193
+                  },
+                  "verticalLayout": {
+                    "x": 0.837,
+                    "y": 0.678,
+                    "height": 0.192,
+                    "width": 0.325
+                  },
+                  "marketValue": 23442652,
+                  "firstName": "Harvey",
+                  "lastName": "Barnes",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 1444231,
+                  "age": 21,
+                  "name": "Matias Fernandez-Pardo",
+                  "positionId": 115,
+                  "usualPlayingPositionId": 3,
+                  "shirtNumber": "20",
+                  "countryName": "Belgium",
+                  "countryCode": "BEL",
+                  "horizontalLayout": {
+                    "x": 0.87,
+                    "y": 0.5,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.5,
+                    "y": 0.87,
+                    "height": 0.192,
+                    "width": 1
+                  },
+                  "marketValue": 63739997,
+                  "firstName": "Matias",
+                  "lastName": "Fernandez-Pardo",
+                  "nationalTeamId": 8263,
+                  "rankings": null
+                }
+              ],
+              "coach": {
+                "id": 59582,
+                "age": 38,
+                "name": "Matthias Jaissle",
+                "countryName": "Germany",
+                "countryCode": "GER",
+                "firstName": "Matthias",
+                "lastName": "Jaissle",
+                "nationalTeamId": 8570,
+                "primaryTeamId": 10261,
+                "primaryTeamName": "Newcastle United",
+                "usualPlayingPositionId": null,
+                "isCoach": true
+              },
+              "unavailable": [
+                {
+                  "id": 1438570,
+                  "age": 20,
+                  "name": "Ewen Jaouen",
+                  "positionId": 1000,
+                  "countryName": "France",
+                  "countryCode": "FRA",
+                  "marketValue": 24207145,
+                  "unavailability": {
+                    "injuryId": 42,
+                    "type": "injury",
+                    "expectedReturn": "Late December 2026"
+                  },
+                  "firstName": "Ewen",
+                  "lastName": "Jaouen",
+                  "nationalTeamId": 6723
+                },
+                {
+                  "id": 958010,
+                  "age": 24,
+                  "name": "Amar Dedić",
+                  "positionId": 1000,
+                  "countryName": "Bosnia and Herzegovina",
+                  "countryCode": "BIH",
+                  "marketValue": 36895680,
+                  "unavailability": {
+                    "injuryId": 42,
+                    "type": "injury",
+                    "expectedReturn": "Doubtful"
+                  },
+                  "firstName": "Amar",
+                  "lastName": "Dedić",
+                  "nationalTeamId": 10106
+                },
+                {
+                  "id": 1107910,
+                  "age": 24,
+                  "name": "Valentino Livramento",
+                  "positionId": 1000,
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "marketValue": 49202514,
+                  "unavailability": {
+                    "injuryId": 42,
+                    "type": "injury",
+                    "expectedReturn": "Late December 2026"
+                  },
+                  "firstName": "Valentino",
+                  "lastName": "Livramento",
+                  "nationalTeamId": 8491
+                },
+                {
+                  "id": 666857,
+                  "age": 30,
+                  "name": "Yoane Wissa",
+                  "positionId": 1100,
+                  "countryName": "DR Congo",
+                  "countryCode": "COD",
+                  "marketValue": 24334941,
+                  "unavailability": {
+                    "type": "suspension",
+                    "expectedReturn": "Late December 2026",
+                    "expectedReturnDate": "2026-12-26T21:00:00Z"
+                  },
+                  "firstName": "Yoane",
+                  "lastName": "Wissa",
+                  "nationalTeamId": 6321
+                }
+              ],
+              "averageStarterAge": 26.5,
+              "totalStarterMarketValue": 414545691
+            },
+            "awayTeam": {
+              "id": 8456,
+              "name": "Manchester City",
+              "formation": "4-2-3-1",
+              "starters": [
+                {
+                  "id": 618878,
+                  "age": 27,
+                  "name": "Gianluigi Donnarumma",
+                  "positionId": 11,
+                  "usualPlayingPositionId": 0,
+                  "shirtNumber": "1",
+                  "countryName": "Italy",
+                  "countryCode": "ITA",
+                  "horizontalLayout": {
+                    "x": 0.1,
+                    "y": 0.5,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.5,
+                    "y": 0.1,
+                    "height": 0.192,
+                    "width": 1
+                  },
+                  "marketValue": 50477212,
+                  "firstName": "Gianluigi",
+                  "lastName": "Donnarumma",
+                  "nationalTeamId": 8204,
+                  "rankings": null
+                },
+                {
+                  "id": 1362998,
+                  "age": 22,
+                  "name": "Abdukodir Khusanov",
+                  "positionId": 32,
+                  "usualPlayingPositionId": 1,
+                  "shirtNumber": "45",
+                  "countryName": "Uzbekistan",
+                  "countryCode": "UZB",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.875,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.125,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 61877875,
+                  "firstName": "Abdukodir",
+                  "lastName": "Khusanov",
+                  "nationalTeamId": 8700,
+                  "rankings": null
+                },
+                {
+                  "id": 614006,
+                  "age": 29,
+                  "name": "Rúben Dias",
+                  "positionId": 34,
+                  "usualPlayingPositionId": 1,
+                  "shirtNumber": "3",
+                  "countryName": "Portugal",
+                  "countryCode": "POR",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.625,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.375,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 59086959,
+                  "firstName": "Rúben",
+                  "lastName": "Dias",
+                  "nationalTeamId": 8361,
+                  "rankings": null
+                },
+                {
+                  "id": 844425,
+                  "age": 26,
+                  "name": "Marc Guéhi",
+                  "positionId": 36,
+                  "usualPlayingPositionId": 1,
+                  "shirtNumber": "6",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.375,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.625,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 75271424,
+                  "firstName": "Marc",
+                  "lastName": "Guéhi",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 1070712,
+                  "age": 24,
+                  "name": "Joško Gvardiol",
+                  "positionId": 38,
+                  "usualPlayingPositionId": 1,
+                  "shirtNumber": "24",
+                  "countryName": "Croatia",
+                  "countryCode": "CRO",
+                  "horizontalLayout": {
+                    "x": 0.292,
+                    "y": 0.125,
+                    "height": 0.25,
+                    "width": 0.385
+                  },
+                  "verticalLayout": {
+                    "x": 0.875,
+                    "y": 0.292,
+                    "height": 0.192,
+                    "width": 0.25
+                  },
+                  "marketValue": 73565748,
+                  "firstName": "Joško",
+                  "lastName": "Gvardiol",
+                  "nationalTeamId": 10155,
+                  "rankings": null
+                },
+                {
+                  "id": 1137705,
+                  "age": 25,
+                  "name": "Enzo Fernández",
+                  "positionId": 64,
+                  "usualPlayingPositionId": 2,
+                  "shirtNumber": "17",
+                  "countryName": "Argentina",
+                  "countryCode": "ARG",
+                  "horizontalLayout": {
+                    "x": 0.485,
+                    "y": 0.7,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.3,
+                    "y": 0.485,
+                    "height": 0.192,
+                    "width": 0.4
+                  },
+                  "marketValue": 116448315,
+                  "firstName": "Enzo",
+                  "lastName": "Fernández",
+                  "nationalTeamId": 6706,
+                  "rankings": null
+                },
+                {
+                  "id": 1089691,
+                  "age": 24,
+                  "name": "Elliot Anderson",
+                  "positionId": 66,
+                  "usualPlayingPositionId": 2,
+                  "shirtNumber": "5",
+                  "countryName": "England",
+                  "countryCode": "ENG",
+                  "horizontalLayout": {
+                    "x": 0.485,
+                    "y": 0.3,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.7,
+                    "y": 0.485,
+                    "height": 0.192,
+                    "width": 0.4
+                  },
+                  "marketValue": 101020374,
+                  "firstName": "Elliot",
+                  "lastName": "Anderson",
+                  "nationalTeamId": 8491,
+                  "rankings": null
+                },
+                {
+                  "id": 965764,
+                  "age": 26,
+                  "name": "Iliman Ndiaye",
+                  "positionId": 83,
+                  "usualPlayingPositionId": 3,
+                  "shirtNumber": "7",
+                  "countryName": "Senegal",
+                  "countryCode": "SEN",
+                  "horizontalLayout": {
+                    "x": 0.678,
+                    "y": 0.837,
+                    "height": 0.25,
+                    "width": 0.193
+                  },
+                  "verticalLayout": {
+                    "x": 0.162,
+                    "y": 0.678,
+                    "height": 0.192,
+                    "width": 0.325
+                  },
+                  "marketValue": 71236064,
+                  "firstName": "Iliman",
+                  "lastName": "Ndiaye",
+                  "nationalTeamId": 6395,
+                  "rankings": null
+                },
+                {
+                  "id": 1104053,
+                  "age": 23,
+                  "name": "Rayan Cherki",
+                  "positionId": 85,
+                  "usualPlayingPositionId": 2,
+                  "shirtNumber": "10",
+                  "countryName": "France",
+                  "countryCode": "FRA",
+                  "horizontalLayout": {
+                    "x": 0.678,
+                    "y": 0.5,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.5,
+                    "y": 0.678,
+                    "height": 0.192,
+                    "width": 0.337
+                  },
+                  "marketValue": 109175146,
+                  "firstName": "Rayan",
+                  "lastName": "Cherki",
+                  "nationalTeamId": 6723,
+                  "rankings": null
+                },
+                {
+                  "id": 942368,
+                  "age": 24,
+                  "name": "Jérémy Doku",
+                  "positionId": 87,
+                  "usualPlayingPositionId": 3,
+                  "shirtNumber": "11",
+                  "countryName": "Belgium",
+                  "countryCode": "BEL",
+                  "horizontalLayout": {
+                    "x": 0.678,
+                    "y": 0.163,
+                    "height": 0.25,
+                    "width": 0.385
+                  },
+                  "verticalLayout": {
+                    "x": 0.837,
+                    "y": 0.678,
+                    "height": 0.192,
+                    "width": 0.325
+                  },
+                  "marketValue": 87126200,
+                  "firstName": "Jérémy",
+                  "lastName": "Doku",
+                  "nationalTeamId": 8263,
+                  "rankings": null
+                },
+                {
+                  "id": 737066,
+                  "age": 26,
+                  "name": "Erling Haaland",
+                  "positionId": 115,
+                  "usualPlayingPositionId": 3,
+                  "shirtNumber": "9",
+                  "countryName": "Norway",
+                  "countryCode": "NOR",
+                  "horizontalLayout": {
+                    "x": 0.87,
+                    "y": 0.5,
+                    "height": 0.25,
+                    "width": 0.192
+                  },
+                  "verticalLayout": {
+                    "x": 0.5,
+                    "y": 0.87,
+                    "height": 0.192,
+                    "width": 1
+                  },
+                  "marketValue": 159349200,
+                  "firstName": "Erling",
+                  "lastName": "Haaland",
+                  "nationalTeamId": 8492,
+                  "rankings": null
+                }
+              ],
+              "coach": {
+                "id": 34000,
+                "age": 46,
+                "name": "Enzo Maresca",
+                "countryName": "Italy",
+                "countryCode": "ITA",
+                "firstName": "Enzo",
+                "lastName": "Maresca",
+                "nationalTeamId": 8204,
+                "primaryTeamId": 8456,
+                "primaryTeamName": "Manchester City",
+                "usualPlayingPositionId": null,
+                "isCoach": true
+              },
+              "unavailable": [
+                {
+                  "id": 239219,
+                  "age": 32,
+                  "name": "Mateo Kovačić",
+                  "positionId": 1000,
+                  "countryName": "Croatia",
+                  "countryCode": "CRO",
+                  "marketValue": 6022937,
+                  "unavailability": {
+                    "injuryId": 87,
+                    "type": "injury",
+                    "expectedReturn": "Late December 2026"
+                  },
+                  "firstName": "Mateo",
+                  "lastName": "Kovačić",
+                  "nationalTeamId": 10155
+                }
+              ],
+              "averageStarterAge": 25.7,
+              "totalStarterMarketValue": 964634517
+            }
+          },
+          "hasPlayoff": false,
+          "table": {
+            "leagueId": "47",
+            "url": "https://data.fotmob.com/historic/47/season/36781/table.fot.gz",
+            "teams": [10261, 8456],
+            "tournamentNameForUrl": "Premier League",
+            "parentLeagueId": 47,
+            "countryCode": "ENG"
+          },
+          "h2h": {
+            "summary": [4, 4, 30],
+            "matches": [
+              {
+                "time": {
+                  "utcTime": "2027-02-20T17:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#5795672",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2027-02-20T17:30:00.000Z",
+                  "timezone": "UTC",
+                  "started": false,
+                  "cancelled": false,
+                  "finished": false
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2026-03-07T20:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#5186380",
+                "league": {
+                  "name": "FA Cup",
+                  "id": "132",
+                  "pageUrl": "/leagues/132/overview/fa-cup"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2026-03-07T20:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "1 - 3",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2026-02-21T20:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4813640",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2026-02-21T20:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2026-02-04T20:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#5103360",
+                "league": {
+                  "name": "EFL Cup",
+                  "id": "133",
+                  "pageUrl": "/leagues/133/overview/efl-cup"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2026-02-04T20:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "3 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2026-01-13T20:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#5103359",
+                "league": {
+                  "name": "EFL Cup",
+                  "id": "133",
+                  "pageUrl": "/leagues/133/overview/efl-cup"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2026-01-13T20:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 2",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2025-11-22T17:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4813493",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2025-11-22T17:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2025-02-15T15:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4506629",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2025-02-15T15:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "4 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2024-09-28T11:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4506320",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2024-09-28T11:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "1 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2024-03-16T17:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4435127",
+                "league": {
+                  "name": "FA Cup",
+                  "id": "132",
+                  "pageUrl": "/leagues/132/overview/fa-cup"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2024-03-16T17:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2024-01-13T17:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4193739",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2024-01-13T17:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 3",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2023-09-27T19:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4313504",
+                "league": {
+                  "name": "EFL Cup",
+                  "id": "133",
+                  "pageUrl": "/leagues/133/overview/efl-cup"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2023-09-27T19:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "1 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2023-08-19T19:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4193475",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2023-08-19T19:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "1 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2023-03-04T12:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3901188",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2023-03-04T12:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2022-08-21T15:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3900959",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2022-08-21T15:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "3 - 3",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2022-05-08T15:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3610281",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2022-05-08T15:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "5 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2021-12-19T14:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3610104",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2021-12-19T14:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 4",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2021-05-14T19:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3411705",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2021-05-14T19:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "3 - 4",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2020-12-26T20:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3411495",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2020-12-26T20:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2020-07-08T17:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3056074",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2020-07-08T17:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "5 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2020-06-28T17:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3287547",
+                "league": {
+                  "name": "FA Cup",
+                  "id": "132",
+                  "pageUrl": "/leagues/132/overview/fa-cup"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2020-06-28T17:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 2",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2019-11-30T12:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#3055873",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2019-11-30T12:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 2",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2019-01-29T20:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#2782190",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2019-01-29T20:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2018-09-01T16:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#2781991",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2018-09-01T16:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2018-01-20T17:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#2522978",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2018-01-20T17:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "3 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2017-12-27T19:45:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#2522939",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2017-12-27T19:45:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2016-04-19T18:45:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1988973",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2016-04-19T18:45:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "1 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2015-10-03T14:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1988786",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2015-10-03T14:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "6 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2015-02-21T17:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1724237",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2015-02-21T17:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "5 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2014-10-29T19:45:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1837274",
+                "league": {
+                  "name": "EFL Cup",
+                  "id": "133",
+                  "pageUrl": "/leagues/133/overview/efl-cup"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2014-10-29T19:45:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 2",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2014-08-17T15:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1723987",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2014-08-17T15:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 2",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2014-01-12T14:05:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1474913",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2014-01-12T14:05:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 2",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2013-10-30T19:45:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1591078",
+                "league": {
+                  "name": "EFL Cup",
+                  "id": "133",
+                  "pageUrl": "/leagues/133/overview/efl-cup"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2013-10-30T19:45:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 2",
+                  "reason": {
+                    "short": "AET",
+                    "shortKey": "afterextratime_short",
+                    "long": "After extra time",
+                    "longKey": "afterextra"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2013-08-19T19:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1474068",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2013-08-19T19:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "4 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2013-03-30T15:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1229434",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2013-03-30T15:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "4 - 0",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2012-12-15T12:45:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1229276",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2012-12-15T12:45:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "1 - 3",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2012-05-06T12:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1026141",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2012-05-06T12:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "0 - 2",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2011-11-19T15:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#1024795",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2011-11-19T15:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "3 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2010-12-26T15:00:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#839998",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                },
+                "status": {
+                  "utcTime": "2010-12-26T15:00:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "1 - 3",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                }
+              },
+              {
+                "time": {
+                  "utcTime": "2010-10-03T12:30:00.000Z",
+                  "timezone": "UTC"
+                },
+                "matchUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#839878",
+                "league": {
+                  "name": "Premier League",
+                  "id": "47",
+                  "pageUrl": "/leagues/47/overview/premier-league"
+                },
+                "home": {
+                  "name": "Manchester City",
+                  "id": "8456"
+                },
+                "status": {
+                  "utcTime": "2010-10-03T12:30:00.000Z",
+                  "timezone": "UTC",
+                  "finished": true,
+                  "started": true,
+                  "cancelled": false,
+                  "awarded": false,
+                  "scoreStr": "2 - 1",
+                  "reason": {
+                    "short": "FT",
+                    "shortKey": "fulltime_short",
+                    "long": "Full-Time",
+                    "longKey": "finished"
+                  }
+                },
+                "finished": false,
+                "away": {
+                  "name": "Newcastle United",
+                  "id": "10261"
+                }
+              }
+            ]
+          },
+          "momentum": false,
+          "hasPassNetwork": false
+        },
+        "seo": {
+          "path": "newcastle-united-vs-manchester-city",
+          "eventJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "SportsEvent",
+            "@id": "https://www.fotmob.com/match/5795583",
+            "sport": "Football/Soccer",
+            "homeTeam": {
+              "@context": "https://schema.org",
+              "@type": "SportsTeam",
+              "name": "Newcastle United",
+              "sport": "Football/Soccer",
+              "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/10261.png",
+              "url": "https://www.fotmob.com/teams/10261/overview/newcastle-united",
+              "location": null,
+              "memberOf": null
+            },
+            "awayTeam": {
+              "@context": "https://schema.org",
+              "@type": "SportsTeam",
+              "name": "Manchester City",
+              "sport": "Football/Soccer",
+              "logo": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
+              "url": "https://www.fotmob.com/teams/8456/overview/manchester-city",
+              "location": null,
+              "memberOf": null
+            },
+            "name": "Newcastle United vs Manchester City",
+            "description": "Follow Newcastle United vs Manchester City live on fotmob.com",
+            "startDate": "2026-12-26T20:00:00.000Z",
+            "endDate": "2026-12-26T22:00:00.000Z",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "location": {
+              "@type": "Place",
+              "name": "St. James' Park",
+              "latitude": 54.975540166,
+              "longitude": -1.621620655,
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "England",
+                "addressLocality": "Newcastle upon Tyne"
+              }
+            },
+            "image": ["https://images.fotmob.com/image_resources/logo/teamlogo/10261.png", "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png"],
+            "organizer": {
+              "@type": "Organization",
+              "name": "FotMob",
+              "url": "https://www.fotmob.com",
+              "logo": "https://www.fotmob.com/img/fotmob_icon_2017.png"
+            },
+            "offers": {
+              "@type": "Offer",
+              "url": "https://www.fotmob.com/match/5795583",
+              "availability": "https://schema.org/InStock",
+              "price": "0",
+              "priceCurrency": "USD",
+              "validFrom": "2026-12-26T20:00:00.000Z"
+            },
+            "performer": [
+              {
+                "@type": "SportsTeam",
+                "name": "Newcastle United",
+                "url": "https://www.fotmob.com/teams/10261/overview/newcastle-united"
+              },
+              {
+                "@type": "SportsTeam",
+                "name": "Manchester City",
+                "url": "https://www.fotmob.com/teams/8456/overview/manchester-city"
+              }
+            ],
+            "broadcastEvent": {
+              "@type": "BroadcastEvent",
+              "isLiveBroadcast": true,
+              "startDate": "2026-12-26T20:00:00.000Z",
+              "location": {
+                "@type": "Place",
+                "name": "St. James' Park",
+                "latitude": 54.975540166,
+                "longitude": -1.621620655,
+                "address": {
+                  "@type": "PostalAddress",
+                  "addressCountry": "England",
+                  "addressLocality": "Newcastle upon Tyne"
+                }
+              },
+              "broadcastOfEvent": {
+                "@id": "https://www.fotmob.com/match/5795583"
+              },
+              "publishedOn": [
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports+ app",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Great Britain"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "NOW",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Great Britain"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports Main Event",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Great Britain"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports Premier League",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Great Britain"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports UHD 1",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Great Britain"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports Main Event UHD",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Great Britain"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sling TV",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "USA"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Telemundo",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "USA"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "NBC",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "USA"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Peacock",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "USA"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "NBC Sports app",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "USA"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Stan Sport",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Australia"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "DAZN Canada",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Canada"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Fubo Sports CA",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Canada"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports Main Event",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ireland"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports Premier League",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ireland"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports+ app",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ireland"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "NOW ROI",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ireland"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports UHD 1",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ireland"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports Main Event UHD",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ireland"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Sky Sports Premier League",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "New Zealand"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "SuperSport Premier League",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "South Africa"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "DStv Now",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "South Africa"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "JioHotstar",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "India"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "SuperSport Premier League Nigeria",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Nigeria"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "DStv Now",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Nigeria"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "SuperSport Premier League ROA",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ghana"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "SuperSport",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ghana"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "DStv Now",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Ghana"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "StarHub TV+",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Singapore"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "221 Hub Premier 1",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Singapore"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Setanta Sports",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Philippines"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "myco",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Pakistan"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "620 Now Premier League",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Hong Kong"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "621 Now Premier League 1",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Hong Kong"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Now Player",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Hong Kong"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "GO TV Anywhere",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Malta"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "TSN 2",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Malta"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Astro Go",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Malaysia"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Astro Grandstand",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Malaysia"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "Astro Premier League",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Malaysia"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "sooka",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Malaysia"
+                  }
+                },
+                {
+                  "@type": "BroadcastService",
+                  "name": "myco",
+                  "areaServed": {
+                    "@type": "Country",
+                    "name": "Bangladesh"
+                  }
+                }
+              ]
+            }
+          },
+          "breadcrumbJSONLD": [
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.fotmob.com"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Premier League",
+                  "item": "https://www.fotmob.com/leagues/47/overview/premier-league"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Newcastle United - Manchester City",
+                  "item": "https://www.fotmob.com/match/5795583"
+                }
+              ]
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.fotmob.com"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Premier League",
+                  "item": "https://www.fotmob.com/leagues/47/overview/premier-league"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Manchester City",
+                  "item": "https://www.fotmob.com/teams/8456/overview/manchester-city"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Newcastle United - Manchester City",
+                  "item": "https://www.fotmob.com/match/5795583"
+                }
+              ]
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://www.fotmob.com"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Premier League",
+                  "item": "https://www.fotmob.com/leagues/47/overview/premier-league"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Newcastle United",
+                  "item": "https://www.fotmob.com/teams/10261/overview/newcastle-united"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "Newcastle United - Manchester City",
+                  "item": "https://www.fotmob.com/match/5795583"
+                }
+              ]
+            }
+          ],
+          "faqJSONLD": null,
+          "broadcastChannels": [
+            {
+              "channelName": "Sky Sports+ app",
+              "countryName": "Great Britain"
+            },
+            {
+              "channelName": "NOW",
+              "countryName": "Great Britain"
+            },
+            {
+              "channelName": "Sky Sports Main Event",
+              "countryName": "Great Britain"
+            },
+            {
+              "channelName": "Sky Sports Premier League",
+              "countryName": "Great Britain"
+            },
+            {
+              "channelName": "Sky Sports UHD 1",
+              "countryName": "Great Britain"
+            },
+            {
+              "channelName": "Sky Sports Main Event UHD",
+              "countryName": "Great Britain"
+            },
+            {
+              "channelName": "Sling TV",
+              "countryName": "USA"
+            },
+            {
+              "channelName": "Telemundo",
+              "countryName": "USA"
+            },
+            {
+              "channelName": "NBC",
+              "countryName": "USA"
+            },
+            {
+              "channelName": "Peacock",
+              "countryName": "USA"
+            },
+            {
+              "channelName": "NBC Sports app",
+              "countryName": "USA"
+            },
+            {
+              "channelName": "Stan Sport",
+              "countryName": "Australia"
+            },
+            {
+              "channelName": "DAZN Canada",
+              "countryName": "Canada"
+            },
+            {
+              "channelName": "Fubo Sports CA",
+              "countryName": "Canada"
+            },
+            {
+              "channelName": "Sky Sports Main Event",
+              "countryName": "Ireland"
+            },
+            {
+              "channelName": "Sky Sports Premier League",
+              "countryName": "Ireland"
+            },
+            {
+              "channelName": "Sky Sports+ app",
+              "countryName": "Ireland"
+            },
+            {
+              "channelName": "NOW ROI",
+              "countryName": "Ireland"
+            },
+            {
+              "channelName": "Sky Sports UHD 1",
+              "countryName": "Ireland"
+            },
+            {
+              "channelName": "Sky Sports Main Event UHD",
+              "countryName": "Ireland"
+            },
+            {
+              "channelName": "Sky Sports Premier League",
+              "countryName": "New Zealand"
+            },
+            {
+              "channelName": "SuperSport Premier League",
+              "countryName": "South Africa"
+            },
+            {
+              "channelName": "DStv Now",
+              "countryName": "South Africa"
+            },
+            {
+              "channelName": "JioHotstar",
+              "countryName": "India"
+            },
+            {
+              "channelName": "SuperSport Premier League Nigeria",
+              "countryName": "Nigeria"
+            },
+            {
+              "channelName": "DStv Now",
+              "countryName": "Nigeria"
+            },
+            {
+              "channelName": "SuperSport Premier League ROA",
+              "countryName": "Ghana"
+            },
+            {
+              "channelName": "SuperSport",
+              "countryName": "Ghana"
+            },
+            {
+              "channelName": "DStv Now",
+              "countryName": "Ghana"
+            },
+            {
+              "channelName": "StarHub TV+",
+              "countryName": "Singapore"
+            },
+            {
+              "channelName": "221 Hub Premier 1",
+              "countryName": "Singapore"
+            },
+            {
+              "channelName": "Setanta Sports",
+              "countryName": "Philippines"
+            },
+            {
+              "channelName": "myco",
+              "countryName": "Pakistan"
+            },
+            {
+              "channelName": "620 Now Premier League",
+              "countryName": "Hong Kong"
+            },
+            {
+              "channelName": "621 Now Premier League 1",
+              "countryName": "Hong Kong"
+            },
+            {
+              "channelName": "Now Player",
+              "countryName": "Hong Kong"
+            },
+            {
+              "channelName": "GO TV Anywhere",
+              "countryName": "Malta"
+            },
+            {
+              "channelName": "TSN 2",
+              "countryName": "Malta"
+            },
+            {
+              "channelName": "Astro Go",
+              "countryName": "Malaysia"
+            },
+            {
+              "channelName": "Astro Grandstand",
+              "countryName": "Malaysia"
+            },
+            {
+              "channelName": "Astro Premier League",
+              "countryName": "Malaysia"
+            },
+            {
+              "channelName": "sooka",
+              "countryName": "Malaysia"
+            },
+            {
+              "channelName": "myco",
+              "countryName": "Bangladesh"
+            }
+          ]
+        },
+        "fetchingLeagueData": true,
+        "ssr": true,
+        "canonicalUrl": "https://www.fotmob.com/matches/manchester-city-vs-newcastle-united/2waqez",
+        "event": {
+          "match_id": 5795583,
+          "league": "Premier League",
+          "league_id": 47,
+          "round": 17,
+          "tournament": "Premier League",
+          "kick_off_time_utc": "Sat, 26 Dec 2026 20:00:00 GMT",
+          "venue": "St. James' Park",
+          "venue_city": "Newcastle upon Tyne",
+          "venue_country": "England",
+          "venue_lat": 54.975540166,
+          "venue_lng": -1.621620655,
+          "stadium_capacity": 52719,
+          "stadium_surface": "grass",
+          "referee": "Stuart Attwell",
+          "home_team": {
+            "name": "Newcastle United",
+            "id": 10261
+          },
+          "away_team": {
+            "name": "Manchester City",
+            "id": 8456
+          },
+          "home_manager": "Matthias Jaissle",
+          "away_manager": "Enzo Maresca",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 4,
+          "draws": 4,
+          "awayWins": 30
+        },
+        "lineups": {
+          "home_formation": "4-2-3-1",
+          "away_formation": "4-2-3-1",
+          "home_players": ["Lukás Hornícek", "Lewis Miley", "Malick Thiaw", "Daniel Burn", "Lewis Hall", "Nico González", "Jacob Ramsey", "Jacob Murphy", "Joelinton", "Harvey Barnes", "Matias Fernandez-Pardo"],
+          "away_players": ["Gianluigi Donnarumma", "Abdukodir Khusanov", "Rúben Dias", "Marc Guéhi", "Joško Gvardiol", "Enzo Fernández", "Elliot Anderson", "Iliman Ndiaye", "Rayan Cherki", "Jérémy Doku", "Erling Haaland"],
+          "home_missing_players": ["Ewen Jaouen", "Amar Dedić", "Valentino Livramento", "Yoane Wissa"],
+          "away_missing_players": ["Mateo Kovačić"]
+        },
+        "pregame_form": {
+          "home": "WWLWW",
+          "away": "DLDWW"
+        }
+      }
+    },
+    {
+      "team1": "Coventry City",
+      "team1_logo": "https://img.singhs.com.np/team/8669.png",
+      "team2": "Chelsea",
+      "team2_logo": "https://img.singhs.com.np/team/8455.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "round": "17",
+      "start": "2026-12-27T23:00:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=chelsea",
+      "streaming_url": "https://cdn.singhs.com.np/chelsea.json",
+      "event_id": 5795576,
       "football_data": null
     }
   ]
