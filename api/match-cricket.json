@@ -1,17 +1,17 @@
 {
   "matches": [
     {
-      "team1": "India",
-      "team2": "Sri Lanka",
-      "team1_logo": "https://aimages.willow.tv/teamLogos/india.png",
-      "team2_logo": "https://aimages.willow.tv/teamLogos/srilanka.png",
-      "league": "Sri Lanka in India, 3 T20I Series, 2026",
-      "start": "2026-12-27T22:30:00+09:00",
+      "team1": "Brisbane Heat",
+      "team2": "Adelaide Strikers",
+      "team1_logo": "https://aimages.willow.tv/teamLogos/brisbaneheat.png",
+      "team2_logo": "https://aimages.willow.tv/teamLogos/adelaidestrikers.png",
+      "league": "Big Bash League, 2026/27",
+      "start": "2026-12-28T17:15:00+09:00",
       "duration": 5,
       "format": "T20",
-      "details_url": "https://home.getemoji.online/?yosintv=india",
-      "streaming_url": "https://cdn.singhs.com.np/india.json",
-      "event_id": "270286",
+      "details_url": "https://home.getemoji.online/?yosintv=brisbaneheat",
+      "streaming_url": "https://cdn.singhs.com.np/brisbaneheat.json",
+      "event_id": "272344",
       "cricket_data": null
     }
   ]
