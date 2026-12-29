@@ -63,6 +63,68 @@
       }
     },
     {
+      "team1": "Hull City",
+      "team1_logo": "https://img.singhs.com.np/team/8667.png",
+      "team2": "Leeds United",
+      "team2_logo": "https://img.singhs.com.np/team/8463.png",
+      "league_logo": "https://img.singhs.com.np/league/47.png",
+      "league": "Premier League",
+      "round": "18",
+      "start": "2026-12-30T04:30:00+09:00",
+      "league_id": 47,
+      "duration": 2.2,
+      "details_url": "https://home.getemoji.online/?yosintv=hullcity",
+      "streaming_url": "https://cdn.singhs.com.np/hullcity.json",
+      "event_id": 5795590,
+      "football_data": {
+        "event": {
+          "match_id": 5795590,
+          "league": "Premier League",
+          "league_id": 47,
+          "round": 18,
+          "tournament": "Premier League",
+          "kick_off_time_utc": "Tue, 29 Dec 2026 19:30:00 GMT",
+          "venue": "MKM Stadium",
+          "venue_city": "Hull",
+          "venue_country": "England",
+          "venue_lat": 53.746239635,
+          "venue_lng": -0.367639661,
+          "stadium_capacity": 25586,
+          "stadium_surface": "grass",
+          "referee": "Thomas Bramall",
+          "home_team": {
+            "name": "Hull City",
+            "id": 8667
+          },
+          "away_team": {
+            "name": "Leeds United",
+            "id": 8463
+          },
+          "home_manager": "Sergej Jakirović",
+          "away_manager": "Daniel Farke",
+          "gender": "male",
+          "coverage_level": "lower"
+        },
+        "h2h": {
+          "homeWins": 3,
+          "draws": 8,
+          "awayWins": 8
+        },
+        "lineups": {
+          "home_formation": "4-3-3",
+          "away_formation": "3-4-2-1",
+          "home_players": ["Konstantinos Tzolakis", "Lucas Herrington", "Semi Ajayi", "John Egan", "Paddy McNair", "Matt Crooks", "Christos Mouzakitis", "Regan Slater", "Mohamed Belloumi", "Ilyas Ansah", "Sorba Thomas"],
+          "away_players": ["James Trafford", "James Justin", "Nico Elvedi", "Tarik Muharemović", "Jayden Bogle", "Ethan Ampadu", "Ao Tanaka", "Melvin Bard", "Sean Longstaff", "Harry Wilson", "Dominic Calvert-Lewin"],
+          "home_missing_players": ["Lewie Coyle", "Matt Targett", "Nobel Mendy", "Ryan Giles", "Brooke Norton-Cuffy", "Eliot Matazo", "Elliot Stroud", "Hidemasa Morita", "Lucas Gourna-Douath", "Tim Iroegbunam", "Oli McBurnie"],
+          "away_missing_players": ["Anton Stach", "Brenden Aaronson", "Gabriel Gudmundsson", "Mateo Joseph"]
+        },
+        "pregame_form": {
+          "home": "DWWLD",
+          "away": "LWDWL"
+        }
+      }
+    },
+    {
       "team1": "Watford",
       "team1_logo": "https://img.singhs.com.np/team/9817.png",
       "team2": "Wolves",
@@ -175,8 +237,8 @@
         "lineups": {
           "home_formation": "4-2-3-1",
           "away_formation": "4-2-3-1",
-          "home_players": ["Jordan Pickford", "Merlin Röhl", "James Tarkowski", "Jarrad Branthwaite", "Vitaliy Mykolenko", "Harrison Armstrong", "Hayden Hackney", "Tyler Dibling", "Kiernan Dewsbury-Hall", "Jack Grealish", "Thierno Barry"],
-          "away_players": ["Gianluigi Donnarumma", "Abdukodir Khusanov", "Rúben Dias", "Marc Guéhi", "Joško Gvardiol", "Enzo Fernández", "Elliot Anderson", "Iliman Ndiaye", "Rayan Cherki", "Jérémy Doku", "Erling Haaland"],
+          "home_players": ["Jordan Pickford", "Merlin Röhl", "James Tarkowski", "Jarrad Branthwaite", "Vitaliy Mykolenko", "Harrison Armstrong", "James Garner", "Tyler Dibling", "Kiernan Dewsbury-Hall", "Tyrique George", "Thierno Barry"],
+          "away_players": ["Gianluigi Donnarumma", "Abdukodir Khusanov", "Rúben Dias", "Marc Guéhi", "Joško Gvardiol", "Elliot Anderson", "Ayyoub Bouaddi", "Antoine Semenyo", "Enzo Fernández", "Jérémy Doku", "Erling Haaland"],
           "home_missing_players": ["Christian Nørgaard"],
           "away_missing_players": ["Mateo Kovačić"]
         },
